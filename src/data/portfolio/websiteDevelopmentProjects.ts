@@ -37,6 +37,14 @@ import branchExpertsLogo from '@/assets/portfolio/branch-experts-rochester-logo.
 import branchExpertsThumbnail from '@/assets/portfolio/branch-experts-rochester-website-design.webp';
 import branchExpertsDesktopScreenshot from '@/assets/portfolio/branch-experts-rochester-desktop-homepage.webp';
 import branchExpertsMobileScreenshot from '@/assets/portfolio/branch-experts-rochester-mobile-homepage.webp';
+import ashtonTreeLogo from '@/assets/portfolio/ashton-tree-services-logo.webp';
+import ashtonTreeThumbnail from '@/assets/portfolio/ashton-tree-services-website-design.webp';
+import ashtonTreeDesktopScreenshot from '@/assets/portfolio/ashton-tree-services-desktop-homepage.webp';
+import ashtonTreeMobileScreenshot from '@/assets/portfolio/ashton-tree-services-mobile-homepage.webp';
+import apexTreeLogo from '@/assets/portfolio/apex-tree-service-logo.webp';
+import apexTreeThumbnail from '@/assets/portfolio/apex-tree-service-website-design.webp';
+import apexTreeDesktopScreenshot from '@/assets/portfolio/apex-tree-service-desktop-homepage.webp';
+import apexTreeMobileScreenshot from '@/assets/portfolio/apex-tree-service-mobile-homepage.webp';
 
 // Website Development case studies.
 // Add one object per project here, the portfolio card, case study page,
@@ -1690,5 +1698,343 @@ export const websiteDevelopmentProjects: Project[] = [
       'Page type templates that keep titles, headings and URLs consistent across more than 70 pages',
     ],
     results: [],
+  },
+  {
+    slug: 'ashton-tree-services-ny',
+    serviceSlug: 'website-development',
+    companyName: 'Ashton Tree Services NY',
+    companyLogo: ashtonTreeLogo,
+    projectName: 'Ashton Tree Services',
+    shortDescription:
+      'Ashton Tree Services is a tree removal, trimming, stump grinding, storm response and land clearing company serving Buffalo, Rochester and Syracuse, New York, on an Elementor Pro WordPress site of 91 URLs, including 70 individually written town pages, that the client\'s own SEO team can edit section by section.',
+    category: 'Premium Elementor Pro Tree Service Website',
+    portfolioCategory: 'Website Development',
+    platformTags: ['WordPress', 'Local Business'],
+    highlights: [
+      'Website Strategy',
+      'Brand Led UI Design',
+      'Elementor Pro Development',
+      'Automated Build Pipeline',
+      'Local SEO Architecture',
+      'Answer Engine Optimization',
+      'CRM Integration',
+      'Technical SEO Foundation',
+    ],
+    liveUrl: 'https://ashtontreeservicesny.com/',
+    thumbnail: ashtonTreeThumbnail,
+    overview:
+      'Ashton Tree Services works three metro areas along the Thruway, Buffalo, Rochester and Syracuse, with one crew, one 24/7 emergency line and a brand new identity: deep teal, harvest gold and an evergreen badge. Nobody searches for a tree service on a calm afternoon. People arrive either in an emergency, with a limb on the roof at two in the morning, or after months of worrying about an old maple out back. Calibre Associates designed and built one site for both of them, a premium Elementor Pro build where the emergency line is always in reach and a free estimate is one tap away on every page, backed by 70 town pages that were each written for their own trees and weather.',
+    about: {
+      business: 'Tree Removal, Trimming, Stump Grinding, Storm Response & Land Clearing',
+      industry: 'Tree Services & Arboriculture',
+      location: 'Buffalo, Rochester & Syracuse, New York',
+    },
+    goals: [
+      'Turn a new brand kit into a site that reads as premium and established from the first scroll',
+      'Keep every section editable in Elementor by the client\'s own SEO team, with no custom theme to work around',
+      'Give each of 70 towns across three metros its own genuinely different page, not one template with the town name swapped',
+      'Serve two kinds of visitor: the storm emergency who needs to call now, and the planner who wants a free estimate',
+      'Be readable by search engines and AI answer engines from launch day',
+      'Launch only once the real phone number, email and live lead form were in place',
+    ],
+    challenge:
+      'Three metros, five services and 70 towns usually end one of two ways: a single service area page listing towns in a paragraph, or one template copied 70 times with the town name swapped, which reads as thin and duplicate to search engines and to homeowners. The client added two hard constraints on top. The SEO team had to be able to edit everything in Elementor, which normally means hand building every page in an editor, and the copy could not contain hyphens or em dashes anywhere. The real phone number, email and lead form also arrived late, so the whole site had to be built, optimized and tested while hidden from search, then launched cleanly.',
+    strategy:
+      'We built the site as code and data but delivered it as native Elementor. A Python generator writes every page, header, footer, popup and template as Elementor JSON, and an idempotent WP-CLI deploy script pushes it to WordPress by slug, so running it again updates the live site with no duplicates. The SEO team opens any page in Elementor and edits it like any other page, while we can still rebuild or restyle the whole site from source in minutes. Uniqueness was solved with writing, not templates: every town page was written by hand from a shared brief, rotated across five different page structures, and checked by an automated validator for overlap, banned punctuation and AI style phrasing before it was ever deployed.',
+    solution:
+      'The build turns the Ashton brand kit into a full design system, Deep Teal #0F3D3E, Harvest Gold #C9A227 and Ivory #F4F1E8, set in the brand\'s own Arsenal SC and Lora typefaces, with rounded inset sections, double gold framed cards, a sticky header that shrinks on scroll, a looping video hero with a lighter encode for phones, and scroll reveal animations gated behind a script flag, so a slow or blocked script still shows the full page. The architecture covers Home, Philosophy, a Services hub with five service pages, an Areas Served hub with Buffalo, Rochester and Syracuse metro pages, 70 town pages beneath them (27 Buffalo area, 33 Rochester area including Batavia and Genesee County, 10 Syracuse area), Real Work, a Blog with three long form articles, Contact, a Thank You page and legal pages, 91 URLs in all. Every service, metro and town page opens with a question style heading and a direct answer, carries a fact table and its own FAQ, and links to nearby towns by real distance. A custom schema plugin outputs a HomeAndConstructionBusiness entity sitewide and Service schema scoped to each page\'s actual service area, alongside FAQPage, BreadcrumbList and BlogPosting, and an llms.txt summary gives AI assistants a plain description of the business. The GoHighLevel estimate form is embedded inline on contact, service and town pages and in a sitewide popup, styled to the brand and redirecting to a noindexed Thank You page. The site was tested on seven screen widths and five device classes before indexing was switched on. Abhijeet Jain, Founder and CEO of Calibre Associates, designed and built the site, from the brand system and generator to the launch.',
+    process: [
+      {
+        title: 'Brand system and design direction',
+        description:
+          'Translated the client brand kit into tokens, type scale, rounded inset sections and double framed cards, then locked the navigation to exactly Home, Philosophy, Services, Areas Served, Contact Us and a Free Estimate button.',
+      },
+      {
+        title: 'Generator and Elementor deploy pipeline',
+        description:
+          'Wrote the Python generator that outputs every page, theme template and popup as Elementor JSON, and an idempotent WP-CLI deploy that upserts by slug, sets display conditions and clears Elementor caches, so any change ships to the live site from one command.',
+      },
+      {
+        title: 'Town by town content',
+        description:
+          'Researched each of the 70 towns for its tree species, storm patterns and local angle, wrote every page by hand across five page structures, and ran a validator for phrase overlap, banned punctuation and AI style wording before deployment.',
+      },
+      {
+        title: 'SEO, AEO and GEO layer',
+        description:
+          'Set unique titles, descriptions, focus keywords and alt text on every URL, added question led answer blocks, fact tables and FAQs, built the custom schema plugin, configured Rank Math, sitemaps, llms.txt and 404 monitoring, and linked content pages to outside authorities.',
+      },
+      {
+        title: 'Lead capture and GoHighLevel',
+        description:
+          'Embedded the GoHighLevel form inline and in a sitewide popup, fixed the cropping and loading issues it caused, styled the form to the brand inside GoHighLevel and pointed submissions to a dedicated Thank You page.',
+      },
+      {
+        title: 'Device QA and launch',
+        description:
+          'Crawled every URL for titles, descriptions, headings, alt text, canonicals, schema and broken links, tested 14 page types on five device classes and the form on seven widths, connected the domain, then switched indexing on and verified sitemap, robots and llms.txt live.',
+      },
+    ],
+    screenshots: {
+      desktop: ashtonTreeDesktopScreenshot,
+      mobile: ashtonTreeMobileScreenshot,
+    },
+    features: [
+      'Full architecture: Home, Philosophy, Services hub plus 5 service pages, Areas Served hub plus 3 metro pages and 70 town pages, Real Work, Blog, Contact, Thank You and legal pages',
+      'Every page and template built as native Elementor Pro content the client\'s SEO team can edit',
+      'Python generator and idempotent WP-CLI deploy that rebuild the whole site from source',
+      '70 town pages written by hand across five different page structures',
+      'Looping video hero with a lighter encode served to phones',
+      'Sticky header with a Free Estimate button that opens a GoHighLevel form popup on every page',
+      'Inline GoHighLevel estimate form on contact, service and town pages, styled to the brand',
+      '24/7 emergency line repeated in the top bar, hero, storm sections and footer with one tap calling',
+      'Three long form articles of 1,500 or more words with internal and outside authority links',
+      'Scroll reveal motion that always finishes visible, and shows the full page if scripts are slow or blocked',
+      'A 105 second Calibre showcase film built from real captures of the live site',
+    ],
+    designHighlights: [
+      'Brand kit palette: Deep Teal #0F3D3E, Harvest Gold #C9A227 and Ivory #F4F1E8',
+      'The brand\'s own Arsenal SC and Lora typefaces, with gold italic accents in every headline',
+      'Rounded inset sections and double gold framed cards as the recurring motif',
+      'Evergreen badge logo in the header, footer and favicon set',
+      'Storm damage bands in deep teal that make the emergency path impossible to miss',
+      'Mobile first layouts with 44 pixel tap targets and buttons that wrap instead of overflowing',
+    ],
+    seoFoundation: [
+      'Unique title of 60 characters or fewer and meta description of 120 to 160 characters on every indexable URL',
+      'One H1 per page and short plus long tail focus keywords set per page in Rank Math',
+      'Question style headings with direct answers, fact tables and an FAQ on service, metro and town pages',
+      'Custom schema plugin: HomeAndConstructionBusiness sitewide, Service scoped to each page\'s area, FAQPage, BreadcrumbList and BlogPosting',
+      'llms.txt summary for AI assistants, with noindexed pages filtered out of it',
+      'Town pages linked to their metro hub, their services and their nearest towns by real distance',
+      'Outside authority links to sources such as the ISA, Cornell Cooperative Extension, the National Weather Service and Dig Safely New York',
+      'XML sitemaps, self referencing canonicals, 404 monitoring and redirects configured before launch',
+      'Automated phrase overlap check: the closest pair of town pages shares under 6 percent of their six word phrases',
+    ],
+    performanceOptimizations: [
+      'Fixed: the GoHighLevel form never loaded in the popup or lower on long pages, because lazy loading kept its parked iframe from ever loading',
+      'Fixed: the form column squeezed to 190 pixels on phones; it now stacks and runs 274 pixels wide on a 320 pixel phone and 558 on tablets',
+      'Fixed: phones downloaded the full desktop hero video; a lighter mobile encode now swaps in automatically',
+      'Fixed: Rank Math\'s defaults dropped the business entity from inner pages, replaced by a custom schema plugin',
+      'Fixed: the host\'s llms.txt listed the noindexed Thank You page, now filtered out',
+      'Fixed: duplicate meta descriptions from the base theme, Elementor element cache serving stale sections and popup links rendering empty',
+      'Lab tests across 14 page types and five device classes: no horizontal overflow, layout shift under 0.1, phone homepage main content in about one second on a warm cache',
+      'Crawl of every URL at launch: zero missing titles, descriptions, H1s or alt text and zero broken links',
+    ],
+    businessImpactSummary:
+      'Ashton launched with a site that looks like the crew a homeowner would want in their yard and gives both kinds of customer an obvious next step: a 24/7 line for emergencies and a free estimate one tap away for everything else. Seventy towns across three metros each have a page of their own instead of a line in a list, the whole site speaks clearly to search engines and AI assistants, and the client\'s SEO team can keep editing every page in Elementor while Calibre can still rebuild the site from source.',
+    businessImpact: [
+      'One site serving three metros, Buffalo, Rochester and Syracuse, without blending them together',
+      '70 individually written town pages instead of one template copied 70 times',
+      'Emergency calls and free estimate requests each given their own clear path on every page',
+      'Every page editable in Elementor by the client\'s SEO team, with the source still rebuildable in one command',
+      'Structured data and llms.txt in place for search engines and AI answer engines from launch day',
+      'Launched only after a full crawl and multi device QA, with indexing switched on the day the real contact details went live',
+    ],
+    dataNote:
+      'The site launched on 28 November 2026, so there has not been enough time to measure rankings, traffic or leads honestly, and none are shown here. The figures on this page come from our own launch crawl and lab tests on the live site, not field data. Search Console and CRM results will be added once the data exists.',
+    faqs: [
+      {
+        question: 'What platform is the Ashton Tree Services website built on?',
+        answer:
+          'WordPress with the Hello Elementor theme and Elementor Pro, plus Rank Math, LiteSpeed Cache and Hostinger hosting. Every page, header, footer, popup and template is native Elementor content, so the client\'s SEO team can edit any section without a developer.',
+      },
+      {
+        question: 'How were 70 town pages kept from reading as duplicate content?',
+        answer:
+          'Each town was researched for its tree species, storm and lake effect patterns and a local angle, then written by hand and spread across five different page structures. An automated check compared every page against every other using six word phrase overlap, and the closest pair of town pages shares under 6 percent.',
+      },
+      {
+        question: 'How does the site handle emergency calls and free estimates?',
+        answer:
+          'Storm sections tell emergency visitors to skip the form and call, with the 24/7 number as a one tap link in the top bar, hero, storm bands, contact page and footer. Everyone else gets a Free Estimate button in the sticky header that opens a GoHighLevel form popup, plus an inline form on contact, service and town pages.',
+      },
+      {
+        question: 'What did Calibre Associates do for AI search and answer engines?',
+        answer:
+          'Service, metro and town pages open with a question style heading and a direct answer, followed by a fact table and an FAQ. A custom schema plugin outputs a HomeAndConstructionBusiness entity sitewide with Service, FAQPage, BreadcrumbList and BlogPosting schema, and an llms.txt summary describes the business, its services and its area for AI assistants.',
+      },
+      {
+        question: 'Who built the Ashton Tree Services website?',
+        answer:
+          'Calibre Associates designed and developed the site. Abhijeet Jain, Founder and CEO of Calibre Associates, built it, from the brand system and the Python to Elementor generator through to the launch on 28 November 2026.',
+      },
+    ],
+    results: [
+      { label: 'Total Live URLs', value: 91 },
+      { label: 'Indexable Pages & Posts', value: 88 },
+      { label: 'Hand Written Town Pages', value: 70 },
+      { label: 'Pages With Unique Title & Meta', value: 100, suffix: '%' },
+      { label: 'Device Classes Tested', value: 5 },
+      { label: 'Screen Widths Tested For The Lead Form', value: 7 },
+    ],
+  },
+  {
+    slug: 'apex-tree-service',
+    serviceSlug: 'website-development',
+    companyName: 'Apex Tree Service',
+    companyLogo: apexTreeLogo,
+    projectName: 'Apex Tree Service',
+    shortDescription:
+      'Apex Tree Service is a Rochester, New York tree company offering removal, trimming and pruning, stump grinding, 24/7 storm response and land clearing, on a premium Elementor Pro WordPress site with a scroll driven film hero, five service pages and 34 town pages across Monroe County.',
+    category: 'Premium Elementor Pro Tree Service Website',
+    portfolioCategory: 'Website Development',
+    platformTags: ['WordPress', 'Local Business'],
+    highlights: [
+      'Website Strategy',
+      'Brand Led UI Design',
+      'Scroll Film Hero',
+      'Elementor Pro Development',
+      'Local SEO Architecture',
+      'Answer Engine Optimization',
+      'Core Web Vitals',
+      'CRM Integration',
+    ],
+    liveUrl: 'https://apextreeservicesny.com/',
+    thumbnail: apexTreeThumbnail,
+    overview:
+      'Every tree job starts the same way: someone stands in the yard, looks up at a tree, and then looks the company up. Apex Tree Service came to Calibre Associates with a finished brand kit and a 31 page brand book that asks for calm, premium, ivory led layouts and bans loud or fear based messaging. We designed and built a website that earns that first look: a film hero that plays out as you scroll, five service pages, 34 town pages across Rochester and Monroe County, a 24/7 emergency line one tap away and a free, written, itemized estimate on every page, all editable by the client in Elementor.',
+    about: {
+      business: 'Tree Removal, Trimming, Stump Grinding, Storm Response & Land Clearing',
+      industry: 'Tree Services & Arboriculture',
+      location: 'Rochester & Monroe County, New York',
+    },
+    goals: [
+      'Look like the premium, established crew Apex is from the first scroll, not like another template contractor site',
+      'Make a 24/7 storm call and a planned free estimate equally easy on every page',
+      'Give Rochester and each surrounding town a page that genuinely speaks to it',
+      'Stay editable in Elementor after handover, with no locked custom theme',
+      'Be understood by search engines and AI assistants from day one',
+      'Load fast on a phone in a backyard, not only on office wifi',
+    ],
+    challenge:
+      'The brand book set a high bar: Summit Green, Canopy Green, Ivory, Bark and Stone, Outfit and Work Sans type, a faceted evergreen mark with a crossbar less "peak A" wordmark, no pills or rounded cards, and only imagery that shows proper PPE. The client wanted the hero to feel like a film, a crew climbing, a crane lifting a section of trunk, a clean lawn and the Apex name arriving at the end, and a scroll driven film is the most expensive thing to make smooth on a mid range phone. The first versions, built from stock footage frames drawn to a canvas, stuttered. Local pages had the opposite problem: 34 town pages written from one template read as duplicates to Google. The real phone number, email and GoHighLevel form also arrived after launch, so the site went live with clean placeholders and was switched over sitewide in a single deploy.',
+    strategy:
+      'We built the site as code and delivered it as native Elementor. A Python generator holds every line of copy, every town\'s ZIP codes, places and real neighbours, every section layout and all SEO metadata, and outputs each page, header, footer, popup and template as Elementor JSON. An idempotent WP-CLI script pushes it to WordPress by slug, writes Rank Math meta, media alt text and schema hints, clears the Elementor and LiteSpeed caches and smoke tests five page types, so a rerun updates the live site with no duplicates. Uniqueness comes from data, not synonyms: each town page draws on its own ZIP codes, roads and neighbouring towns, and its hero lead, storm section, call to action and seasonal calendar are picked from separate pools so neighbouring towns never share a layout or an opening line. A copy validator blocks any deploy that contains a hyphen, an em dash or machine sounding phrasing.',
+    solution:
+      'The homepage opens on a bespoke three shot film: a crew member climbing a maple on an autumn Rochester street, a crane lifting a section of trunk, then a raked, finished lawn as the four letters of APEX rise through their masks. It took ten rounds to make smooth. The final hero runs opacity, transforms and the letter masks on the browser\'s compositor through native CSS scroll timelines, with a JavaScript fallback for older browsers, and the poster image sits in the page HTML with high fetch priority while the three films load only after the page and the first scroll. The design follows the four words in the brand book, Precise, Premium, Calm and capable, Local: ivory led layouts with Summit Green bands, a chamfered peak corner cut into cards, buttons, images and the popup, a Bark ground line under images and eyebrows, services presented as an elevation index, rising tiers for the four step process (Look, Plan, Work, Clear), and area ledgers beside a live map of Rochester. The architecture covers Home, Philosophy, a Services hub with five service pages, an Areas hub with 34 town pages (Rochester plus 24 Monroe County towns, seven in Ontario and Livingston counties and two in Genesee County), a Blog with three long form guides, Contact, Real Work, Thank You and legal pages, 52 live pages in all. The (585) 488-6155 storm line appears as a tap to call link in the top bar, header, hero, storm band, every service and town page and the footer, and a Free Estimate button in every header opens a GoHighLevel form restyled to the brand inside GoHighLevel. Abhijeet Jain, Founder and CEO of Calibre Associates, designed and built the site, from the brand system and the scroll film hero to the launch.',
+    process: [
+      {
+        title: 'Brand system and first build',
+        description:
+          'Turned the brand kit into tokens, a type scale and motifs taken from the logo, then put Home, Philosophy, Services, Areas, Real Work, Blog and Contact live on a staging domain on 29 September 2026.',
+      },
+      {
+        title: 'The hero, in ten rounds',
+        description:
+          'Moved from a stock footage frame scrub to a bespoke three shot film driven by native CSS scroll animations, with per letter masks instead of an animated SVG draw, verified on a phone throttled to a quarter of its CPU speed.',
+      },
+      {
+        title: 'Client walkthrough fixes',
+        description:
+          'Fixed nine issues the client raised, from card contrast and a hidden image reveal bug to a rebuilt navigation lockup, and verified each one on the live site at the affected widths.',
+      },
+      {
+        title: 'SEO, AEO and GEO pass and launch',
+        description:
+          'Rewrote and validated every page, built the 34 town pages, configured Rank Math and a custom schema plugin, published llms.txt, connected apextreeservicesny.com and submitted 48 URLs through IndexNow on launch day, 22 November 2026.',
+      },
+      {
+        title: 'Real details, uniqueness and speed',
+        description:
+          'Switched in the real phone, email and GoHighLevel form sitewide on 28 November, cut town page overlap by half and raised homepage mobile PageSpeed performance from 68 to the mid 90s.',
+      },
+      {
+        title: 'Form styling and showcase film',
+        description:
+          'Restyled the estimate form to the palette inside GoHighLevel and produced a 109 second Calibre showcase film built from real captures of the live site.',
+      },
+    ],
+    screenshots: {
+      desktop: apexTreeDesktopScreenshot,
+      mobile: apexTreeMobileScreenshot,
+    },
+    features: [
+      'Scroll driven film hero: the climb, the lift and the clean finish, then the APEX wordmark',
+      'Full architecture: Home, Philosophy, Services hub plus 5 service pages, Areas hub plus 34 town pages, Blog with 3 long form guides, Contact, Real Work, Thank You and legal pages',
+      'Service pages with what is included, the signs you need the service, four steps, a map of where the crew works and FAQs',
+      'Town pages with local trees and weather, named roads and ZIP codes, a seasonal tree calendar, FAQs and links to real neighbouring towns',
+      'Every page and template built as native Elementor Pro content the client can edit',
+      'Python generator and idempotent WP-CLI deploy that rebuild the whole site from source',
+      '24/7 storm line as a one tap call link on every page, answered by a person',
+      'Free Estimate popup in every header plus inline GoHighLevel forms on home, contact, service and town pages',
+      'Estimate form restyled to the brand inside GoHighLevel and loaded only when a visitor is near it',
+      'A 109 second Calibre showcase film built from real captures of the live site',
+    ],
+    designHighlights: [
+      'Brand book palette: Summit #1E4A2C, Pine #2F6B3E, Canopy #6E9A66, Sage, Bark, Stone, Ivory #FAF8F2 and Charcoal',
+      'Outfit and Work Sans from the brand kit, served locally, with one headline phrase set bold in Pine',
+      'A chamfered peak corner cut into cards, buttons, images and the popup, and two tone facets taken from the evergreen mark',
+      'Services shown as an elevation index and the four step process as rising tiers, like a climb',
+      'Navigation logo rebuilt from the kit\'s own glyph outlines so "Tree Service" and "Rochester NY" read clearly at header size',
+      'A giant APEX wordmark in the footer, with the Calibre credit beneath',
+    ],
+    seoFoundation: [
+      'Unique title of 60 characters or fewer and meta description of 110 to 158 characters on every indexable URL',
+      'One H1 per page, a focus keyword plus long tail keywords per page, and alt text on every image',
+      'Question style headings with direct answers, at a glance fact rows on service pages and FAQ sets that no two pages share',
+      'Custom schema plugin: a HomeAndConstructionBusiness entity with four counties and 34 towns as areaServed, an offer catalog of five services, Service, FAQPage and BreadcrumbList',
+      'llms.txt summary for AI assistants, and robots.txt that explicitly allows GPTBot, ClaudeBot, PerplexityBot and Google-Extended',
+      'Every indexable page links to at least one outside authority, such as the ISA, OSHA or the National Weather Service',
+      'Rank Math configured end to end, XML sitemaps with images, self referencing canonicals and noindex on Real Work, Thank You and legal pages',
+      'Five word phrase overlap check: the highest overlap between any two pages is 0.25, down from 0.51',
+    ],
+    performanceOptimizations: [
+      'Fixed: homepage Largest Contentful Paint of 8 seconds on mobile; the poster now ships in the HTML with high fetch priority and a 960 pixel phone file',
+      'Fixed: hero lag on phones; three video layers now run on native CSS scroll timelines on the compositor',
+      'Fixed: the GoHighLevel form never loading far down long pages; forms now mount by script when a visitor is near',
+      'Fixed: business details missing from schema and a page sitemap with zero images, which now lists 67',
+      'Fixed: blank buttons in dark sections, muted text in green cards and blog thumbnails shrinking on hover',
+      'Mobile PageSpeed lab scores of 93 to 99 for performance, and 100 for accessibility, best practices and SEO on every page tested',
+      '146 layout checks across 11 device types from a 320 pixel phone to a 1920 pixel desktop, with no horizontal overflow',
+      'Contact page best practices raised from 77 to 100 by loading the GoHighLevel form only when it is needed',
+    ],
+    businessImpactSummary:
+      'Apex launched with a website that looks like the crew works: precise, calm and capable. The film hero plays smoothly on phones without slowing the page, every visitor has an obvious next step, a call for storms and a free estimate for everything else, and Rochester and 33 surrounding towns each have a page written for their own trees, weather and streets. The client edits every page in Elementor, and Calibre can still rebuild the whole site from source.',
+    businessImpact: [
+      'A premium, brand led website that follows the client\'s 31 page brand book',
+      'A scroll film hero that plays smoothly on mid range phones without hurting load speed',
+      'Five service pages and 34 town pages, each written for its own job and place',
+      'A clear path for the storm call and for the planned free estimate on every page',
+      'Rank Math, structured data and llms.txt in place for search engines and AI assistants',
+      'Every page editable in Elementor by the client, with the source still able to rebuild it',
+    ],
+    dataNote:
+      'The site went live on 22 November 2026 and its real phone line and estimate form on 28 November, so there has not been enough time to measure rankings, traffic or leads honestly, and none are shown here. PageSpeed figures are lab results from our own launch tests, not field data. Search Console and CRM results will be added once the data exists.',
+    faqs: [
+      {
+        question: 'What platform is the Apex Tree Service website built on?',
+        answer:
+          'WordPress with the Hello Elementor theme and Elementor Pro, plus Rank Math, LiteSpeed Cache and Hostinger hosting. Every page and template is native Elementor content the client can edit, and a Python generator with a WP-CLI deploy can still rebuild the whole site from source.',
+      },
+      {
+        question: 'How does the scroll film hero stay smooth on phones?',
+        answer:
+          'The hero runs three video layers and per letter masks on the browser\'s compositor through native CSS scroll timelines, so nothing is set from JavaScript while scrolling. The poster image loads first with high fetch priority, and the films load only after the page and the first scroll. It was verified on a phone throttled to a quarter of its CPU speed.',
+      },
+      {
+        question: 'How were 34 town pages kept from reading as duplicates?',
+        answer:
+          'Each town page draws on its own ZIP codes, roads, neighbourhoods and real neighbouring towns, and its hero lead, storm section, call to action and seasonal calendar are picked from separate pools. A five word phrase overlap check cut the overlap between nearest twins from about 0.51 to 0.25 at most.',
+      },
+      {
+        question: 'Which areas does the Apex Tree Service website cover?',
+        answer:
+          'Rochester and 24 Monroe County towns, including Greece, Irondequoit, Brighton, Pittsford and Webster, plus Victor, Farmington, Canandaigua and Bloomfield in Ontario County, Avon, Lima and Caledonia in Livingston County, and Batavia and Le Roy in Genesee County.',
+      },
+      {
+        question: 'Who built the Apex Tree Service website?',
+        answer:
+          'Calibre Associates designed and developed the site. Abhijeet Jain, Founder and CEO of Calibre Associates, built it, from the brand system and the scroll film hero through to the launch on 22 November 2026.',
+      },
+    ],
+    results: [
+      { label: 'Live Pages', value: 52 },
+      { label: 'Town Pages', value: 34 },
+      { label: 'Homepage Mobile PageSpeed (Lab)', value: 94 },
+      { label: 'Accessibility, Best Practices & SEO (Lab)', value: 100 },
+      { label: 'Layout Checks Before Launch', value: 146 },
+      { label: 'Device Types Tested', value: 11 },
+    ],
   },
 ];

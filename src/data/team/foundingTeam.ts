@@ -156,6 +156,8 @@ export const foundingTeam: FoundingTeamMember[] = [
     ],
     projectsVariant: 'cards',
     projects: [
+      { serviceSlug: 'website-development', slug: 'apex-tree-service' },
+      { serviceSlug: 'website-development', slug: 'ashton-tree-services-ny' },
       { serviceSlug: 'website-development', slug: '716-lawn-care' },
       { serviceSlug: 'website-development', slug: 'kp-landscaping' },
       { serviceSlug: 'website-development', slug: 'tree-craft-tree-services' },

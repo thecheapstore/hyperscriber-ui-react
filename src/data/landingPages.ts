@@ -219,6 +219,8 @@ export const industryPages: IndustryPage[] = [
         { serviceSlug: "website-development", slug: "tree-craft-tree-services" },
         { serviceSlug: "website-development", slug: "arborix-tree-services" },
         { serviceSlug: "website-development", slug: "branch-experts-rochester" },
+        { serviceSlug: "website-development", slug: "ashton-tree-services-ny" },
+        { serviceSlug: "website-development", slug: "apex-tree-service" },
       ],
       seoTitle: "Tree service SEO and Google Business Profile case studies",
       seoIntro:
@@ -748,6 +750,7 @@ export const locationPages: LocationPage[] = [
         { serviceSlug: "website-development", slug: "buffalo-deck-builders" },
         { serviceSlug: "website-development", slug: "rr-landscaping" },
         { serviceSlug: "website-development", slug: "branch-experts-rochester" },
+        { serviceSlug: "website-development", slug: "ashton-tree-services-ny" },
       ],
     },
     quickFacts: [
