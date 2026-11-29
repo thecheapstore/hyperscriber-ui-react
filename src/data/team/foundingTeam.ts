@@ -156,14 +156,14 @@ export const foundingTeam: FoundingTeamMember[] = [
     ],
     projectsVariant: 'cards',
     projects: [
-      { serviceSlug: 'website-development', slug: 'apex-tree-service' },
-      { serviceSlug: 'website-development', slug: 'ashton-tree-services-ny' },
       { serviceSlug: 'website-development', slug: '716-lawn-care' },
-      { serviceSlug: 'website-development', slug: 'kp-landscaping' },
-      { serviceSlug: 'website-development', slug: 'tree-craft-tree-services' },
-      { serviceSlug: 'website-development', slug: 'wny-tree-specialists' },
       { serviceSlug: 'website-development', slug: 'rr-landscaping' },
       { serviceSlug: 'website-development', slug: 'manasvi-pathak' },
+      { serviceSlug: 'website-development', slug: 'apex-tree-service' },
+      { serviceSlug: 'website-development', slug: 'ashton-tree-services-ny' },
+      { serviceSlug: 'website-development', slug: 'kp-landscaping' },
+      { serviceSlug: 'website-development', slug: 'buffalo-deck-builders' },
+      { serviceSlug: 'website-development', slug: 'tree-craft-tree-services' },
     ],
     philosophyHeading: 'Systems Over Effort',
     philosophyPoints: [
@@ -711,14 +711,14 @@ export const foundingTeam: FoundingTeamMember[] = [
     name: 'Tej Pratap',
     roleLine: 'Manager, Calibre Associates',
     jobTitle: 'Performance Marketing Manager',
-    title: 'Performance Marketing Manager & Trainer',
-    heroImageAlt: 'Tej Pratap, Manager and performance marketing specialist at Calibre Associates',
+    title: 'Performance Marketing Manager, Trainer & WordPress Developer',
+    heroImageAlt: 'Tej Pratap, Manager, performance marketer and WordPress developer at Calibre Associates',
     image: tejImg,
     cardIntro:
-      'Performance marketer with more than five years turning Meta and Google Ads, SEO and WordPress into measurable business growth, including SEO for tree service companies.',
+      'Performance marketer, trainer and WordPress developer with more than five years in Meta and Google Ads and SEO, who built three tree service websites from scratch on WordPress and Elementor.',
     cardBadges: ['Performance Marketing', 'Meta Ads', 'Google Ads'],
     heroBadges: [
-      'Performance Marketing', 'Meta Ads', 'Google Ads', 'SEO', 'SEO for Tree Service Companies', 'WordPress',
+      'Performance Marketing', 'Meta Ads', 'Google Ads', 'SEO', 'SEO for Tree Service Companies', 'WordPress', 'Elementor Development',
       'Content Marketing', 'Lead Generation', 'Digital Strategy', 'Team Leadership', 'Campaign Optimization',
     ],
     primaryCta: { label: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/tejpratap-kanwliya/', external: true },
@@ -728,20 +728,20 @@ export const foundingTeam: FoundingTeamMember[] = [
     aboutParagraphs: [
       "I've always been drawn to strategic digital marketing, not just running ads and hoping for the best. Over more than five years I've built experience across performance marketing, WordPress development, SEO, Meta Ads, Google Ads, content marketing and ecommerce.",
       'As Manager at Calibre Associates, I work closely with our team to make sure every campaign is tied to a real business outcome, not just impressions.',
-      'Two recent projects show how I work. I served as Performance Manager on the Arborix Tree Services and Branch Experts Rochester websites, two tree service sites built on a hub and spoke SEO architecture with more than 60 location pages each. My side of the work was the internal linking between the hub and every town page, the schema markup, page speed and conversion tracking.',
+      'Three recent projects show how I work. I built the WNY Tree Specialists, Branch Experts Rochester and Arborix Tree Services websites from scratch on WordPress and Elementor. Branch Experts and Arborix each run on a hub and spoke SEO architecture with more than 60 location pages, and WNY Tree Specialists covers a five county service area from Buffalo to greater Rochester. I handled each build end to end, from page structure and design to the internal linking between hubs and town pages, schema markup, page speed and conversion tracking.',
       'That is the approach I bring to any local service company: structure the site so every location page earns its place in search, then measure what it produces.',
     ],
     journey: [
       'Digital Marketing', 'WordPress Development', 'SEO & Organic Growth', 'Performance Advertising',
       'Ecommerce Experience', 'Marketing Training', 'Manager, Calibre Associates',
-      'Performance Manager, Arborix Tree Services and Branch Experts Rochester', 'Helping Businesses Scale',
+      'Built WNY Tree Specialists, Branch Experts Rochester and Arborix Tree Services from scratch', 'Helping Businesses Scale',
     ],
     whatIDo: [
       { title: 'Performance Marketing', description: 'Running Meta and Google campaigns optimized for real conversions.' },
       { title: 'Search Engine Optimization', description: 'Improving organic visibility and rankings through structured SEO.' },
       { title: 'SEO for Tree Service Companies', description: 'Hub and spoke site structures, location pages, internal linking and schema for tree service websites.' },
       { title: 'Google & Meta Advertising', description: 'Managing paid campaigns across search, display and social.' },
-      { title: 'WordPress Development', description: 'Building and optimizing WordPress sites for speed and conversion.' },
+      { title: 'WordPress and Elementor Development', description: 'Building WordPress and Elementor websites from scratch, tuned for speed, local SEO and conversion.' },
       { title: 'Content Marketing', description: 'Planning content that supports both SEO and paid performance.' },
     ],
     techStack: [
@@ -752,9 +752,9 @@ export const foundingTeam: FoundingTeamMember[] = [
     ],
     projectsVariant: 'cards',
     projects: [
-      { serviceSlug: 'website-development', slug: 'arborix-tree-services' },
-      { serviceSlug: 'website-development', slug: 'branch-experts-rochester' },
       { serviceSlug: 'website-development', slug: 'wny-tree-specialists' },
+      { serviceSlug: 'website-development', slug: 'branch-experts-rochester' },
+      { serviceSlug: 'website-development', slug: 'arborix-tree-services' },
     ],
     relatedLinksHeading: 'Related Services and Case Studies',
     relatedLinks: [
@@ -762,6 +762,11 @@ export const foundingTeam: FoundingTeamMember[] = [
         label: 'Marketing for tree service companies',
         href: '/industries/tree-service-marketing',
         description: 'Hub and spoke SEO and lead generation for tree service businesses.',
+      },
+      {
+        label: 'WNY Tree Specialists website case study',
+        href: '/services/website-development/projects/wny-tree-specialists',
+        description: 'A five county tree service website built from scratch on WordPress.',
       },
       {
         label: 'Arborix Tree Services website and SEO case study',
@@ -808,17 +813,17 @@ export const foundingTeam: FoundingTeamMember[] = [
     ],
     knowsAbout: [
       'Performance Marketing', 'Meta Ads', 'Google Ads', 'SEO', 'SEO for Tree Service Companies',
-      'Local SEO', 'Hub and Spoke SEO Architecture', 'WordPress Development', 'Conversion Tracking',
+      'Local SEO', 'Hub and Spoke SEO Architecture', 'WordPress Development', 'Elementor', 'Conversion Tracking',
       'Content Marketing',
     ],
     metaTitle: 'Tej Pratap | Performance Marketing Manager | Calibre',
     metaDescription:
-      'Tej Pratap is a performance marketing manager at Calibre Associates with more than five years in Meta Ads, Google Ads and SEO for tree service companies.',
+      'Tej Pratap is a performance marketing manager, trainer and WordPress developer at Calibre Associates who builds and markets tree service websites.',
     faqs: [
       {
         question: 'Who is Tej Pratap?',
         answer:
-          'Tej Pratap is a Manager and performance marketer at Calibre Associates with more than five years of experience in Meta Ads, Google Ads, SEO, WordPress development and content marketing. He also works as a trainer and ties every campaign to a measurable business outcome such as calls, leads or sales.',
+          'Tej Pratap is a Manager, performance marketer, trainer and WordPress developer at Calibre Associates with more than five years of experience in Meta Ads, Google Ads, SEO, WordPress and Elementor development and content marketing. He built the WNY Tree Specialists, Branch Experts Rochester and Arborix Tree Services websites from scratch and ties every campaign to a measurable business outcome such as calls, leads or sales.',
       },
       {
         question: 'What does a performance marketing manager at Calibre Associates do?',
@@ -828,7 +833,7 @@ export const foundingTeam: FoundingTeamMember[] = [
       {
         question: 'Does Tej Pratap do SEO for tree service companies?',
         answer:
-          'Yes. Tej Pratap served as Performance Manager on the Arborix Tree Services and Branch Experts Rochester websites, each built with a hub and spoke SEO architecture and more than 60 location pages. His work covers internal linking, schema markup, page speed and tracking for tree service businesses.',
+          'Yes. Tej Pratap built the Arborix Tree Services and Branch Experts Rochester websites from scratch on WordPress and Elementor, each with a hub and spoke SEO architecture and more than 60 location pages, and he also built WNY Tree Specialists. His work covers site structure, internal linking, schema markup, page speed and tracking for tree service businesses.',
       },
       {
         question: 'What is hub and spoke SEO for a tree service website?',
@@ -838,7 +843,7 @@ export const foundingTeam: FoundingTeamMember[] = [
       {
         question: 'Which websites has Tej Pratap worked on at Calibre Associates?',
         answer:
-          'Tej Pratap has worked on tree service websites including Arborix Tree Services, Branch Experts Rochester and WNY Tree Specialists. Each case study is published on the Calibre Associates website, with details of the site structure, SEO approach and local service area targeting.',
+          'Tej Pratap built the WNY Tree Specialists, Branch Experts Rochester and Arborix Tree Services websites from scratch on WordPress and Elementor. Each case study is published on the Calibre Associates website, with details of the site structure, SEO approach and local service area targeting.',
       },
     ],
   },
