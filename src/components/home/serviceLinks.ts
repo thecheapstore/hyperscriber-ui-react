@@ -15,5 +15,6 @@ export const SERVICE_LINKS: ServiceLink[] = [
   { path: '/services/lead-generation-paid-advertising/', anchor: 'lead generation and paid advertising', name: 'Lead Generation and Paid Advertising' },
   { path: '/services/ai-automation-solutions/', anchor: 'AI automation for small business', name: 'AI Automation and Solutions' },
   { path: '/services/brand-identity-development/', anchor: 'brand identity development', name: 'Brand Identity Development' },
+  { path: '/services/talent-management-influencer-marketing/', anchor: 'talent management and influencer marketing in India', name: 'Talent Management and Influencer Marketing' },
   { path: '/services/application-software-development/', anchor: 'custom application and software development', name: 'Application and Software Development' },
 ];

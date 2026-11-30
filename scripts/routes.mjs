@@ -11,7 +11,7 @@ const all = (text, re) => [...text.matchAll(re)].map((m) => m.slice(1));
 
 const STATIC_ROUTES = [
   '/', '/services', '/portfolio', '/why-us', '/our-team', '/faq', '/contact',
-  '/privacy-policy', '/terms-conditions',
+  '/privacy-policy', '/terms-conditions', '/free-website-checklist',
 ];
 
 const PROJECT_FILES = [

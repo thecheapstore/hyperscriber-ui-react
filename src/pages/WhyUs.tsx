@@ -17,7 +17,7 @@ import { pageTransition } from '@/lib/motion';
 
 const companyStats = [
   { label: 'Countries Served', value: 2 },
-  { label: 'Core Services Under One Team', value: 8 },
+  { label: 'Core Services Under One Team', value: 9 },
   { label: 'Offices in Lucknow and Buffalo', value: 2 },
   { label: 'Local Service Websites in Our Portfolio', value: 10, suffix: '+' },
 ];

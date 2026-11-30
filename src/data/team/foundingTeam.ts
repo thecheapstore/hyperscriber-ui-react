@@ -458,16 +458,17 @@ export const foundingTeam: FoundingTeamMember[] = [
     cardBadges: ['Actress', 'Fashion Model', 'UGC Creator', 'Talent Manager'],
     heroBadges: [
       'Actress in Agra', 'Fashion Model', 'UGC Creator', 'Brand Representative', 'On Camera Talent',
-      'Commercial Acting', 'Runway and Editorial', 'Talent Manager', 'Creator Partnerships',
+      'Commercial Acting', 'Runway and Editorial', 'Bridal and Jewellery Model', 'Talent Manager', 'Creator Partnerships',
       'Beauty Creator', 'Fashion Creator', 'Lifestyle Creator',
     ],
     primaryCta: { label: 'Connect on LinkedIn', href: MANASVI_LINKEDIN, external: true },
-    secondaryCta: { label: 'Email Manasvi', href: 'mailto:manasvipathak002@gmail.com', external: true },
+    secondaryCta: { label: 'Email Manasvi', href: 'mailto:manasvi@calibreassociates.com', external: true },
     sameAs: [MANASVI_LINKEDIN, MANASVI_INSTAGRAM, MANASVI_SITE],
     aboutHeading: 'From Agra Runways to Brand Campaigns, Built on Authentic Stories.',
     aboutParagraphs: [
       'I am Manasvi Pathak, an actress, fashion model and UGC creator based in Agra, Uttar Pradesh, with more than five years in front of the camera. I work on commercial ad films, fashion editorials and runway, and creator content such as talking head videos, Reels and product videos for brands.',
-      'My brand work includes collaborations with Bomsheep, Kapda Mandir, KD Marketing, Frankfinn Agra, VJ Jewellers, Woman Central, GMB Sweets, Creative Tigers, Priya Living and DoubleTree by Hilton Agra, along with a role in the film Tu Meri Main Tera and a runway appearance at Taj Mahotsav in Agra. A Kapda Mandir bridal fashion shoot and a VJ Jewellers jewellery campaign are written up as case studies on my portfolio site.',
+      'My brand work includes collaborations with A.P Jewellers, Togetha Club, Kapda Mandir, VJ Jewellers, DoubleTree by Hilton Agra, Woman Central, Priya Living, CollabX, Bomsheep, KD Marketing, Frankfinn Agra, GMB Sweets and Creative Tigers, along with a role in the film Tu Meri Main Tera and a runway appearance at Taj Mahotsav in Agra.',
+      'My most recent work includes a Diwali jewellery campaign for A.P Jewellers in Agra, produced by Ubhar, a UGC style testimonial for the travel community Togetha Club filmed on my first solo trip to Manali, and bridal and glam looks with the Agra makeup artists Face Stories by Priyanka and Makeup by Kajal. These, along with the Kapda Mandir bridal fashion shoot, the VJ Jewellers jewellery campaign, the DoubleTree by Hilton Agra campaign and my CollabX UGC work, are written up as case studies on my portfolio site.',
       'Since January 2026 I have also been Co Founder and Talent Manager at Calibre Associates. I lead talent management and brand representation, contribute to creative direction, and coordinate creators, models, actors and on camera talent for brand campaigns, managing each creator partnership from outreach through execution.',
       'Years of being the talent taught me that fit matters more than follower count. A UGC creator is not the same as an influencer, and the right face for a campaign is the one whose audience, style and values already match the brand. That is the lens I bring when I brief, shortlist and manage talent.',
     ],
@@ -481,6 +482,9 @@ export const foundingTeam: FoundingTeamMember[] = [
       'Runway at Taj Mahotsav, Agra',
       'Oct 2025: Woman Central and Priya Living',
       'Jan 2026: Co Founder and Talent Manager, Calibre Associates',
+      'Jan to Feb 2026: DoubleTree by Hilton Agra Campaign and CollabX UGC',
+      'Sep 2026: Emerald Glam Look with Makeup by Kajal',
+      'Nov 2026: A.P Jewellers Diwali Campaign, Togetha Club Testimonial and a Royal Bridal Shoot',
     ],
     whatIDo: [
       { title: 'Commercial Acting for Ad Films', description: 'Bringing characters and brand narratives to life on camera for ad films and commercial campaigns.' },
@@ -502,6 +506,11 @@ export const foundingTeam: FoundingTeamMember[] = [
     secondaryPortfolioCta: { label: 'Work With Manasvi', href: 'https://manasvipathak.netlify.app/contact', external: true },
     relatedLinksHeading: 'Work With Manasvi',
     relatedLinks: [
+      {
+        label: 'Talent management and influencer marketing in India',
+        href: '/services/talent-management-influencer-marketing',
+        description: 'The Calibre Associates service Manasvi leads: influencers, UGC creators, models and actors for brands.',
+      },
       {
         label: 'Actress in Agra',
         href: 'https://manasvipathak.netlify.app/actress-agra',
@@ -542,6 +551,36 @@ export const foundingTeam: FoundingTeamMember[] = [
         label: 'VJ Jewellers jewellery campaign case study',
         href: 'https://manasvipathak.netlify.app/work/vj-jewellers-jewellery-campaign',
         description: 'Case study of the jewellery campaign for VJ Jewellers.',
+        external: true,
+      },
+      {
+        label: 'A.P Jewellers Diwali campaign case study',
+        href: 'https://manasvipathak.netlify.app/work/ap-jewellers-diwali-campaign',
+        description: 'A Diwali jewellery campaign in Agra, produced by Ubhar: two reels and campaign stills.',
+        external: true,
+      },
+      {
+        label: 'Togetha Club travel testimonial case study',
+        href: 'https://manasvipathak.netlify.app/work/togetha-club-solo-trip-testimonial',
+        description: 'A UGC style testimonial filmed on her first solo trip to Manali.',
+        external: true,
+      },
+      {
+        label: 'Royal bridal makeup shoot case study',
+        href: 'https://manasvipathak.netlify.app/work/royal-bridal-makeup-shoot-agra',
+        description: 'An ivory and gold bridal look with Face Stories by Priyanka in Agra.',
+        external: true,
+      },
+      {
+        label: 'DoubleTree by Hilton Agra campaign case study',
+        href: 'https://manasvipathak.netlify.app/work/doubletree-hilton-agra-campaign',
+        description: 'Campaign model for a Galentine and Valentine hospitality campaign.',
+        external: true,
+      },
+      {
+        label: 'CollabX UGC content case study',
+        href: 'https://manasvipathak.netlify.app/work/collabx-ugc-content',
+        description: 'Talking head and testimonial style UGC for performance marketing.',
         external: true,
       },
       {
@@ -595,7 +634,7 @@ export const foundingTeam: FoundingTeamMember[] = [
     finalCtaHeading: "Let's Create Something Memorable.",
     finalCtaButtons: [
       { label: 'Connect on LinkedIn', href: MANASVI_LINKEDIN, external: true },
-      { label: 'Email Manasvi', href: 'mailto:manasvipathak002@gmail.com', external: true },
+      { label: 'Email Manasvi', href: 'mailto:manasvi@calibreassociates.com', external: true },
       { label: 'Explore Portfolio', href: 'https://manasvipathak.netlify.app/', external: true },
     ],
     achievements: [
@@ -610,6 +649,34 @@ export const foundingTeam: FoundingTeamMember[] = [
     achievementsHeading: 'Featured Achievements',
     achievementsPosition: 'after-journey',
     experience: [
+      {
+        role: 'Campaign Model',
+        org: 'A.P Jewellers, produced by Ubhar',
+        period: 'Nov 2026',
+        location: 'Agra, India',
+        detail: 'Modelled jewellery for a Diwali campaign of two reels and stills, with diyas, rangoli, cards and gifting.',
+      },
+      {
+        role: 'Bridal Model',
+        org: 'Face Stories by Priyanka',
+        period: 'Nov 2026',
+        location: 'Agra, India',
+        detail: 'Modelled a royal bridal look in an ivory and gold lehenga with emerald jewellery, photographed by Mayank.',
+      },
+      {
+        role: 'UGC Testimonial Creator',
+        org: 'Togetha Club',
+        period: 'Nov 2026',
+        location: 'Manali, India',
+        detail: 'Recorded a talking head testimonial on her first solo trip, for a travel community by Unplanned Diaries.',
+      },
+      {
+        role: 'Model',
+        org: 'Makeup by Kajal',
+        period: 'Sep 2026',
+        location: 'Agra, India',
+        detail: 'Modelled a carnival inspired glam look styled with emerald, elephant inspired jewellery from A.P Jewellers.',
+      },
       {
         role: 'Co Founder and Talent Manager',
         org: 'Calibre Associates',
@@ -630,13 +697,27 @@ export const foundingTeam: FoundingTeamMember[] = [
         period: 'Oct 2025 to present',
         location: 'Agra, India',
       },
-      { role: 'Marketing Head', org: 'Kaushambi Foundation' },
-      { role: 'Professional Model', org: 'RS Modelling Agency, Creative Tigers' },
+      {
+        role: 'Campaign Model',
+        org: 'DoubleTree by Hilton Agra',
+        period: 'Jan 2026 to Feb 2026',
+        location: 'Agra, India',
+        detail: 'Created lifestyle visual content for a Galentine and Valentine hospitality campaign.',
+      },
+      {
+        role: 'UGC Content Creator',
+        org: 'Digital Web Solutions and CollabX',
+        period: 'Jan 2026 to Feb 2026',
+        location: 'Remote',
+        detail: 'Talking head and testimonial style videos made for digital advertising and performance marketing.',
+      },
+      { role: 'Marketing Head', org: 'Kaushambi Foundation', period: 'Aug 2025 to present', location: 'Agra, India' },
+      { role: 'Professional Model', org: 'RS Modelling Agency, Creative Tigers', period: 'Jun 2025 to present', location: 'Agra, India' },
       { role: 'Creative Collaborator', org: 'US Based Marketing Company' },
       { role: 'Film', org: 'Tu Meri Main Tera' },
     ],
     industries: [
-      'Beauty', 'Fashion', 'Lifestyle', 'Jewellery', 'Hospitality', 'Real Estate',
+      'Beauty', 'Fashion', 'Bridal Wear', 'Lifestyle', 'Jewellery', 'Hospitality', 'Travel', 'Real Estate',
       'Commercial Advertising', 'Luxury Brands', 'Personal Branding', 'Digital Campaigns', 'Social Media', 'UGC Campaigns',
     ],
     talentIntro: {
@@ -687,7 +768,7 @@ export const foundingTeam: FoundingTeamMember[] = [
       {
         question: 'Which brands has Manasvi Pathak worked with?',
         answer:
-          'Manasvi Pathak has collaborated with Bomsheep, Kapda Mandir, KD Marketing, Frankfinn Agra, VJ Jewellers, Woman Central, GMB Sweets, Creative Tigers, Priya Living and DoubleTree by Hilton Agra. Case studies for a Kapda Mandir bridal fashion shoot and a VJ Jewellers jewellery campaign are on her portfolio site.',
+          'Manasvi Pathak has collaborated with A.P Jewellers, Togetha Club, Kapda Mandir, VJ Jewellers, DoubleTree by Hilton Agra, Woman Central, Priya Living, CollabX, Bomsheep, KD Marketing, Frankfinn Agra, GMB Sweets and Creative Tigers, and with the Agra makeup artists Face Stories by Priyanka and Makeup by Kajal. Her most recent work, in November 2026, includes a Diwali jewellery campaign for A.P Jewellers produced by Ubhar and a travel testimonial for Togetha Club. Case studies for these campaigns are on her portfolio site.',
       },
       {
         question: 'What does Manasvi Pathak do at Calibre Associates?',

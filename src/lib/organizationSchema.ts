@@ -106,6 +106,7 @@ export const buildOrganizationSchema = () => ({
           ['Lead Generation and Paid Advertising', '/services/lead-generation-paid-advertising'],
           ['AI Automation and Solutions', '/services/ai-automation-solutions'],
           ['Brand Identity Development', '/services/brand-identity-development'],
+          ['Talent Management and Influencer Marketing', '/services/talent-management-influencer-marketing'],
           ['Application and Software Development', '/services/application-software-development'],
         ].map(([name, path]) => ({
           '@type': 'Offer',

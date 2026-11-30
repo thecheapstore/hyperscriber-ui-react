@@ -64,6 +64,7 @@ const Footer = () => {
                 { name: 'Our Team', path: '/our-team' },
                 { name: 'Insights', path: 'https://insights.calibreassociates.com/articles/', external: true },
                 { name: 'FAQ', path: '/faq' },
+                { name: 'Free Website Checklist', path: '/free-website-checklist' },
                 { name: 'Contact', path: '/contact' },
                 { name: 'Terms & Conditions', path: '/terms-conditions' },
                 { name: 'Privacy Policy', path: '/privacy-policy' },
@@ -111,6 +112,7 @@ const Footer = () => {
                 { name: 'Lead Generation & Paid Advertising', path: '/services/lead-generation-paid-advertising' },
                 { name: 'AI Automation & Solutions', path: '/services/ai-automation-solutions' },
                 { name: 'Brand Identity Development', path: '/services/brand-identity-development' },
+                { name: 'Talent Management & Influencer Marketing', path: '/services/talent-management-influencer-marketing' },
                 { name: 'Application & Software Development', path: '/services/application-software-development' },
               ].map((service) => (
                 <li key={service.name}>

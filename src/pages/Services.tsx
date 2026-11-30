@@ -21,7 +21,7 @@ const SERVICES_FAQS: FAQItem[] = [
   {
     question: 'What digital marketing services does Calibre Associates offer?',
     answer:
-      'We offer eight services: website development, local SEO, social media marketing, video editing, lead generation and paid advertising, AI automation, brand identity development, and custom application and software development. You can hire us for one service or combine several under one plan.',
+      'We offer nine services: website development, local SEO, social media marketing, video editing, lead generation and paid advertising, AI automation, brand identity development, talent management and influencer marketing (India only), and custom application and software development. You can hire us for one service or combine several under one plan.',
   },
   {
     question: 'How much do digital marketing services cost?',

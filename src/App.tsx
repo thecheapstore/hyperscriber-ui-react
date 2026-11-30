@@ -25,6 +25,8 @@ const VideoEditing = lazy(() => import("@/pages/VideoEditing"));
 const LeadGeneration = lazy(() => import("@/pages/LeadGeneration"));
 const AIAutomation = lazy(() => import("@/pages/AIAutomation"));
 const BrandIdentityDevelopment = lazy(() => import("@/pages/BrandIdentityDevelopment"));
+const TalentManagementInfluencerMarketing = lazy(() => import("@/pages/TalentManagementInfluencerMarketing"));
+const FreeWebsiteChecklist = lazy(() => import("@/pages/FreeWebsiteChecklist"));
 const CaseStudy = lazy(() => import("@/pages/CaseStudy"));
 const Portfolio = lazy(() => import("@/pages/Portfolio"));
 const IndustryPage = lazy(() => import("@/pages/IndustryPage"));
@@ -77,6 +79,7 @@ const AnimatedRoutes = () => {
         <Route path="/services/lead-generation-paid-advertising" element={<LeadGeneration />} />
         <Route path="/services/ai-automation-solutions" element={<AIAutomation />} />
         <Route path="/services/brand-identity-development" element={<BrandIdentityDevelopment />} />
+        <Route path="/services/talent-management-influencer-marketing" element={<TalentManagementInfluencerMarketing />} />
         <Route path="/services/:serviceSlug/projects/:projectSlug" element={<CaseStudy />} />
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/industries/:industrySlug" element={<IndustryPage />} />
@@ -85,6 +88,7 @@ const AnimatedRoutes = () => {
         <Route path="/our-team" element={<OurTeam />} />
         <Route path="/our-team/:slug" element={<TeamProfile />} />
         <Route path="/faq" element={<Faq />} />
+        <Route path="/free-website-checklist" element={<FreeWebsiteChecklist />} />
         <Route path="/why-us" element={<WhyUs />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/terms-conditions" element={<TermsConditions />} />

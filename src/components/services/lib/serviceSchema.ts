@@ -13,7 +13,11 @@ export const getServiceSeo = (service: Service) => ({
 });
 
 /** BreadcrumbList, Service and FAQPage JSON-LD for a service page, all URLs in canonical trailing slash form. */
-export const buildServiceJsonLd = (service: Service, faqs: FAQItem[]) => {
+export const buildServiceJsonLd = (
+  service: Service,
+  faqs: FAQItem[],
+  countries: string[] = ['India', 'United States'],
+) => {
   const path = servicePath(service);
   return [
     breadcrumbSchema([
@@ -30,10 +34,7 @@ export const buildServiceJsonLd = (service: Service, faqs: FAQItem[]) => {
       description: service.seoDescription ?? service.description,
       url: absUrl(path),
       provider: { '@id': `${SITE_URL}/#organization` },
-      areaServed: [
-        { '@type': 'Country', name: 'India' },
-        { '@type': 'Country', name: 'United States' },
-      ],
+      areaServed: countries.map((name) => ({ '@type': 'Country', name })),
     },
     buildFaqSchema(faqs),
   ];

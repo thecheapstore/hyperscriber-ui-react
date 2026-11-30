@@ -1,6 +1,6 @@
 import { services } from '@/components/services/data/services';
 
-// Explicit order for the nav dropdown / mobile accordion, all 8 services.
+// Explicit order for the nav dropdown / mobile accordion, all 9 services.
 const DROPDOWN_SLUGS = [
   'website-development',
   'social-media-marketing',
@@ -9,6 +9,7 @@ const DROPDOWN_SLUGS = [
   'lead-generation-paid-advertising',
   'ai-automation-solutions',
   'brand-identity-development',
+  'talent-management-influencer-marketing',
   'application-software-development',
 ] as const;
 

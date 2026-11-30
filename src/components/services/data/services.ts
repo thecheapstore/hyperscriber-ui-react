@@ -4,12 +4,14 @@ import {
   TrendingUp, ShieldCheck, Smartphone, Clock, LifeBuoy,
   DollarSign, Filter, ClipboardCheck, FlaskConical, MousePointerClick, Rocket,
   Blocks, Plug, Timer, Gauge, Activity, Palette, Sparkles, Wand2, Film,
+  Users, Star, Handshake, UserCheck, Megaphone, Globe,
 } from 'lucide-react';
 import { Service } from '../types/service';
 import { applicationSoftwareFaqs } from './faqs';
 import React from 'react';
 import websiteDevPreview from '@/assets/images/mockup-website.webp';
 import brandIdentityPreview from '@/assets/portfolio/brand-identity/plume/01_hero.webp';
+import talentManagerPreview from '@/assets/services/talent-management-influencer-marketing-hero.webp';
 
 export const services: Service[] = [
   {
@@ -163,7 +165,7 @@ export const services: Service[] = [
       { label: "Published Case Studies", value: 32, suffix: "" },
       { label: "Markets Served", value: 2, suffix: "" },
       { label: "Specialists on the Team", value: 6, suffix: "" },
-      { label: "Services Under One Roof", value: 8, suffix: "" }
+      { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [],
     whyChooseReasons: [
@@ -246,7 +248,7 @@ export const services: Service[] = [
       { label: "Published Case Studies", value: 32, suffix: "" },
       { label: "Markets Served", value: 2, suffix: "" },
       { label: "Specialists on the Team", value: 6, suffix: "" },
-      { label: "Services Under One Roof", value: 8, suffix: "" }
+      { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [
       { label: "Reels", description: "Short form video content built for reach and engagement." },
@@ -406,7 +408,7 @@ export const services: Service[] = [
       { label: "Published Case Studies", value: 32, suffix: "" },
       { label: "Markets Served", value: 2, suffix: "" },
       { label: "Specialists on the Team", value: 6, suffix: "" },
-      { label: "Services Under One Roof", value: 8, suffix: "" }
+      { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [
       { label: "Before / After", description: "Raw footage compared against the final edit." },
@@ -485,7 +487,7 @@ export const services: Service[] = [
       { label: "Published Case Studies", value: 32, suffix: "" },
       { label: "Markets Served", value: 2, suffix: "" },
       { label: "Specialists on the Team", value: 6, suffix: "" },
-      { label: "Services Under One Roof", value: 8, suffix: "" }
+      { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [],
     whyChooseReasons: [
@@ -567,7 +569,7 @@ export const services: Service[] = [
       { label: "Published Case Studies", value: 32, suffix: "" },
       { label: "Markets Served", value: 2, suffix: "" },
       { label: "Specialists on the Team", value: 6, suffix: "" },
-      { label: "Services Under One Roof", value: 8, suffix: "" }
+      { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [],
     whyChooseReasons: [
@@ -670,5 +672,90 @@ export const services: Service[] = [
     ],
     finalCtaHeadline: "Ready to Build a Brand From Scratch?",
     finalCtaDescription: "Book a free consultation and we'll map out the identity and campaign content your brand needs to launch.",
+  },
+
+  {
+    id: "talent-management-influencer-marketing",
+    slug: "talent-management-influencer-marketing",
+    seoTitle: "Influencer Marketing & Talent Management | Calibre Associates",
+    seoDescription: "Influencer marketing and talent management in India: creators, UGC talent, models and actors matched to your brand and managed end to end. Book a call.",
+    h1: "Talent Management and Influencer Marketing Agency in India",
+    heroSubheading: "We find, brief and manage the right creators, UGC talent, models and actors for your brand, then run the collaboration from first outreach to final delivery, for brands across India.",
+    primaryKeyword: "influencer marketing agency in India",
+    secondaryKeywords: ["talent management agency India", "influencer campaign management", "UGC creators India", "brand ambassador management", "model and actor casting for ads", "creator partnerships"],
+    answerHeading: "What does a talent management and influencer marketing agency do?",
+    answer: "It connects brands with the right on camera people and runs the work in between. We shortlist influencers, UGC creators, models and actors whose audience and style fit your brand, brief them, agree deliverables and timelines, coordinate shoots and approvals, and deliver content you can post or run as ads. We work with brands across India, in any niche.",
+    anchorText: "talent management and influencer marketing in India",
+    relatedServiceSlugs: ["social-media-marketing", "video-editing", "brand-identity-development", "lead-generation-paid-advertising"],
+    icon: React.createElement(Users, { className: "h-8 w-8" }),
+    title: "Talent Management & Influencer Marketing",
+    shortDescription: "The right creators, UGC talent, models and actors for your brand, briefed and managed from outreach to delivery, for brands across India.",
+    description: "Influencer marketing and talent management for brands in India: creator and influencer sourcing, UGC content, brand ambassadors and casting for ad films, managed end to end by our Talent Manager.",
+    previewImage: talentManagerPreview,
+    previewAlt: "Talent management and influencer marketing dashboard mockup by Calibre Associates, showing Manasvi Pathak in a Reel, a talent profile card, a creator and brand match, campaign growth, a brief checklist and a creator roster",
+    details: [
+      "Influencer and creator sourcing in any niche",
+      "UGC creator content for organic posts and ads",
+      "Brand ambassador and face of the brand campaigns",
+      "Model and actor casting for ad films and shoots",
+      "Briefs, deliverables, usage and timelines agreed upfront",
+      "Coordination from first outreach to final delivery"
+    ],
+    benefits: [
+      "Talent chosen for audience fit, not follower count alone",
+      "One point of contact instead of chasing creators yourself",
+      "Clear briefs, so content comes back usable the first time",
+      "Content you can post organically or run as paid ads",
+      "A Talent Manager who has worked in front of the camera herself"
+    ],
+    process: [
+      {
+        title: "Brief & Fit",
+        icon: React.createElement(Target, { className: "h-6 w-6 text-ink" }),
+        description: "We learn your product, audience and goal, then define the kind of talent and content that fits."
+      },
+      {
+        title: "Shortlist & Outreach",
+        icon: React.createElement(UserCheck, { className: "h-6 w-6 text-ink" }),
+        description: "We shortlist creators, models or actors, check their fit and handle outreach and terms."
+      },
+      {
+        title: "Coordination & Production",
+        icon: React.createElement(Handshake, { className: "h-6 w-6 text-ink" }),
+        description: "Briefs, shoots, drafts and approvals are managed on one timeline until content is final."
+      },
+      {
+        title: "Delivery & Review",
+        icon: React.createElement(BarChart, { className: "h-6 w-6 text-ink" }),
+        description: "Final content is delivered for posting or ads, and we review what performed to plan the next round."
+      }
+    ],
+    caseStudy: {
+      client: "Led by Our Talent Manager",
+      results: [
+        "More than five years in front of the camera as an actress, model and UGC creator",
+        "Brand work with names including A.P Jewellers, Togetha Club, Kapda Mandir and DoubleTree by Hilton Agra",
+        "Creator partnerships managed from outreach through execution"
+      ]
+    },
+    color: "bg-block-lilac",
+    bgLight: "bg-block-lilac",
+    stats: [
+      { label: "Years On Camera, Our Talent Manager", value: 5, suffix: "+" },
+      { label: "Brand Collaborations as Talent", value: 10, suffix: "" },
+      { label: "Services Under One Roof", value: 9, suffix: "" },
+      { label: "Specialists on the Team", value: 6, suffix: "" }
+    ],
+    portfolioCategories: [],
+    whyChooseReasons: [
+      { icon: React.createElement(UserCheck, { className: "h-6 w-6" }), title: "Fit Over Follower Count", description: "We pick talent whose audience, style and values already match your brand, not just the biggest numbers." },
+      { icon: React.createElement(Star, { className: "h-6 w-6" }), title: "Run by Someone Who Has Been the Talent", description: "Our Talent Manager is an actress, model and UGC creator, so briefs are written the way creators actually work." },
+      { icon: React.createElement(Globe, { className: "h-6 w-6" }), title: "Any Niche, Across India", description: "Fashion, beauty, food, hospitality, real estate, education or local business, we source talent for the brand in front of us." },
+      { icon: React.createElement(Handshake, { className: "h-6 w-6" }), title: "Managed End to End", description: "Outreach, terms, briefs, shoots, approvals and delivery handled by one team, not left to your inbox." },
+      { icon: React.createElement(Megaphone, { className: "h-6 w-6" }), title: "Content Built for Ads Too", description: "UGC and creator content is planned so it can also run as paid ads, not just one organic post." },
+      { icon: React.createElement(ShieldCheck, { className: "h-6 w-6" }), title: "Clear Terms Upfront", description: "Deliverables, usage rights and timelines are agreed before anyone picks up a camera." },
+    ],
+    finalCtaHeadline: "Ready to Put the Right Face on Your Brand?",
+    finalCtaDescription: "Book a free consultation and we'll tell you what kind of creators or talent fit your brand and how we'd run the campaign.",
   }
 ];
