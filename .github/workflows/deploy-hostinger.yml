@@ -1,0 +1,91 @@
+# Builds the site exactly as Netlify used to and publishes the result to the
+# hostinger-deploy branch. Hostinger's Git integration auto-deploys that branch
+# into public_html of calibreassociates.com.
+#
+# Skip a deploy by putting [skip hostinger] in the commit message.
+# Run it by hand from the Actions tab; target_branch lets you publish to a test branch.
+
+name: Deploy to Hostinger
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      target_branch:
+        description: Branch to publish the built site to
+        default: hostinger-deploy
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hostinger-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: ${{ github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip hostinger]') }}
+    runs-on: ubuntu-24.04
+    env:
+      TARGET_BRANCH: ${{ inputs.target_branch || 'hostinger-deploy' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies
+        run: bun install
+
+      - name: Build (same command Netlify ran)
+        run: bun run build
+
+      - name: Make sure the prerender ran
+        run: |
+          # The build script falls back to a client-only build if prerendering fails.
+          # Never ship that: search engines and AI crawlers need the prerendered HTML.
+          for page in index.html services/index.html contact/index.html 404.html; do
+            test -f "dist/$page" || { echo "missing dist/$page"; exit 1; }
+          done
+          grep -q '<h1' dist/services/index.html || { echo "prerender did not run"; exit 1; }
+
+      - name: Optimise images (Netlify's Image Optim plugin)
+        run: |
+          npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/imgopt" netlify-plugin-image-optim@0.4.0
+          node -e "require(process.env.RUNNER_TEMP + '/imgopt/node_modules/netlify-plugin-image-optim').onPostBuild({ constants: { PUBLISH_DIR: 'dist' } })"
+
+      - name: Add Hostinger server files
+        run: |
+          rm -f dist/_redirects dist/_headers
+          cp hosting/hostinger/.htaccess dist/.htaccess
+          cp hosting/hostinger/assets.htaccess dist/assets/.htaccess
+          cp hosting/hostinger/og.htaccess dist/og/.htaccess
+          cp hosting/hostinger/netlify-compat-404.php dist/.netlify-compat-404.php
+
+      - name: Publish to the deploy branch
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          deploy="$RUNNER_TEMP/deploy"
+          if git ls-remote --exit-code --heads origin "$TARGET_BRANCH" >/dev/null; then
+            git fetch --depth 1 origin "$TARGET_BRANCH"
+            git worktree add "$deploy" FETCH_HEAD
+          else
+            git worktree add --detach "$deploy"
+            git -C "$deploy" rm -rq --ignore-unmatch .
+          fi
+          cd "$deploy"
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a "$GITHUB_WORKSPACE/dist/." .
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed, nothing to deploy."
+            exit 0
+          fi
+          git commit -qm "Deploy ${GITHUB_SHA::7}: $(git -C "$GITHUB_WORKSPACE" log -1 --format=%s | head -c 100)"
+          git push origin "HEAD:refs/heads/$TARGET_BRANCH"
