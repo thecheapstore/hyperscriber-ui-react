@@ -1,0 +1,9 @@
+ErrorDocument 404 /.netlify-compat-404.php
+RewriteEngine On
+RewriteRule ^old/?$ /zz-hdrtest/f/b/ [R=301,L]
+<IfModule mod_headers.c>
+<FilesMatch "\.(?!php$)[A-Za-z0-9]+$">
+Header set X-T-Files "yes"
+Header set Cache-Control "public,max-age=0,must-revalidate"
+</FilesMatch>
+</IfModule>

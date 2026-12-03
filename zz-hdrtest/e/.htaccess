@@ -1,8 +1,0 @@
-RewriteEngine On
-RewriteCond %{REQUEST_FILENAME} -d
-RewriteCond %{REQUEST_URI} !/$
-RewriteRule ^ - [E=NOHDR:1]
-<IfModule mod_headers.c>
-Header always set X-T-Env "yes" env=!NOHDR
-Header always set X-T-Env-Redirect "yes" env=NOHDR
-</IfModule>
