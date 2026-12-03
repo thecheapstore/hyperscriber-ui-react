@@ -35,6 +35,17 @@ if ($target !== null) {
     exit;
 }
 
+// The 404 page carries the same headers as every Netlify response, including the
+// folder cache rules (a missing /assets/ file was still cached as immutable there).
+$cache = 'public,max-age=0,must-revalidate';
+if (strpos($uri, '/assets/') === 0) $cache = 'public,max-age=31536000,immutable';
+elseif (strpos($uri, '/og/') === 0) $cache = 'public,max-age=86400';
 http_response_code(404);
 header('Content-Type: text/html; charset=UTF-8');
+header('Cache-Control: ' . $cache);
+header('X-Content-Type-Options: nosniff');
+header('X-Frame-Options: SAMEORIGIN');
+header('Referrer-Policy: strict-origin-when-cross-origin');
+header('Permissions-Policy: camera=(), microphone=(), geolocation=()');
+header('Strict-Transport-Security: max-age=31536000');
 readfile($root . '/404.html');

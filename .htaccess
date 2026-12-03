@@ -55,12 +55,16 @@ AddType "video/mp4" .mp4
 AddType "application/pdf" .pdf
 
 <IfModule mod_headers.c>
-# public/_headers, "/*" block.
-Header always set X-Content-Type-Options "nosniff"
-Header always set X-Frame-Options "SAMEORIGIN"
-Header always set Referrer-Policy "strict-origin-when-cross-origin"
-Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
-Header always set Strict-Transport-Security "max-age=31536000"
+# public/_headers, "/*" block. "set" (not "always") so that, like Netlify, redirect
+# responses carry none of these. The 404 handler sends them itself for 404 pages.
+Header set X-Content-Type-Options "nosniff"
+Header set X-Frame-Options "SAMEORIGIN"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header set Strict-Transport-Security "max-age=31536000"
 # Netlify's default cache policy. /assets and /og override it in their own .htaccess.
-Header always set Cache-Control "public,max-age=0,must-revalidate"
+Header set Cache-Control "public,max-age=0,must-revalidate"
+<FilesMatch "\.xml$">
+Header set Content-Type "application/xml; charset=utf-8"
+</FilesMatch>
 </IfModule>
