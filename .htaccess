@@ -7,7 +7,6 @@ Options -Indexes -MultiViews
 DirectoryIndex index.html
 # Folders asked for without a slash go to the handler, which answers like Netlify.
 DirectorySlash Off
-AddDefaultCharset UTF-8
 
 # Unknown URLs: 404 status with the noindex 404 page (Netlify: "/* /404.html 404").
 # The handler also does Netlify's case, /index and slash redirects, see .netlify-compat-404.php.
@@ -44,6 +43,12 @@ RewriteRule ^ - [R=404,L]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteCond %{REQUEST_URI} !/$
 RewriteRule ^ /.netlify-compat-404.php [L]
+
+# Everything that is not a real file or folder goes to the handler, like Netlify's
+# catch-all. It answers with a case redirect, the file, or the 404 page.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ /.netlify-compat-404.php [L]
 </IfModule>
 
 # Content types exactly as Netlify sent them.
@@ -72,6 +77,19 @@ Header set Referrer-Policy "strict-origin-when-cross-origin"
 Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
 # Netlify's default cache policy. /assets and /og override it in their own .htaccess.
 Header set Cache-Control "public,max-age=0,must-revalidate"
+</FilesMatch>
+# Charsets exactly as Netlify sent them (only on these files, never on redirects).
+<FilesMatch "\.html$">
+Header set Content-Type "text/html; charset=UTF-8"
+</FilesMatch>
+<FilesMatch "\.css$">
+Header set Content-Type "text/css; charset=UTF-8"
+</FilesMatch>
+<FilesMatch "\.js$">
+Header set Content-Type "application/javascript; charset=UTF-8"
+</FilesMatch>
+<FilesMatch "\.txt$">
+Header set Content-Type "text/plain; charset=UTF-8"
 </FilesMatch>
 <FilesMatch "\.xml$">
 Header set Content-Type "application/xml; charset=utf-8"
