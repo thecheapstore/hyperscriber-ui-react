@@ -17,7 +17,9 @@ ErrorDocument 403 /.netlify-compat-404.php
 RewriteEngine On
 
 # Netlify never serves git data or server config. Return the same 404.
-RewriteCond %{ENV:REDIRECT_STATUS} ^$
+# The 404 handler itself must stay reachable for ErrorDocument; opened directly it
+# also answers 404 with the 404 page, so it looks the same as any unknown URL.
+RewriteCond %{REQUEST_URI} !^/\.netlify-compat-404\.php$
 RewriteRule (^|/)\.(git|ht|netlify-compat) - [R=404,L]
 
 # http -> https on the same host (Netlify redirects http://www to https://www first).
@@ -43,7 +45,8 @@ AddType "text/html; charset=UTF-8" .html
 AddType "text/css; charset=UTF-8" .css
 AddType "application/javascript; charset=UTF-8" .js
 AddType "text/plain; charset=UTF-8" .txt
-AddType "application/xml; charset=utf-8" .xml
+AddType "application/xml" .xml
+AddCharset utf-8 .xml
 AddType "application/octet-stream" .webmanifest
 AddType "image/vnd.microsoft.icon" .ico
 AddType "image/webp" .webp
