@@ -5,11 +5,12 @@
 
 Options -Indexes -MultiViews
 DirectoryIndex index.html
-DirectorySlash On
+# Folders asked for without a slash go to the handler, which answers like Netlify.
+DirectorySlash Off
 AddDefaultCharset UTF-8
 
 # Unknown URLs: 404 status with the noindex 404 page (Netlify: "/* /404.html 404").
-# The handler also does Netlify's case and /index redirects, see .netlify-compat-404.php.
+# The handler also does Netlify's case, /index and slash redirects, see .netlify-compat-404.php.
 ErrorDocument 404 /.netlify-compat-404.php
 ErrorDocument 403 /.netlify-compat-404.php
 
@@ -31,13 +32,18 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\.calibreassociates\.com$ [NC]
 RewriteRule ^ https://calibreassociates.com%{REQUEST_URI} [R=301,L]
 
-# Retired route (public/_redirects).
-RewriteRule ^pricing/?$ /our-team/ [R=301,L]
+# Retired route (public/_redirects). The handler sends Netlify's exact 301.
+RewriteRule ^pricing/?$ /.netlify-compat-404.php [L]
 
 # Folders without an index.html are 404 on Netlify, never a listing or a 403.
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteCond %{REQUEST_FILENAME}/index.html !-f
 RewriteRule ^ - [R=404,L]
+
+# Pretty URLs: /contact -> 301 /contact/ (relative Location, query kept).
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_URI} !/$
+RewriteRule ^ /.netlify-compat-404.php [L]
 </IfModule>
 
 # Content types exactly as Netlify sent them.
@@ -55,15 +61,18 @@ AddType "video/mp4" .mp4
 AddType "application/pdf" .pdf
 
 <IfModule mod_headers.c>
-# public/_headers, "/*" block. "set" (not "always") so that, like Netlify, redirect
-# responses carry none of these. The 404 handler sends them itself for 404 pages.
+# Netlify sends HSTS on every response, redirects and 404s included.
+Header always set Strict-Transport-Security "max-age=31536000"
+# public/_headers, "/*" block. Only on real files: Netlify's own redirects carry none of
+# these. The handler sends them itself on 404s and on /pricing.
+<FilesMatch "\.(?!php$)[A-Za-z0-9]+$">
 Header set X-Content-Type-Options "nosniff"
 Header set X-Frame-Options "SAMEORIGIN"
 Header set Referrer-Policy "strict-origin-when-cross-origin"
 Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
-Header set Strict-Transport-Security "max-age=31536000"
 # Netlify's default cache policy. /assets and /og override it in their own .htaccess.
 Header set Cache-Control "public,max-age=0,must-revalidate"
+</FilesMatch>
 <FilesMatch "\.xml$">
 Header set Content-Type "application/xml; charset=utf-8"
 </FilesMatch>
