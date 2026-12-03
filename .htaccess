@@ -44,6 +44,11 @@ RewriteCond %{REQUEST_FILENAME} -d
 RewriteCond %{REQUEST_URI} !/$
 RewriteRule ^ /.netlify-compat-404.php [L]
 
+# A real file asked for with a trailing slash (/robots.txt/): Netlify serves the file.
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{REQUEST_URI} /$
+RewriteRule ^ /.netlify-compat-404.php [L]
+
 # Everything that is not a real file or folder goes to the handler, like Netlify's
 # catch-all. It answers with a case redirect, the file, or the 404 page.
 RewriteCond %{REQUEST_FILENAME} !-f
