@@ -1,0 +1,4 @@
+# Copied to /og/.htaccess by the deploy workflow. public/_headers: /og/*
+<IfModule mod_headers.c>
+Header always set Cache-Control "public,max-age=86400"
+</IfModule>

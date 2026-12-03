@@ -1,0 +1,63 @@
+# Hostinger (LiteSpeed) server rules for calibreassociates.com.
+# They reproduce what Netlify did with public/_headers, public/_redirects and its
+# Pretty URLs setting. If you change _headers or _redirects, change this file too.
+# The deploy workflow copies this file to the site root as .htaccess.
+
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+DirectorySlash On
+AddDefaultCharset UTF-8
+
+# Unknown URLs: 404 status with the noindex 404 page (Netlify: "/* /404.html 404").
+# The handler also does Netlify's case and /index redirects, see .netlify-compat-404.php.
+ErrorDocument 404 /.netlify-compat-404.php
+ErrorDocument 403 /.netlify-compat-404.php
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Netlify never serves git data or server config. Return the same 404.
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule (^|/)\.(git|ht|netlify-compat) - [R=404,L]
+
+# http -> https on the same host (Netlify redirects http://www to https://www first).
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# www -> apex, keeping the path and query.
+RewriteCond %{HTTP_HOST} ^www\.calibreassociates\.com$ [NC]
+RewriteRule ^ https://calibreassociates.com%{REQUEST_URI} [R=301,L]
+
+# Retired route (public/_redirects).
+RewriteRule ^pricing/?$ /our-team/ [R=301,L]
+
+# Folders without an index.html are 404 on Netlify, never a listing or a 403.
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_FILENAME}/index.html !-f
+RewriteRule ^ - [R=404,L]
+</IfModule>
+
+# Content types exactly as Netlify sent them.
+AddType "text/html; charset=UTF-8" .html
+AddType "text/css; charset=UTF-8" .css
+AddType "application/javascript; charset=UTF-8" .js
+AddType "text/plain; charset=UTF-8" .txt
+AddType "application/xml; charset=utf-8" .xml
+AddType "application/octet-stream" .webmanifest
+AddType "image/vnd.microsoft.icon" .ico
+AddType "image/webp" .webp
+AddType "image/avif" .avif
+AddType "video/mp4" .mp4
+AddType "application/pdf" .pdf
+
+<IfModule mod_headers.c>
+# public/_headers, "/*" block.
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header always set Strict-Transport-Security "max-age=31536000"
+# Netlify's default cache policy. /assets and /og override it in their own .htaccess.
+Header always set Cache-Control "public,max-age=0,must-revalidate"
+</IfModule>

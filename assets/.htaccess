@@ -1,0 +1,4 @@
+# Copied to /assets/.htaccess by the deploy workflow. public/_headers: /assets/*
+<IfModule mod_headers.c>
+Header always set Cache-Control "public,max-age=31536000,immutable"
+</IfModule>
