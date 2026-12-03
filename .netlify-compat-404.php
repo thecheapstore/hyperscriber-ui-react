@@ -101,5 +101,7 @@ if (strpos($path, '..') === false && strpos($path, "\0") === false) {
 http_response_code(404);
 send_headers($security);
 header('Cache-Control: ' . cache_for($path));
-header('Content-Type: text/html; charset=UTF-8');
+// Netlify's config files 404 with a lowercase charset, every other 404 with UTF-8.
+$is_config = in_array($path, ['/_headers', '/_redirects'], true);
+header('Content-Type: text/html; charset=' . ($is_config ? 'utf-8' : 'UTF-8'));
 readfile($root . '/404.html');
