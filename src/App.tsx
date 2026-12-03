@@ -1,12 +1,7 @@
 import React, { Suspense, lazy, useEffect, useRef } from "react";
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-router-dom";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { AnimatePresence } from "framer-motion";
 import { HelmetProvider } from "react-helmet-async";
-
-import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
-import { TooltipProvider } from "@/components/ui/tooltip";
 
 import TopBanner from "@/components/layout/TopBanner";
 import CookieConsent from "@/components/layout/CookieConsent";
@@ -39,20 +34,6 @@ const Contact = lazy(() => import("@/pages/Contact"));
 const TermsConditions = lazy(() => import("@/pages/TermsConditions"));
 const PrivacyPolicy = lazy(() => import("@/pages/PrivacyPolicy"));
 const NotFound = lazy(() => import("@/pages/NotFound"));
-
-const queryClient = new QueryClient({
-  defaultOptions: {
-    queries: {
-      refetchOnWindowFocus: false,
-      retry: 1,
-      staleTime: 60000,
-      gcTime: 300000,
-    },
-    mutations: {
-      retry: 0,
-    },
-  },
-});
 
 const AnimatedRoutes = () => {
   const location = useLocation();
@@ -100,30 +81,26 @@ const AnimatedRoutes = () => {
   );
 };
 
+// No React Query, toast or tooltip providers: nothing on the site uses them, and they
+// added about 90 KB to the JavaScript every page loads before it can render.
 const App = () => {
   return (
     <HelmetProvider>
-      <QueryClientProvider client={queryClient}>
-        <TooltipProvider>
-          <Toaster />
-          <Sonner position="top-center" />
-          <BrowserRouter>
-            <div className="flex flex-col min-h-screen">
-              <DisableInspect />
-              <OrganizationSchema />
-              <TopBanner />
+      <BrowserRouter>
+        <div className="flex flex-col min-h-screen">
+          <DisableInspect />
+          <OrganizationSchema />
+          <TopBanner />
 
-              <main className="flex-1">
-                <Suspense fallback={<div className="min-h-screen" aria-hidden="true" />}>
-                  <AnimatedRoutes />
-                </Suspense>
-              </main>
+          <main className="flex-1">
+            <Suspense fallback={<div className="min-h-screen" aria-hidden="true" />}>
+              <AnimatedRoutes />
+            </Suspense>
+          </main>
 
-              <CookieConsent />
-            </div>
-          </BrowserRouter>
-        </TooltipProvider>
-      </QueryClientProvider>
+          <CookieConsent />
+        </div>
+      </BrowserRouter>
     </HelmetProvider>
   );
 };

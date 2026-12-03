@@ -2,11 +2,19 @@ import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { Link } from '@/lib/routerLink';
 import WebsiteMockup from '@/components/portfolio/WebsiteMockup';
-import { findProject } from '@/data/portfolio';
+import treeCraftThumbnail from '@/assets/portfolio/treecraft-treeservices.webp';
+import arborixThumbnail from '@/assets/portfolio/arborix-tree-services-website-design.webp';
+import branchExpertsThumbnail from '@/assets/portfolio/branch-experts-rochester-website-design.webp';
+import kpLandscapingThumbnail from '@/assets/portfolio/kplandscaping.webp';
+import lawnCareThumbnail from '@/assets/portfolio/716lawncare.webp';
 import { staggerContainer, fadeUp, viewportOnce } from '@/lib/motion';
 
+// The thumbnails are imported directly (the same files the case study data uses) rather than
+// looked up in src/data/portfolio, which would pull every case study's full text into the
+// home page bundle.
 interface FeaturedCase {
   slug: string;
+  thumbnail: string;
   name: string;
   place: string;
   blurb: string;
@@ -18,6 +26,7 @@ interface FeaturedCase {
 const CASES: FeaturedCase[] = [
   {
     slug: 'tree-craft-tree-services',
+    thumbnail: treeCraftThumbnail,
     name: 'TreeCraft Tree Service',
     place: 'Buffalo, Rochester and Batavia, NY',
     blurb: 'A hand coded WordPress site where 62 towns and 5 tree services render from two data files, built for local and AI search.',
@@ -27,6 +36,7 @@ const CASES: FeaturedCase[] = [
   },
   {
     slug: 'arborix-tree-services',
+    thumbnail: arborixThumbnail,
     name: 'Arborix Tree Services',
     place: 'Tree service website',
     blurb: 'A tree service website built by Calibre Associates, with the full case study covering the brief, the build and the search setup.',
@@ -36,6 +46,7 @@ const CASES: FeaturedCase[] = [
   },
   {
     slug: 'branch-experts-rochester',
+    thumbnail: branchExpertsThumbnail,
     name: 'Branch Experts Rochester',
     place: 'Rochester, NY',
     blurb: 'A Rochester tree service website, with the full case study covering the brief, the build and the search setup.',
@@ -45,6 +56,7 @@ const CASES: FeaturedCase[] = [
   },
   {
     slug: 'kp-landscaping',
+    thumbnail: kpLandscapingThumbnail,
     name: 'KP Landscaping',
     place: 'Buffalo, Rochester and Batavia, NY',
     blurb: 'A landscaping, hardscaping and tree care site rebuilt on a custom WordPress theme with over 1,600 pages.',
@@ -54,6 +66,7 @@ const CASES: FeaturedCase[] = [
   },
   {
     slug: '716-lawn-care',
+    thumbnail: lawnCareThumbnail,
     name: '716 Lawn Care',
     place: 'Erie and Niagara counties, NY',
     blurb: 'A lawn care, landscaping and snow plowing company site built around service area pages and lead forms.',
@@ -94,7 +107,6 @@ const FeaturedWorkStrip = () => {
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-5 md:gap-6"
         >
           {CASES.map((item) => {
-            const project = findProject('website-development', item.slug);
             return (
               <motion.article
                 key={item.slug}
@@ -103,9 +115,9 @@ const FeaturedWorkStrip = () => {
                 className={`group relative flex flex-col bg-canvas border border-hairline rounded-block overflow-hidden transition-shadow duration-300 hover:shadow-card ${item.span}`}
               >
                 <div className="p-4 pb-0">
-                  {project?.thumbnail ? (
+                  {item.thumbnail ? (
                     <WebsiteMockup
-                      imageUrl={project.thumbnail}
+                      imageUrl={item.thumbnail}
                       alt={item.alt}
                       device="desktop"
                       className="aspect-video w-full"

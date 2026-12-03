@@ -97,9 +97,23 @@ function collectSeoFacts() {
   };
 }
 
+// Runs inside the page before it is saved. Safety net for the __PRERENDER__ switch: anything a
+// third party script injected (external scripts and stylesheets, the chat widget element) would
+// otherwise be saved into every page, load twice for real visitors and block the first paint.
+function stripThirdPartyTags() {
+  document.querySelectorAll('chat-widget').forEach((n) => n.remove());
+  document.querySelectorAll('script[src], link[rel="stylesheet"], link[rel="preload"], link[rel="modulepreload"]').forEach((n) => {
+    const url = n.getAttribute('src') || n.getAttribute('href') || '';
+    if (/^(https?:)?\/\//i.test(url) && !url.startsWith(location.origin)) n.remove();
+  });
+}
+
 async function prerenderRoute(browser, route) {
   const page = await browser.newPage();
   await page.setViewport({ width: 1280, height: 900 });
+  // index.html skips loading the third party tags (analytics, pixel, chat, Trustpilot) when
+  // this is set, so nothing they inject ends up baked into the static HTML.
+  await page.evaluateOnNewDocument(() => { window.__PRERENDER__ = true; });
 
   await page.goto(`http://localhost:${PORT}${route}`, { waitUntil: 'networkidle0', timeout: 45000 });
   await page.waitForSelector('h1', { timeout: 10000 }).catch(() => {});
@@ -109,6 +123,7 @@ async function prerenderRoute(browser, route) {
   await new Promise((r) => setTimeout(r, 1200));
 
   const facts = await page.evaluate(collectSeoFacts);
+  await page.evaluate(stripThirdPartyTags);
   const html = await page.content();
   await page.close();
 

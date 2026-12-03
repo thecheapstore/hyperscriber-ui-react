@@ -5,34 +5,55 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
     <title>Calibre Associates</title>
-    <!-- Google Tag Manager -->
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-J21E37W93P"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-J21E37W93P');
-</script>
-    <!-- End Google Tag Manager -->
-    <!-- Meta Pixel Code -->
+    <!-- Self hosted Inter (latin), the font almost every page paints its first text in. -->
+    <link rel="preload" href="/src/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <!--
+      Third party tags: Google tag (gtag.js), Meta Pixel, Trustpilot TrustBox and the
+      LeadConnector chat widget. The gtag and fbq queues are created right away, so every
+      call (config, PageView, route change events) is kept and sent once the libraries
+      arrive. The external scripts themselves load on the visitor's first interaction, or
+      a few seconds after the page has loaded, so they never compete with the first paint.
+      The prerender sets window.__PRERENDER__ so none of them run while pages are snapshotted.
+    -->
     <script>
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-J21E37W93P');
+
+      !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window);
       fbq('init', '38851287007803355');
       fbq('track', 'PageView');
+
+      (function () {
+        if (window.__PRERENDER__) return;
+        var done = false;
+        function add(src, attrs) {
+          var s = document.createElement('script');
+          s.src = src;
+          s.async = true;
+          for (var k in attrs) s.setAttribute(k, attrs[k]);
+          (document.body || document.head).appendChild(s);
+        }
+        function load() {
+          if (done) return;
+          done = true;
+          add('https://www.googletagmanager.com/gtag/js?id=G-J21E37W93P');
+          add('https://connect.facebook.net/en_US/fbevents.js');
+          add('https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js');
+          add('https://widgets.leadconnectorhq.com/loader.js', {
+            'data-resources-url': 'https://widgets.leadconnectorhq.com/chat-widget/loader.js',
+            'data-widget-id': '6a9d48563dadf9f23d2f926d'
+          });
+        }
+        ['pointerdown', 'keydown', 'touchstart', 'scroll', 'mousemove'].forEach(function (e) {
+          addEventListener(e, load, { once: true, passive: true });
+        });
+        addEventListener('load', function () { setTimeout(load, 5000); });
+      })();
     </script>
-    <!-- End Meta Pixel Code -->
-    <!-- TrustBox script -->
-    <script type="text/javascript" src="//widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
-    <!-- End TrustBox script -->
     <link rel="icon" type="image/x-icon" href="/favicons/favicon.ico" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16.png" />
@@ -48,25 +69,13 @@
     -->
     <meta name="author" content="Calibre Associates" />
     <meta name="theme-color" content="#ffffff" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://assets.calendly.com">
-    <link rel="preconnect" href="https://widgets.leadconnectorhq.com" crossorigin>
-    <link rel="preconnect" href="https://services.leadconnectorhq.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;320;330;340;400;480;540;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   </head>
 
   <body>
-    <!-- Google Tag Manager (noscript) -->
-
-    <!-- End Google Tag Manager (noscript) -->
     <noscript><img height="1" width="1" style="display:none"
       src="https://www.facebook.com/tr?id=38851287007803355&ev=PageView&noscript=1"
     /></noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-    <!-- Lead Connector Chat Widget, loaded last so it never blocks first paint -->
-    <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a9d48563dadf9f23d2f926d"></script>
-    <!-- End Lead Connector Chat Widget -->
-    </body>
+  </body>
 </html>
