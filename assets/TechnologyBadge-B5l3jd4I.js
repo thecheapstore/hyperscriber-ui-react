@@ -1,1 +1,0 @@
-import{j as s}from"./index-Ccxn8rHg.js";const n=({name:e,className:r=""})=>s.jsx("span",{className:`inline-flex items-center rounded-pill border border-hairline bg-surface-soft px-3 py-1 text-xs font-medium text-ink/80 ${r}`,children:e});export{n as T};
