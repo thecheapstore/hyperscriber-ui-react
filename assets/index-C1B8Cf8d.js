@@ -1,0 +1,1 @@
+import{w as e}from"./websiteDevelopmentProjects-BGgC1v7N.js";import{s as r}from"./seoProjects-Dz9WMvDF.js";import{b as i}from"./brandIdentityProjects-CI5mTOIX.js";const a=[...e,...r,...i],n=(s,t)=>a.find(o=>o.serviceSlug===s&&o.slug===t);export{a,n as f};
