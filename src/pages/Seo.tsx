@@ -10,7 +10,7 @@ import Footer from '@/components/layout/Footer';
 import Seo from '@/components/seo/Seo';
 import { services } from '@/components/services/data/services';
 import { pageTransition, staggerContainer, fadeUp, viewportOnce } from '@/lib/motion';
-import { getProjectsForService } from '@/data/portfolio';
+import { seoProjects } from '@/data/portfolio/seoProjects';
 
 import ServiceHero from '@/components/services/sections/ServiceHero';
 import WhyChooseUs, { type Reason } from '@/components/services/sections/WhyChooseUs';
@@ -108,7 +108,7 @@ const trustBadges: TrustBadge[] = [
 
 const SeoServicePage = () => {
   const service = services.find((s) => s.slug === 'seo')!;
-  const projects = getProjectsForService('seo');
+  const projects = seoProjects;
 
   useEffect(() => {
     window.scrollTo(0, 0);

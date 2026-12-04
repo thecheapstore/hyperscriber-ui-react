@@ -19,7 +19,7 @@ import WebsiteTypesGrid from '@/components/services/website-development/WebsiteT
 import PortfolioStatsSection from '@/components/portfolio/PortfolioStatsSection';
 import FeaturedProjects from '@/components/portfolio/FeaturedProjects';
 import PortfolioBrowser from '@/components/portfolio/PortfolioBrowser';
-import { getProjectsForService } from '@/data/portfolio';
+import { websiteDevelopmentProjects } from '@/data/portfolio/websiteDevelopmentProjects';
 import FAQSection, { type FAQItem } from '@/components/services/sections/FAQSection';
 import { buildServiceJsonLd, getServiceSeo } from '@/components/services/lib/serviceSchema';
 
@@ -102,7 +102,7 @@ const developmentProcess: TimelineStep[] = [
 
 const WebsiteDevelopment = () => {
   const service = services.find((s) => s.slug === 'website-development')!;
-  const projects = getProjectsForService('website-development');
+  const projects = websiteDevelopmentProjects;
 
   useEffect(() => {
     window.scrollTo(0, 0);

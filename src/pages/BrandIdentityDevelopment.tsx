@@ -15,7 +15,7 @@ import StatsSection from '@/components/services/sections/StatsSection';
 import FinalCTA from '@/components/services/sections/FinalCTA';
 import FeaturedProjects from '@/components/portfolio/FeaturedProjects';
 import PortfolioBrowser from '@/components/portfolio/PortfolioBrowser';
-import { getProjectsForService } from '@/data/portfolio';
+import { brandIdentityProjects } from '@/data/portfolio/brandIdentityProjects';
 import FAQSection, { type FAQItem } from '@/components/services/sections/FAQSection';
 import ServiceAnswerBlock from '@/components/services/sections/ServiceAnswerBlock';
 import ServiceContentSection, { ExternalInlineLink, InlineLink } from '@/components/services/sections/ServiceContentSection';
@@ -87,7 +87,7 @@ const identityProcess: TimelineStep[] = [
 
 const BrandIdentityDevelopment = () => {
   const service = services.find((s) => s.slug === 'brand-identity-development')!;
-  const projects = getProjectsForService('brand-identity-development');
+  const projects = brandIdentityProjects;
 
   useEffect(() => {
     window.scrollTo(0, 0);
