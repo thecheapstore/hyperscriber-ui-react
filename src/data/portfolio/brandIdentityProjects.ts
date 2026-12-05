@@ -112,7 +112,7 @@ export const brandIdentityProjects: Project[] = [
     companyName: 'Plume',
     projectName: 'Plume, Brand Identity Concept Campaign',
     shortDescription:
-      'Plume is a concept haircare brand built in house to demonstrate a full brand identity, wordmark, packaging, and color system, paired with a ten shot AI generated photography campaign, produced without a physical product or a photoshoot.',
+      'Plume is our in house concept for a thickening shampoo: an emerald bottle, a cream label with a coral accent, a rosemary ingredient story and a campaign that follows the wash day ritual from lather to a hair flip, made without a physical bottle or a photoshoot.',
     category: 'Concept Brand Identity, Haircare',
     portfolioCategory: 'Brand Identity',
     platformTags: ['Brand Identity'],
@@ -129,33 +129,56 @@ export const brandIdentityProjects: Project[] = [
     companyLogo: calibreMark,
     socialImage: plume('01_hero.webp'),
     overview:
-      'Plume is a concept haircare brand built entirely in house to show how far a brand identity and an AI generated photography campaign can carry each other, from a single bottle render into a full ten shot campaign. Calibre Associates designed the Plume wordmark, packaging label, and emerald and coral color system, then generated a complete photography set around it: hero shots, lifestyle portraits, texture close ups, and flat lays, all without a physical product, a studio, or a photoshoot.',
+      'Haircare is sold on a feeling: the lather, the wet hair, the moment after. Plume is our in house concept for a thickening ritual shampoo, built to show how we design a beauty brand so its packaging and its imagery tell one story. We designed the wordmark, the cream label on an emerald bottle and a coral accent colour, gave the formula a rosemary and peptide ingredient story, then produced a campaign that walks through the wash day itself, from a splash and a lather close up to a shower niche and a hair flip, without a physical bottle, a studio or a model booking.',
     about: {
       business: 'Concept Haircare Brand, In House Demo',
       industry: 'Beauty & Personal Care (Concept)',
       location: 'Produced by Calibre Associates',
     },
     goals: [
-      'Prove a full brand identity and campaign can be built without a physical product or photoshoot',
-      'Design a packaging label, wordmark, and color system that reads as a real retail brand',
-      'Generate a cohesive photography set spanning hero, lifestyle, texture, and flat lay shots',
-      'Show prospective clients what AI generated brand content can actually look like',
+      'Design a bottle and label that look at home on a premium bathroom shelf',
+      'Turn the rosemary and peptide formula into an ingredient story people can see',
+      'Show the product in use, lather, wet hair and finished hair, not only as a packshot',
+      'Keep the bottle and label identical from a macro shot to a full length portrait',
     ],
     challenge:
       'Most AI generated product photography looks obviously synthetic, inconsistent lighting, a warped label, or a product that looks different from shot to shot. The challenge was building a Plume identity precise enough, and a generation process disciplined enough, that the bottle stayed consistent across ten very different shots, splash photography, a model mid laugh, hair caught mid flip, and a macro lather shot, all reading as one coherent campaign rather than ten unrelated images.',
     strategy:
-      'We treated this the same way we would treat a real client brand: define the identity first, packaging, wordmark, color system, and tone, then plan a shot list that a real campaign would actually need, hero, lifestyle, ingredient story, and call to action, before generating a single image.',
+      'We planned Plume around the shower, not the studio. The identity came first: an emerald bottle that reads as calm and botanical, a cream label for clean type, and coral kept for light and accents so it never competes with the wordmark. The shot list then followed a wash day in order, product hero, lather, wet hair, hair flip, the bottle in its shower niche, and finally the ingredients, so the campaign could run as a story across a carousel as well as single images.',
     solution:
       'Calibre Associates designed the Plume wordmark and packaging label, an emerald green bottle with a cream label and a coral accent, then built out a ten shot campaign: a hero splash shot, two lifestyle portraits with a model, a macro lather and rosemary shot, a shower niche shot, a water ribbon effect, an ingredient flat lay, and a plinth shot styled with a lock of hair, all generated to match the same product, lighting language, and color system throughout.',
-    process: [],
+    process: [
+      {
+        title: 'Bottle, label and palette',
+        description: 'Designed the wordmark and the cream label on an emerald bottle, and set coral as an accent and rim light colour only.',
+      },
+      {
+        title: 'Ingredient story',
+        description: 'Built the formula story around rosemary and a peptide complex, then decided which props would show it: rosemary sprigs, lime and a lock of hair.',
+      },
+      {
+        title: 'Wash day shot list',
+        description: 'Planned eight photographs in the order of a real wash day: splash hero, wet hair portrait, hair flip, lather macro, shower niche, water ribbon, ingredient flat lay and a stone plinth.',
+      },
+      {
+        title: 'Label consistency checks',
+        description: 'Checked every image against the flat label for bottle shape, label layout and wordmark before it went into the set.',
+      },
+      {
+        title: 'Social posts and contact sheet',
+        description: 'Added a post explaining how the images were made and a lead post inviting followers to comment for the prompt guide, then assembled a contact sheet of the set.',
+      },
+    ],
+    processTitle: 'How We Built the Plume Campaign',
+    processDescription: 'From an empty bottle outline to a wash day campaign, in five steps.',
     screenshots: {},
     features: [
-      'Brand wordmark and packaging label design',
-      'Emerald, cream, and coral color system',
-      'Ten shot AI generated campaign photography set',
-      'Consistent product rendering across every shot',
-      'Lifestyle, macro, flat lay, and hero photography styles',
-      'Full campaign contact sheet for review',
+      'Wordmark and cream label on an emerald bottle',
+      'Rosemary and peptide ingredient story',
+      'Eight campaign photographs following the wash day, from splash to hair flip',
+      'Water splash and water ribbon effects as a recurring motif',
+      'A process post and a comment for the guide lead post for social',
+      'Contact sheet of all eleven visuals',
     ],
     designHighlights: [
       'Emerald green bottle with a cream label and coral rim light',
@@ -166,14 +189,31 @@ export const brandIdentityProjects: Project[] = [
     featuresSectionTitle: 'Campaign Deliverables',
     featuresSectionEyebrow: 'WHAT WE PRODUCED',
     businessImpactSummary:
-      'As an in house concept, Plume is not a live product or a paying client. It exists to demonstrate what Calibre Associates can build, a complete brand identity and a full photography campaign, generated without a physical shoot, ready to show prospective clients exactly what is possible.',
+      'Plume is not a real shampoo or a paying client. It is the example we open when a beauty or personal care founder wants to see how packaging, an ingredient story and in use imagery can be planned as one brand.',
     businessImpact: [
-      'Demonstrates full brand identity design, from wordmark to packaging',
-      'Shows a ten shot campaign generated without a physical product or studio',
-      'Proves consistent AI product rendering across varied shot types',
-      'Used as a live example when scoping brand identity work with new clients',
+      'Shows a beauty brand where the label, the palette and the photography agree',
+      'Gives haircare founders a reference for in use imagery: lather, wet hair, finished hair',
+      'Shows an ingredient story carried by props instead of long claims',
+      'Used when scoping beauty, haircare and personal care brand work',
     ],
     results: [{ label: 'Campaign Visuals Produced', value: 11 }],
+    faqs: [
+      {
+        question: 'What does a haircare brand identity include?',
+        answer:
+          'The bottle and label design, a wordmark, a colour palette, typography, an ingredient story and the imagery that shows the product in use. For Plume that meant an emerald bottle with a cream label and coral accents, a rosemary and peptide story, and photographs of lather, wet hair and a hair flip as well as a classic packshot.',
+      },
+      {
+        question: 'Why show the product in use instead of only a packshot?',
+        answer:
+          'People buy haircare for how their hair feels and looks afterwards. A packshot proves the product exists, while lather, wet hair and finished hair images show the experience. Plume uses both, so the same set works for a store listing and for social posts.',
+      },
+      {
+        question: 'Is Plume a real shampoo?',
+        answer:
+          'No. Plume is an in house concept created by Calibre Associates to demonstrate haircare brand identity and campaign work. It is labelled as a concept on this page and across our portfolio, and it makes no product claims.',
+      },
+    ],
     gallery: plumeGallery,
     finalCtaHeadline: 'Want a Campaign Like This for a Real Product?',
     finalCtaDescription:
@@ -185,7 +225,7 @@ export const brandIdentityProjects: Project[] = [
     companyName: 'Volta',
     projectName: 'Volta, Brand Identity Concept Campaign',
     shortDescription:
-      'Volta is a concept sparkling drink brand built in house to demonstrate a full can based brand identity and lifestyle photography campaign, cobalt blue and acid yellow, generated end to end without a physical product or a photoshoot.',
+      'Volta is our in house concept for a sparkling yuzu and ginger drink: a cobalt can with an acid yellow wordmark and a campaign that has to look ice cold in every frame, from a studio splash to a frozen block, a pool deck and a city street.',
     category: 'Concept Brand Identity, Beverage',
     portfolioCategory: 'Brand Identity',
     platformTags: ['Brand Identity'],
@@ -202,33 +242,56 @@ export const brandIdentityProjects: Project[] = [
     companyLogo: calibreMark,
     socialImage: volta('01_hero.webp'),
     overview:
-      'Volta is a concept sparkling drink brand built entirely in house to show what a full can based brand identity and lifestyle campaign can look like when generated end to end. Calibre Associates designed the Volta wordmark and can graphics, then generated a ten shot campaign ranging from studio hero photography to real world feeling lifestyle scenes, all without a physical can, a studio, or a photoshoot.',
+      'A drink gets about a second to win attention, in a fridge door, on a shelf or in a feed, and the can does most of that work. Volta is our in house concept for a sparkling yuzu and ginger drink, built to show how we take a beverage from a blank can to launch visuals. We designed the can graphics around two colours, cobalt and acid yellow, then placed the same can in eight very different settings, a studio splash, a block of ice, a chrome floor, a pool deck and a city street among them, without printing a can or booking a shoot.',
     about: {
       business: 'Concept Beverage Brand, In House Demo',
       industry: 'Food & Beverage (Concept)',
       location: 'Produced by Calibre Associates',
     },
     goals: [
-      'Prove a full can based brand identity can be built without a physical product',
-      'Design a wordmark and color system distinct enough to read as a shelf ready beverage brand',
-      'Generate a lifestyle campaign spanning studio, macro, outdoor, and street photography',
-      'Show prospective clients what a beverage brand launch could look like before a single can is printed',
+      'Design a can that is recognisable across a store aisle and at thumbnail size in a feed',
+      'Pick two colours that hold up on a dark studio set and in bright daylight',
+      'Make the can look properly cold in every frame: condensation, frost and ice',
+      'Cover the images a drinks launch needs for ads, social posts and retailer listings',
     ],
     challenge:
       'Beverage photography lives or dies on condensation, reflection, and a sense of temperature, all details that are easy for AI generation to get wrong. The challenge was keeping the Volta can, its cobalt blue body and acid yellow wordmark, identical across a studio splash shot, a frozen ice block shot, a pool deck lifestyle shot, and a street style portrait, while making every shot still look convincingly cold.',
     strategy:
-      'We built the identity first, a cobalt and acid yellow color system built to stand out against both a dark studio background and a bright outdoor scene, then planned a shot list that moved from studio hero photography into real world lifestyle contexts, the kind of range a beverage brand actually needs across its own channels and retail partners.',
+      'We started with the shelf, not the photo. The can was drawn first as a flat label, cobalt body, acid yellow wordmark and the flavour line set small so the name leads, and the two colours were chosen because each stays loud against the other in any light. The shot list was then written around the moments a drink is seen and bought: a cold hero for ads, a condensation close up that sells refreshment, ingredient shots that explain yuzu and ginger to people who have never tasted them, and lifestyle frames that put the can into a summer day.',
     solution:
       'Calibre Associates designed the Volta wordmark and can graphics, sparkling yuzu and ginger in a cobalt can with an acid yellow wordmark and rim light, then generated a full campaign: a hero splash shot, a portrait with a model holding the can to her face, a macro condensation shot, the can frozen inside a block of ice, a ginger and citrus ingredient flat lay, a chrome reflection shot, a poolside lifestyle shot, and a street style portrait, all sharing the same can, lighting language, and color system.',
-    process: [],
+    process: [
+      {
+        title: 'Can graphics first',
+        description: 'Drew the can as a flat label, cobalt body and acid yellow wordmark, and tested the pair against dark and bright backgrounds before any campaign image existed.',
+      },
+      {
+        title: 'Shot list by moment',
+        description: 'Planned eight photographs around where a drink is seen: studio splash hero, model portrait, condensation macro, ice block, ingredient flat lay, chrome reflection, poolside and street.',
+      },
+      {
+        title: 'Rules for cold',
+        description: 'Set temperature cues for every frame, beads of condensation, frost and backlit ice, so the can reads as cold in a studio, by a pool or on a sidewalk.',
+      },
+      {
+        title: 'Can consistency checks',
+        description: 'Checked every image against the flat label for can shape, colour and wordmark position before it went into the set.',
+      },
+      {
+        title: 'Social posts and contact sheet',
+        description: 'Added a post on how the images were made and a lead post inviting followers to comment for the prompt guide, then assembled a contact sheet of the set.',
+      },
+    ],
+    processTitle: 'How We Built the Volta Launch Set',
+    processDescription: 'From a flat can label to a cold, sunny launch campaign, in five steps.',
     screenshots: {},
     features: [
-      'Brand wordmark and can graphic design',
-      'Cobalt blue and acid yellow color system',
-      'Ten shot AI generated campaign photography set',
-      'Consistent can rendering across studio, macro, and outdoor shots',
-      'Studio, lifestyle, macro, and street photography styles',
-      'Full campaign contact sheet for review',
+      'Can graphics with a cobalt body and an acid yellow wordmark',
+      'Sparkling yuzu and ginger flavour story',
+      'Eight campaign photographs, from a studio splash to a city street',
+      'Cold cues in every frame: condensation, frost and a frozen ice block',
+      'A process post and a comment for the guide lead post for social',
+      'Contact sheet of all eleven visuals',
     ],
     designHighlights: [
       'Cobalt blue can with an acid yellow wordmark and rim light',
@@ -239,14 +302,31 @@ export const brandIdentityProjects: Project[] = [
     featuresSectionTitle: 'Campaign Deliverables',
     featuresSectionEyebrow: 'WHAT WE PRODUCED',
     businessImpactSummary:
-      'As an in house concept, Volta is not a live product or a paying client. It exists to demonstrate a full beverage brand identity and lifestyle campaign, generated end to end, ready to show prospective clients what a launch ready campaign could look like before a single can is printed.',
+      'Volta is not a real drink or a paying client. It is the example we open when a beverage or packaged goods founder asks what their launch visuals could look like before the first production run.',
     businessImpact: [
-      'Demonstrates full can based brand identity design',
-      'Shows range across studio, macro, and real world lifestyle photography',
-      'Proves consistent AI can rendering across ten very different shots',
-      'Used as a live example when scoping beverage and CPG brand work',
+      'Shows one can design holding up from a studio set to a city street',
+      'Gives drinks founders a reference for cold, refreshing product imagery',
+      'Covers ad, social and retailer listing image types in one set',
+      'Used when scoping beverage and packaged goods brand work',
     ],
     results: [{ label: 'Campaign Visuals Produced', value: 11 }],
+    faqs: [
+      {
+        question: 'Can AI product photography work for a drinks brand?',
+        answer:
+          'It works well for launch planning, concept testing and social content, as long as the can artwork is fixed first and every image is checked against it. Drinks are demanding because condensation, ice and reflections have to look real. For retailer listings that need an exact photo of the printed can, we recommend a real product shoot once the cans exist.',
+      },
+      {
+        question: 'What images does a beverage launch need?',
+        answer:
+          'At minimum a clean hero of the can, a close up that sells refreshment, ingredient or flavour shots that explain the taste, and lifestyle images that show when and where people drink it. Volta covers all four, plus two posts for social channels.',
+      },
+      {
+        question: 'Is Volta a real drink?',
+        answer:
+          'No. Volta is an in house concept created by Calibre Associates to demonstrate beverage brand identity and campaign work. It is labelled as a concept on this page and across our portfolio.',
+      },
+    ],
     gallery: voltaGallery,
     finalCtaHeadline: 'Launching a Product and Need the Visuals First?',
     finalCtaDescription:
@@ -293,7 +373,30 @@ export const brandIdentityProjects: Project[] = [
       'We built Slick around a full funnel from the start rather than a single campaign concept: a bold black and lime identity with a checkerboard motif designed to stop the scroll, then a defined creative brief for each funnel stage, hook driven awareness creative, product education for consideration, and offer driven creative for conversion, planned before a single image was generated.',
     solution:
       'Calibre Associates designed the Slick wordmark, checkerboard packaging system, and black and lime color palette, then built a full funnel campaign: a ten shot brand carousel covering hero, lifestyle, and ingredient photography, a top of funnel set built around hooks like "your hair isn\'t dull" and "mirror shine", a middle of funnel set explaining the rice water protein and slip oil formula, a bottom of funnel set built around bundle offers and reviews, and a vertical video reel cut for Stories and Reels placements, all generated to match the same product, palette, and voice throughout.',
-    process: [],
+    process: [
+      {
+        title: 'Identity built for the feed',
+        description: 'Designed the Slick wordmark, the black and lime palette and the checkerboard motif so the brand is recognisable in a fast scroll before anyone reads a word.',
+      },
+      {
+        title: 'One brief per funnel stage',
+        description: 'Wrote a separate brief for awareness, consideration and conversion, each with its own job: stop the scroll, explain the formula, then close the sale.',
+      },
+      {
+        title: 'Brand carousel',
+        description: 'Produced a ten image carousel covering the hero bottle, model, lather macro, ingredient styling, flat lay, bundle and two social posts.',
+      },
+      {
+        title: 'Ten ad creatives in 4:5',
+        description: 'Built four awareness hooks, three consideration ads on the formula and routine, and three conversion ads around a bundle offer, a review and a shop now call to action.',
+      },
+      {
+        title: 'Reel and funnel sheet',
+        description: 'Cut a vertical reel for Stories and Reels placements and mapped every asset to its stage and objective on a single funnel sheet.',
+      },
+    ],
+    processTitle: 'How We Built the Slick Funnel',
+    processDescription: 'Identity first, then a brief for every stage of the funnel, then the creative.',
     screenshots: {},
     features: [
       'Brand wordmark, checkerboard motif, and packaging design',
@@ -325,6 +428,23 @@ export const brandIdentityProjects: Project[] = [
     results: [
       { label: 'Campaign Assets Generated', value: 22 },
       { label: 'Funnel Stages Covered', value: 3 },
+    ],
+    faqs: [
+      {
+        question: 'What is a full funnel ad campaign?',
+        answer:
+          'It is a set of ads planned for each stage of a buying decision. Awareness ads stop the scroll and introduce the problem, consideration ads explain the product and who it is for, and conversion ads give a reason to buy now, such as an offer or a review. Each stage is shown to a different audience, so each needs its own creative.',
+      },
+      {
+        question: 'How many ad creatives does a product launch need?',
+        answer:
+          'Enough to test a few angles at every stage. Slick uses four awareness hooks, three consideration ads and three conversion ads, plus a ten image brand carousel and a vertical reel. That gives a new ad account room to find the hook that works without running one image until it tires out.',
+      },
+      {
+        question: 'Is Slick a real shampoo brand?',
+        answer:
+          'No. Slick is an in house concept created by Calibre Associates to demonstrate brand identity and paid social funnel work. It is labelled as a concept on this page and across our portfolio.',
+      },
     ],
     gallery: slickGallery,
     video: {
@@ -376,7 +496,30 @@ export const brandIdentityProjects: Project[] = [
       'Rather than generating one hero shot, we planned this the way a real photoshoot would be planned, one outfit, one model, a defined set of locations and angles, then generated the full sequence to hold that consistency, treating it as a location shoot compressed into a single generation pass instead of an actual flight to shoot on location.',
     solution:
       'Calibre Associates generated a full campaign sequence for a single denim co-ord, a cropped jacket and matching wide leg jeans, on one consistent model, moving her through a colonnaded courtyard walk, a set of blue toned streets with carved wooden doors, and clean studio style portraits, all cut together into a short form vertical video reel with campaign style captions: one outfit, one model, zero photoshoots.',
-    process: [],
+    process: [
+      {
+        title: 'Lock the look',
+        description: 'Fixed one outfit, a cropped denim jacket with matching wide leg jeans, and one model before any scene was planned.',
+      },
+      {
+        title: 'Plan it like a location shoot',
+        description: 'Wrote a shot list the way a real fashion day is planned: a colonnaded courtyard walk, blue toned streets with carved wooden doors, and clean studio portraits.',
+      },
+      {
+        title: 'Consistency passes',
+        description: 'Reviewed every frame for the same face, the same denim wash and the same proportions, and dropped any shot where the model or outfit drifted.',
+      },
+      {
+        title: 'Campaign captions',
+        description: 'Added caption styling that matches real catalogue and ad copy so the sequence reads like a brand campaign, not a test.',
+      },
+      {
+        title: 'Vertical reel edit',
+        description: 'Cut the full sequence into a vertical reel built around one idea: one outfit, one model, zero photoshoots.',
+      },
+    ],
+    processTitle: 'How We Planned the Denim Virtual Photoshoot',
+    processDescription: 'One outfit, one model and three settings, planned like a real shoot day.',
     screenshots: {},
     features: [
       'Consistent AI generated model held across every shot',
@@ -402,6 +545,23 @@ export const brandIdentityProjects: Project[] = [
       'Used as a live example when scoping fashion and apparel campaign work',
     ],
     results: [{ label: 'Distinct Looks In One Sequence', value: 3 }],
+    faqs: [
+      {
+        question: 'What is a virtual photoshoot?',
+        answer:
+          'A virtual photoshoot produces fashion or product imagery with AI instead of a studio day or location travel. The outfit, model and shot list are planned like a real shoot, then generated and checked frame by frame so the result reads as one campaign.',
+      },
+      {
+        question: 'How do you keep an AI model consistent across shots?',
+        answer:
+          'We lock the model and outfit first, plan every location and angle in advance, and review each frame for face, denim wash and proportions. Any frame that drifts is dropped rather than retouched, so only consistent shots make the final reel.',
+      },
+      {
+        question: 'Is the Denim Co-Ord a real brand or shoot?',
+        answer:
+          'No. It is an in house concept created by Calibre Associates. The model is AI generated and no physical shoot took place. It is labelled as a concept on this page and across our portfolio.',
+      },
+    ],
     gallery: denimGallery,
     video: {
       src: asset(denimVideoFiles, 'DENIM_campaign_reel_9x16.mp4'),

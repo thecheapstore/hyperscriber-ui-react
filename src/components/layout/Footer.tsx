@@ -203,6 +203,7 @@ const Footer = () => {
               { name: 'Landscaping and Lawn Care Marketing', path: '/industries/landscaping-and-lawn-care-marketing' },
               { name: 'Digital Marketing Agency in Lucknow, India', path: '/locations/lucknow-india' },
               { name: 'Digital Marketing for Buffalo, New York', path: '/locations/buffalo-new-york' },
+              { name: 'Web Design and SEO in Rochester, New York', path: '/locations/rochester-new-york' },
             ].map((hub) => (
               <li key={hub.path}>
                 <Link to={hub.path} className="hover:text-ink transition-colors">

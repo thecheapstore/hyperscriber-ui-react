@@ -33,6 +33,8 @@ export const buildOrganizationSchema = () => ({
         { '@type': 'Country', name: 'United States' },
         { '@type': 'City', name: 'Buffalo, New York' },
         { '@type': 'City', name: 'Rochester, New York' },
+        { '@type': 'AdministrativeArea', name: 'Monroe County, New York' },
+        { '@type': 'AdministrativeArea', name: 'Western New York' },
         { '@type': 'City', name: 'Lucknow' },
       ],
       knowsAbout: [
@@ -48,12 +50,19 @@ export const buildOrganizationSchema = () => ({
         'GoHighLevel',
         'Brand identity development',
         'Video editing',
+        'Answer engine optimization',
+        'Generative engine optimization',
+        'Tree service marketing',
+        'Landscaping marketing',
+        'Google Business Profile management',
       ],
       sameAs: [
         'https://www.linkedin.com/company/calibreassociates/',
         'https://www.linkedin.com/company/112087503/',
         'https://www.instagram.com/calibreassociates/',
         'https://www.facebook.com/profile.php?id=61588562476880',
+        'https://www.designrush.com/agency/profile/calibre-associates',
+        'https://www.trustpilot.com/review/calibreassociates.com',
       ],
       contactPoint: [
         {

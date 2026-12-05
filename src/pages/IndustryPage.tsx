@@ -15,6 +15,7 @@ import {
   LandingHero,
   ProjectGrid,
   ProofNotes,
+  QuickFacts,
   SectionShell,
   TextCardGrid,
 } from '@/components/landing/LandingBlocks';
@@ -24,6 +25,8 @@ import { getIndustryPage, type LandingProjectRef } from '@/data/landingPages';
 import { buildFaqSchema } from '@/lib/faqSchema';
 import { pageTransition } from '@/lib/motion';
 import { SITE_URL, absUrl, breadcrumbSchema } from '@/lib/seo';
+
+const NORTH_AMERICA_PHONE = '+1 716 355 1231';
 
 /** Resolves refs to real projects and silently skips any that are not in the data yet. */
 const resolveProjects = (refs: LandingProjectRef[]): Project[] =>
@@ -87,6 +90,33 @@ const IndustryPage = () => {
       },
     },
     buildFaqSchema(page.faqs),
+    ...(page.ideas
+      ? [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'ItemList',
+            '@id': `${url}#ideas`,
+            name: page.ideas.title,
+            description: page.ideas.intro,
+            numberOfItems: page.ideas.items.length,
+            itemListElement: page.ideas.items.map((item, i) => ({
+              '@type': 'ListItem',
+              position: i + 1,
+              name: item.title,
+              description: item.text,
+              ...(item.link ? { url: absUrl(item.link.to) } : {}),
+            })),
+          },
+        ]
+      : []),
+  ];
+
+  // Facts card beside the hero. Case study counts come from the data, so they can never drift from the page.
+  const facts = [
+    { label: 'Website case studies on this page', value: String(websiteProjects.length) },
+    { label: 'SEO case studies on this page', value: String(seoProjects.length) },
+    ...(page.quickFacts ?? []),
+    { label: 'North America phone', value: NORTH_AMERICA_PHONE },
   ];
 
   return (
@@ -96,7 +126,13 @@ const IndustryPage = () => {
       <Navbar />
 
       <main className="mt-16">
-        <LandingHero crumbs={crumbs} eyebrow={page.eyebrow} h1={page.h1} answer={page.answer} />
+        <LandingHero
+          crumbs={crumbs}
+          eyebrow={page.eyebrow}
+          h1={page.h1}
+          answer={page.answer}
+          aside={<QuickFacts facts={facts} phone={NORTH_AMERICA_PHONE} label="Key facts" />}
+        />
 
         <SectionShell
           eyebrow="WHERE LEADS LEAK"
@@ -110,6 +146,12 @@ const IndustryPage = () => {
         <SectionShell eyebrow="WHAT WE BUILD" title={page.build.title} intro={page.build.intro}>
           <TextCardGrid items={page.build.items} />
         </SectionShell>
+
+        {page.ideas && (
+          <SectionShell eyebrow="IDEAS THAT WORK" title={page.ideas.title} intro={page.ideas.intro} tone="soft">
+            <TextCardGrid items={page.ideas.items} tone="soft" />
+          </SectionShell>
+        )}
 
         <SectionShell
           id="proof"

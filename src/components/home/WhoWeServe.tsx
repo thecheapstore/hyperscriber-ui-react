@@ -24,6 +24,7 @@ const AUDIENCES: Audience[] = [
       { to: '/industries/tree-service-marketing/', label: 'Tree service marketing' },
       { to: '/industries/landscaping-and-lawn-care-marketing/', label: 'Landscaping and lawn care marketing' },
       { to: '/locations/buffalo-new-york/', label: 'Digital marketing agency in Buffalo, New York' },
+      { to: '/locations/rochester-new-york/', label: 'Web design and local SEO in Rochester, New York' },
     ],
   },
   {

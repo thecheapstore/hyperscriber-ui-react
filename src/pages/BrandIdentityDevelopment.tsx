@@ -33,6 +33,11 @@ const whyChooseReasons: Reason[] = [
 
 const BRAND_IDENTITY_FAQS: FAQItem[] = [
   {
+    question: 'What are brand identity development services?',
+    answer:
+      'Brand identity development services create the visual and verbal system a business uses everywhere it appears: name treatment and logo, colour palette, typography, packaging, imagery style and tone of voice. At Calibre Associates the service also covers the launch content that carries the identity, such as campaign photography, ad creative for each funnel stage and short form video.',
+  },
+  {
     question: 'What does a brand identity development project actually include?',
     answer:
       'A complete identity system: wordmark and logo design, a color palette, typography, and packaging or product presentation, plus the campaign content needed to launch it, photography, art direction, and often a short form video reel. We build the identity and the content that carries it together, rather than handing over a logo file and leaving the rest to you.',

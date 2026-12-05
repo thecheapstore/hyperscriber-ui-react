@@ -102,12 +102,14 @@ export const LandingHero = ({
 interface QuickFactsProps {
   facts: { label: string; value: string }[];
   phone: string;
+  /** Card heading, also used as its accessible name */
+  label?: string;
 }
 
-/** Plain facts card shown beside the hero on location pages. */
-export const QuickFacts = ({ facts, phone }: QuickFactsProps) => (
-  <aside aria-label="Location details" className="rounded-block border border-hairline bg-canvas p-6 md:p-8 shadow-card">
-    <h2 className="text-xl font-bold mb-5">At a glance</h2>
+/** Plain facts card shown beside the hero on location and industry pages. Short label and value rows are easy for answer engines to quote. */
+export const QuickFacts = ({ facts, phone, label = 'At a glance' }: QuickFactsProps) => (
+  <aside aria-label={label} className="rounded-block border border-hairline bg-canvas p-6 md:p-8 shadow-card">
+    <h2 className="text-xl font-bold mb-5">{label}</h2>
     <dl className="space-y-4">
       {facts.map((fact) => (
         <div key={fact.label}>
@@ -275,7 +277,11 @@ export const ExploreLinks = ({ title, items }: ExploreLinksProps) => (
   <section className="py-16 md:py-20 bg-surface-soft">
     <div className="container mx-auto px-4 sm:px-6">
       <h2 className="text-center mb-10 text-[clamp(1.5rem,1.1rem+1.4vw,2.25rem)]">{title}</h2>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-5xl mx-auto">
+      <div
+        className={`grid grid-cols-1 gap-5 mx-auto ${
+          items.length === 4 ? 'md:grid-cols-2 lg:grid-cols-4 max-w-6xl' : 'md:grid-cols-3 max-w-5xl'
+        }`}
+      >
         {items.map((item) => (
           <Link
             key={item.title}

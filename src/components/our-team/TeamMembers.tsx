@@ -16,12 +16,13 @@ const TeamMembers = () => {
           className="text-center max-w-2xl mx-auto mb-16"
         >
           <span className="eyebrow inline-block py-1.5 px-4 mb-5 rounded-pill bg-surface-soft">
-            THE FOUNDING TEAM
+            THE FOUNDING AND CORE TEAM
           </span>
-          <h2 className="mb-4">Six Specialists. One Mission.</h2>
+          <h2 className="mb-4">The People Who Lead Your Project.</h2>
           <p className="text-lg text-ink/70">
-            Every founding member brings a distinct craft to the table, together they cover
-            everything a modern business needs to grow online.
+            Every member of the founding and core team brings a distinct craft to the table, together
+            they cover everything a modern business needs to grow online. They lead every project
+            personally and work with a wider team of specialists when a project needs more hands.
           </p>
           <p className="text-sm text-ink/60 mt-4">
             See their work in our{" "}

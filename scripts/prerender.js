@@ -94,6 +94,9 @@ function collectSeoFacts() {
     imgsMissingAlt: [...document.querySelectorAll('img')].filter((i) => !i.hasAttribute('alt')).length,
     internalNoSlash: [...new Set(internalNoSlash)].slice(0, 5),
     words: (document.body.innerText || '').split(/\s+/).filter(Boolean).length,
+    // Visible main content, used to build dist/llms-full.txt for AI answer engines.
+    // App.tsx wraps every route in an outer <main>, so take the innermost one: the page itself.
+    mainText: ([...document.querySelectorAll('main')].pop()?.innerText || '').replace(/\n{3,}/g, '\n\n').trim(),
   };
 }
 
@@ -216,6 +219,23 @@ async function main() {
     if (errors.length) failures++;
     warningCount += warnings.length;
   }
+
+  // llms-full.txt: the readable text of every page in one plain file, so AI answer engines can
+  // read the whole site in a single fetch. Built from the same rendered DOM that was just checked.
+  const fullParts = [
+    '# Calibre Associates: full site text',
+    '',
+    `> Plain text of every public page on ${SITE_URL}, generated at build time. Summary and links: ${SITE_URL}/llms.txt`,
+    '',
+  ];
+  for (const route of routes) {
+    const r = results.get(route);
+    if (!r || r.error || !r.facts.mainText) continue;
+    fullParts.push('---', '', `## ${r.facts.title}`, '', `URL: ${SITE_URL}${route}`, '', r.facts.mainText, '');
+  }
+  const fullText = fullParts.join('\n');
+  writeFileSync(join(DIST, 'llms-full.txt'), fullText, 'utf-8');
+  console.log(`ok   llms-full.txt written (${fullText.length} chars)`);
 
   // Real 404 page: render a path that matches no route and save it as dist/404.html.
   try {

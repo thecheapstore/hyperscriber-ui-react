@@ -33,7 +33,7 @@ const collectionSchema = {
   about: { "@id": `${SITE_URL}/#organization` },
   mainEntity: {
     "@type": "ItemList",
-    name: "Calibre Associates founders and experts",
+    name: "Calibre Associates founding and core team",
     numberOfItems: foundingTeam.length,
     itemListElement: foundingTeam.map((member, index) => ({
       "@type": "ListItem",

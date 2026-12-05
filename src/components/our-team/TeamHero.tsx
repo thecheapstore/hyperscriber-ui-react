@@ -35,7 +35,7 @@ const TeamHero = () => {
             variants={fadeUp}
             className="inline-block py-1.5 px-4 mb-6 text-xs font-semibold tracking-wider rounded-full bg-surface-soft text-ink border border-hairline"
           >
-            FOUNDING TEAM
+            FOUNDING AND CORE TEAM
           </motion.span>
 
           <motion.h1 variants={fadeUp} className="mb-6">

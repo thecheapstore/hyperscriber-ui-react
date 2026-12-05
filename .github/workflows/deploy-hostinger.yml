@@ -91,5 +91,30 @@ jobs:
             echo "Nothing changed, nothing to deploy."
             exit 0
           fi
+          # Pages whose HTML changed in this deploy, as live URLs, for the IndexNow step below.
+          git diff --cached --name-only --diff-filter=AM -- '*index.html' \
+            | sed -e 's#index\.html$##' -e 's#^#https://calibreassociates.com/#' \
+            > "$RUNNER_TEMP/changed-urls.txt"
+          echo "$(wc -l < "$RUNNER_TEMP/changed-urls.txt") page(s) changed."
           git commit -qm "Deploy ${GITHUB_SHA::7}: $(git -C "$GITHUB_WORKSPACE" log -1 --format=%s | head -c 100)"
           git push origin "HEAD:refs/heads/$TARGET_BRANCH"
+
+      - name: Tell Bing and other IndexNow engines which pages changed
+        # Bing's index feeds ChatGPT search and Copilot, so changed pages get recrawled sooner.
+        # Never fails the deploy: a missed ping only means the engines find the change later.
+        if: ${{ env.TARGET_BRANCH == 'hostinger-deploy' }}
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: 2c0789ed200f7dadc483aa96ce289253
+        run: |
+          list="$RUNNER_TEMP/changed-urls.txt"
+          if [ ! -s "$list" ]; then echo "No changed pages to submit."; exit 0; fi
+          # Give Hostinger time to pull the deploy branch before the engines come to fetch.
+          sleep 180
+          urls=$(jq -R . "$list" | jq -s -c .)
+          body=$(jq -n -c --arg key "$INDEXNOW_KEY" --argjson urls "$urls" \
+            '{host: "calibreassociates.com", key: $key, keyLocation: ("https://calibreassociates.com/" + $key + ".txt"), urlList: $urls}')
+          echo "Submitting $(wc -l < "$list") URL(s) to IndexNow"
+          code=$(curl -s -o "$RUNNER_TEMP/indexnow.out" -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' -d "$body")
+          echo "IndexNow answered HTTP $code"; cat "$RUNNER_TEMP/indexnow.out" || true

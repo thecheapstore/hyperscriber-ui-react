@@ -66,6 +66,10 @@ export interface IndustryPage extends LandingBase {
   serviceName: string;
   serviceType: string;
   areaServed: string[];
+  /** Extra rows for the "At a glance" card beside the hero. Case study counts are added by the page itself. */
+  quickFacts?: { label: string; value: string }[];
+  /** A numbered list of practical ideas, each tied to a real case study. Rendered as a section and as ItemList schema. */
+  ideas?: { title: string; intro: string; items: LandingTextItem[] };
   loss: { title: string; intro: string; items: LandingTextItem[] };
   build: { title: string; intro: string; items: LandingTextItem[] };
   proof: {
@@ -89,9 +93,10 @@ export interface LocationPage extends LandingBase {
     name: string;
     telephone: string;
     email: string;
-    addressLocality: string;
-    addressRegion: string;
-    addressCountry: string;
+    /** Leave the address out where we have no office, so schema never claims one. */
+    addressLocality?: string;
+    addressRegion?: string;
+    addressCountry?: string;
     areaServed: { type: 'City' | 'AdministrativeArea' | 'Country'; name: string }[];
     description: string;
   };
@@ -101,6 +106,7 @@ const TREE_PATH = "/industries/tree-service-marketing/";
 const LANDSCAPING_PATH = "/industries/landscaping-and-lawn-care-marketing/";
 const LUCKNOW_PATH = "/locations/lucknow-india/";
 const BUFFALO_PATH = "/locations/buffalo-new-york/";
+const ROCHESTER_PATH = "/locations/rochester-new-york/";
 
 export const industryPages: IndustryPage[] = [
   {
@@ -183,6 +189,57 @@ export const industryPages: IndustryPage[] = [
           title: "AI receptionist",
           text: "An AI receptionist answers around the clock, handles common questions, qualifies the job, books a call and routes true emergencies to your crew lead, so storm night calls are not lost.",
           link: { to: "/services/ai-automation-solutions/", label: "AI receptionist and automation" },
+        },
+      ],
+    },
+    quickFacts: [
+      { label: "Markets", value: "Buffalo, Rochester, Syracuse and Western New York" },
+      { label: "Founder", value: "Abhijeet Jain, Founder and CEO, also Managing Director of 716 Lawn Care in Buffalo" },
+    ],
+    ideas: {
+      title: "Tree service marketing ideas we use on real sites",
+      intro:
+        "Practical moves that win tree jobs from search and AI assistants. Each one comes from a tree service site we built or optimized, so you can open the case study and see it working.",
+      items: [
+        {
+          title: "Give every service its own page",
+          text: "Tree removal, trimming, stump grinding, land clearing, storm cleanup and emergency work are six different searches. WNY Tree Specialists now has a page for each, plus separate Buffalo and Rochester city pages.",
+          link: { to: "/services/seo/projects/wny-tree-specialists/", label: "WNY Tree Specialists SEO case study" },
+        },
+        {
+          title: "Make the storm line one tap away on every page",
+          text: "Emergency callers do not fill in forms. On Apex Tree Service the 24/7 storm line is a tap to call link in the top bar, header, hero, storm band, every service and town page and the footer.",
+          link: { to: "/services/website-development/projects/apex-tree-service/", label: "Apex Tree Service website case study" },
+        },
+        {
+          title: "Lead with the trust signals that win the job",
+          text: "Homeowners pick a crew on safety and accountability. Buffalo Tree Specialists turned crane ownership and a no subcontractor policy into the main argument of the site.",
+          link: { to: "/services/website-development/projects/buffalo-tree-specialists/", label: "Buffalo Tree Specialists website case study" },
+        },
+        {
+          title: "Build town pages from real local data",
+          text: "Swapping the town name into one template reads as duplicate content. Apex town pages draw on each town's own ZIP codes, roads and neighbouring towns, and the highest overlap between any two pages is 0.25, down from 0.51.",
+          link: { to: "/services/website-development/projects/apex-tree-service/", label: "How the Apex town pages were built" },
+        },
+        {
+          title: "Use one phone number everywhere",
+          text: "A mismatched number confuses Google and customers. For RR Landscaping and Tree Services we corrected the Google Business Profile number to match the website, Yelp and Nextdoor.",
+          link: { to: "/services/seo/projects/rr-landscaping/", label: "RR Landscaping SEO case study" },
+        },
+        {
+          title: "Give AI assistants something clear to read",
+          text: "ChatGPT, Perplexity and Google's AI answers quote sites they can parse. TreeCraft publishes a dynamic llms.txt, and Apex ships schema, an llms.txt file and a robots.txt that welcomes AI crawlers.",
+          link: { to: "/services/seo/projects/tree-craft-tree-services/", label: "TreeCraft SEO case study" },
+        },
+        {
+          title: "Tell search engines about new pages on launch day",
+          text: "New town and service pages can sit undiscovered for weeks. Apex submitted 48 URLs through IndexNow on launch day, so Bing and the engines that share its index heard about them at once.",
+          link: { to: "/services/website-development/projects/apex-tree-service/", label: "Apex Tree Service launch" },
+        },
+        {
+          title: "Answer every lead fast, even from the top of a tree",
+          text: "A quote request that waits a day goes to the next company. A CRM pipeline with automatic text and email follow up and an AI receptionist keeps every call and form answered while the crew is working.",
+          link: { to: "/services/ai-automation-solutions/", label: "CRM and AI receptionist setup" },
         },
       ],
     },
@@ -276,6 +333,11 @@ export const industryPages: IndustryPage[] = [
         answer:
           "Yes. The profile, the website and the ads should all tell the same story, with the same phone number, services and service area. We manage them as one system so your map listing, your landing pages and your ad copy support each other instead of competing.",
       },
+      {
+        question: "What does a tree service SEO company do?",
+        answer:
+          "A tree service SEO company makes your business show up when people near you search for tree removal, trimming, stump grinding or emergency tree work. That covers a page for each service and town, schema, technical fixes, Google Business Profile management, consistent listings and content that answers real homeowner questions. Calibre Associates does this for tree companies in Buffalo, Rochester and across Western New York.",
+      },
     ],
     areaServed: ["Buffalo, New York", "Rochester, New York", "Syracuse, New York", "Western New York"],
     ctaHeadline: "Ready to Get More Tree Jobs From Search?",
@@ -293,6 +355,11 @@ export const industryPages: IndustryPage[] = [
         link: { to: BUFFALO_PATH, label: "Digital marketing agency in Buffalo NY" },
       },
       {
+        title: "Web design and SEO in Rochester NY",
+        text: "Our Rochester and Monroe County work, including Apex Tree Service and Branch Experts.",
+        link: { to: ROCHESTER_PATH, label: "Rochester NY web design and local SEO" },
+      },
+      {
         title: "All case studies",
         text: "Browse every website, SEO and brand project we have documented.",
         link: { to: "/portfolio/", label: "Website design and SEO case studies" },
@@ -308,7 +375,7 @@ export const industryPages: IndustryPage[] = [
       "Landscaping website design, lawn care SEO and lead generation, including snow plowing and hardscaping, for companies around Buffalo, Rochester and Syracuse NY.",
     metaDescription:
       "SEO for landscapers and lawn care companies in Buffalo and Rochester NY: website design, local search and lead generation, including snow plowing. Book a call.",
-    h1: "Landscaping and Lawn Care Marketing: SEO, Website Design and Lead Generation for Landscapers",
+    h1: "Landscaping and Lawn Care Marketing: SEO, Website Design and Lead Generation for Landscapers in Buffalo and Rochester NY",
     eyebrow: "LANDSCAPING AND LAWN CARE MARKETING",
     serviceName: "Landscaping and Lawn Care Marketing, Website Design and SEO",
     serviceType: "Digital marketing for landscaping and lawn care companies",
@@ -379,6 +446,57 @@ export const industryPages: IndustryPage[] = [
           title: "AI receptionist",
           text: "An AI receptionist answers questions, qualifies the job, books a visit and routes urgent calls to the right person, including during the busy weeks when nobody can pick up the phone.",
           link: { to: "/services/ai-automation-solutions/", label: "AI receptionist and automation" },
+        },
+      ],
+    },
+    quickFacts: [
+      { label: "Markets", value: "Buffalo, Rochester, Syracuse and Western New York" },
+      { label: "Inside knowledge", value: "Our founder is Managing Director of 716 Lawn Care, a Buffalo landscaping, lawn care and snow plowing company" },
+    ],
+    ideas: {
+      title: "Landscaping marketing ideas for Buffalo and Rochester NY",
+      intro:
+        "Western New York landscapers sell lawn care, hardscaping and snow plowing on one calendar. These ideas come from landscaping and lawn care sites we built or optimized around Buffalo, Rochester and Syracuse, and each links to the case study behind it.",
+      items: [
+        {
+          title: "Give every seasonal service its own page",
+          text: "A service that lives in one paragraph is easy to miss. 716 Lawn Care's snow plowing used to sit in a single paragraph on a services page, so the busiest winter service had no page of its own for customers to land on.",
+          link: { to: "/services/website-development/projects/716-lawn-care/", label: "716 Lawn Care website case study" },
+        },
+        {
+          title: "Switch your Google Business Profile category before the season",
+          text: "Map results follow your primary category. On 716 Lawn Care we made Snow Removal Service the primary category before winter, with a calendar of snow posts behind it, instead of leaving the profile as general lawn care.",
+          link: { to: "/services/seo/projects/716-lawn-care/", label: "716 Lawn Care SEO case study" },
+        },
+        {
+          title: "Write town pages that really differ",
+          text: "Copy with only the town name swapped gets treated as duplicate content. KP Landscaping runs more than 1,600 pages, and we cut the similarity between them from 93 to 95 percent down to 8 to 16 percent.",
+          link: { to: "/services/website-development/projects/kp-landscaping/", label: "KP Landscaping website case study" },
+        },
+        {
+          title: "Post on a calendar, not when you remember",
+          text: "A quiet profile loses ground in the map pack. For KP Landscaping we wrote a ten week Google Business Profile calendar of three posts a week, built around the services that drive calls in each metro.",
+          link: { to: "/services/seo/projects/kp-landscaping/", label: "KP Landscaping SEO case study" },
+        },
+        {
+          title: "Make a quote one tap away on a phone",
+          text: "People ask for quotes standing in their yard. Buffalo Deck Builders carries a quick quote popup on every page and a sticky call to action bar on mobile.",
+          link: { to: "/services/website-development/projects/buffalo-deck-builders/", label: "Buffalo Deck Builders website case study" },
+        },
+        {
+          title: "Be honest about where you work",
+          text: "Clear service areas build trust and stop wasted calls. Meta Services NY states that snow plowing covers a narrower set of ZIP codes instead of overselling its coverage.",
+          link: { to: "/services/website-development/projects/meta-services-ny/", label: "Meta Services NY website case study" },
+        },
+        {
+          title: "Answer the local questions customers ask",
+          text: "Useful local articles earn search traffic and AI citations. The 716 Lawn Care blog covers practical topics such as hydroseeding versus sod and when to lay sod.",
+          link: { to: "/services/website-development/projects/716-lawn-care/", label: "716 Lawn Care content" },
+        },
+        {
+          title: "Follow up on every spring quote the same day",
+          text: "Spring requests arrive in bursts while crews are on site. A CRM pipeline with automatic text and email follow up, reminders and an AI receptionist stops them going cold.",
+          link: { to: "/services/ai-automation-solutions/", label: "CRM and AI receptionist setup" },
         },
       ],
     },
@@ -474,6 +592,16 @@ export const industryPages: IndustryPage[] = [
         answer:
           "Yes. Our landscaping and outdoor service clients include businesses around Buffalo, Rochester and Syracuse, and we work with local service companies across the USA. The method is the same wherever you are: real service pages, real town pages and a profile that matches the business.",
       },
+      {
+        question: "What are good landscaping marketing ideas for a Buffalo business?",
+        answer:
+          "Give each seasonal service, especially snow plowing, its own page. Switch your Google Business Profile primary category before each season, write town pages that genuinely differ, post to your profile on a fixed calendar, make a quote one tap away on mobile, be clear about the ZIP codes you cover and follow up on every request the same day. Each idea on this page links to a Western New York case study where we did it.",
+      },
+      {
+        question: "Do you offer SEO for landscapers in Rochester NY?",
+        answer:
+          "Yes. KP Landscaping serves Rochester, Buffalo and Batavia, and we rebuilt its Google Business Profile with seven categories, a written description for more than 30 services and a service area of 11 Rochester area towns and 9 Buffalo area towns. Our Rochester page lists the rest of our Rochester and Monroe County work.",
+      },
     ],
     areaServed: ["Buffalo, New York", "Rochester, New York", "Syracuse, New York", "Western New York"],
     ctaHeadline: "Ready to Fill Your Landscaping Calendar?",
@@ -489,6 +617,11 @@ export const industryPages: IndustryPage[] = [
         title: "Digital marketing agency in Buffalo NY",
         text: "How we work with Buffalo, Rochester and Syracuse businesses.",
         link: { to: BUFFALO_PATH, label: "Digital marketing agency in Buffalo NY" },
+      },
+      {
+        title: "Landscaping SEO in Rochester NY",
+        text: "Our Rochester and Monroe County work, including the KP Landscaping profile rebuild.",
+        link: { to: ROCHESTER_PATH, label: "Rochester NY web design and local SEO" },
       },
       {
         title: "All case studies",
@@ -818,6 +951,11 @@ export const locationPages: LocationPage[] = [
       "Book a free consultation or call our Buffalo line and we will review how your business shows up in local search today.",
     explore: [
       {
+        title: "Web design and SEO in Rochester NY",
+        text: "Our Rochester and Monroe County clients and how we work with them.",
+        link: { to: ROCHESTER_PATH, label: "Rochester NY web design and local SEO" },
+      },
+      {
         title: "Landscaping and lawn care marketing",
         text: "Website design, SEO and lead generation for landscapers and lawn care companies.",
         link: { to: LANDSCAPING_PATH, label: "Landscaping and lawn care marketing" },
@@ -831,6 +969,176 @@ export const locationPages: LocationPage[] = [
         title: "Digital marketing agency in Lucknow",
         text: "Our head office in Lucknow, Uttar Pradesh.",
         link: { to: LUCKNOW_PATH, label: "Digital marketing agency in Lucknow" },
+      },
+    ],
+  },
+  {
+    slug: "rochester-new-york",
+    path: ROCHESTER_PATH,
+    title: "Rochester NY Web Design and Local SEO | Calibre Associates",
+    navLabel: "Rochester, New York",
+    summary:
+      "Web design, local SEO and Google Business Profile work for Rochester and Monroe County businesses, backed by real Rochester case studies.",
+    metaDescription:
+      "Web design, local SEO and Google Business Profile work for Rochester and Monroe County businesses, from tree service to landscaping. See real Rochester work.",
+    h1: "Web Design and Local SEO for Rochester NY and Monroe County Businesses",
+    eyebrow: "ROCHESTER AND MONROE COUNTY",
+    answer:
+      "Calibre Associates builds websites and runs local SEO, Google Business Profile management, paid ads and automation for businesses in Rochester and the Monroe County towns around it. We do not have a Rochester office: projects run remotely from our Lucknow head office, with a North America line in Buffalo on +1 716 355 1231. What we do have is Rochester work. We designed and built Apex Tree Service, a Rochester tree company with 34 town pages across Monroe County and its neighbours, built the 32 page Rochester hub for Branch Experts, organized A-One Tree Services around six Rochester area community clusters, and rebuilt the KP Landscaping Google Business Profile service area around 11 verified Rochester area towns.",
+    about: {
+      title: "Why Rochester needs its own pages, not a Buffalo page with a new name",
+      paragraphs: [
+        "Rochester is its own market. People here search for tree removal in Greece, a landscaper in Pittsford or storm cleanup in Webster, not for a Buffalo company that happens to mention Rochester once. A business that wants Rochester work needs Rochester pages written about Rochester places, and a Google Business Profile whose service area matches the towns its crews really drive to.",
+        "That is how we build for Rochester clients. Every Apex Tree Service town page draws on that town's own ZIP codes, roads and neighbouring towns, and the highest overlap between any two of them is 0.25, down from 0.51 in the first draft. For Branch Experts, which works both Buffalo and Rochester, the Rochester area got its own hub, its own location pages and its own navigation group so it never blends into the Buffalo side.",
+        "Our Founder and CEO, Abhijeet Jain, is also Managing Director of 716 Lawn Care in Buffalo. The seasonal side of Western New York service work, from spring cleanups to winter snow, is something we run every year, not only something we write about.",
+      ],
+      links: [
+        { to: "/our-team/abhijeet-jain/", label: "Meet Abhijeet Jain, Founder and CEO" },
+        { to: BUFFALO_PATH, label: "Our Buffalo and Western New York page" },
+      ],
+    },
+    services: {
+      title: "Web design and local SEO for Rochester businesses",
+      intro: "You can hire us for one piece or for the whole system. Each item below points to the service behind it.",
+      items: [
+        {
+          title: "Web design for Rochester businesses",
+          text: "Fast, mobile first websites with a page for every service and every town you serve. Apex Tree Service runs five service pages and 34 town pages, with the 24/7 storm line as a one tap call on every page.",
+          link: { to: "/services/website-development/", label: "Web design and development" },
+        },
+        {
+          title: "Local SEO in Rochester NY",
+          text: "Titles, headings, schema, internal links and town pages written from real local detail, so Rochester, Brighton, Greece or Henrietta each get a page that answers searches from that town.",
+          link: { to: "/services/seo/", label: "Local SEO services" },
+        },
+        {
+          title: "Google Business Profile management",
+          text: "Categories, written service descriptions and a service area that matches where you really work. For KP Landscaping we replaced a duplicated 20 town list with 11 verified Rochester area towns and 9 Buffalo area towns.",
+          link: { to: "/services/seo/projects/kp-landscaping/", label: "KP Landscaping profile case study" },
+        },
+        {
+          title: "One site for Rochester and Buffalo",
+          text: "Many Western New York companies work both cities, about 70 miles apart. Branch Experts serves both from one domain, with a Rochester hub of 32 location pages and a Buffalo hub of 29, kept clearly separate.",
+          link: { to: "/services/website-development/projects/branch-experts-rochester/", label: "Branch Experts website case study" },
+        },
+        {
+          title: "Lead generation and paid ads",
+          text: "Google Ads and Meta Ads aimed at the services you most want to sell in the towns you want to win, sent to landing pages built for one action: call or request a quote.",
+          link: { to: "/services/lead-generation-paid-advertising/", label: "Lead generation and paid ads" },
+        },
+        {
+          title: "CRM, AI receptionist and follow up",
+          text: "Every call and form in one pipeline, with automatic follow up and an AI receptionist that answers and books visits around the clock. Apex Tree Service takes estimate requests through a GoHighLevel form restyled to its brand.",
+          link: { to: "/services/ai-automation-solutions/", label: "AI automation and CRM" },
+        },
+      ],
+    },
+    areas: {
+      title: "Rochester area towns our client work covers",
+      intro: "These are the Rochester area communities and regions named in our case studies.",
+      places: [
+        "Rochester",
+        "Brighton",
+        "Pittsford",
+        "Greece",
+        "Irondequoit",
+        "Webster",
+        "Penfield",
+        "Henrietta",
+        "Chili",
+        "Fairport",
+        "Perinton",
+        "Monroe County",
+        "Batavia",
+        "Finger Lakes",
+      ],
+      note: "We also work with businesses in Buffalo, Syracuse and across the USA, all through the same remote process.",
+    },
+    proof: {
+      title: "Rochester area businesses we have built for",
+      intro: "Real projects for companies that work Rochester and Monroe County. Each card opens the full case study.",
+      refs: [
+        { serviceSlug: "website-development", slug: "apex-tree-service" },
+        { serviceSlug: "website-development", slug: "branch-experts-rochester" },
+        { serviceSlug: "seo", slug: "a-one-tree-services" },
+        { serviceSlug: "seo", slug: "kp-landscaping" },
+        { serviceSlug: "website-development", slug: "tree-craft-tree-services" },
+        { serviceSlug: "website-development", slug: "ashton-tree-services-ny" },
+      ],
+    },
+    quickFacts: [
+      { label: "North America phone", value: "+1 716 355 1231" },
+      { label: "Email", value: "info@calibreassociates.com" },
+      { label: "Head office", value: "Lucknow, Uttar Pradesh, India (no Rochester office)" },
+      { label: "Rochester work", value: "Apex Tree Service, Branch Experts, A-One Tree Services, KP Landscaping" },
+      { label: "Serves", value: "Rochester, Monroe County and Western New York" },
+    ],
+    business: {
+      name: "Calibre Associates, serving Rochester NY",
+      telephone: "+1 716 355 1231",
+      email: "info@calibreassociates.com",
+      areaServed: [
+        { type: "City", name: "Rochester" },
+        { type: "AdministrativeArea", name: "Monroe County" },
+        { type: "AdministrativeArea", name: "Western New York" },
+      ],
+      description:
+        "Web design, local SEO, Google Business Profile management, paid advertising and AI automation for Rochester and Monroe County businesses, run remotely with a North America phone line in Buffalo.",
+    },
+    processTitle: "How a Rochester project works",
+    processIntro: "Remote, clear and built around the towns you really serve.",
+    process: [
+      { title: "Call or book", description: "Call +1 716 355 1231 or book a free strategy call and tell us which Rochester area towns you want to win." },
+      { title: "Town and service map", description: "We list the towns your crews really cover and the services that earn the most, before any page is written." },
+      { title: "Audit", description: "We check your site, your Google Business Profile service area and how you show up for searches in Rochester and nearby towns." },
+      { title: "Build from local data", description: "Each town page is written from its own places, roads and neighbouring towns, then checked for overlap before launch." },
+      { title: "Launch and submit", description: "We publish, submit the new pages through Search Console and IndexNow, and keep improving from calls, forms and search data." },
+    ],
+    faqs: [
+      {
+        question: "Do you have an office in Rochester, NY?",
+        answer:
+          "No. Our head office is in Lucknow, Uttar Pradesh, India, and North American clients reach us on our Buffalo line, +1 716 355 1231. Projects are managed remotely through scheduled calls and shared updates. Instead of an address we do not have, this page lists the Rochester work we have done.",
+      },
+      {
+        question: "What does local SEO for a Rochester business include?",
+        answer:
+          "A technical audit, a page for each service and each Rochester area town you serve written from real local detail, schema and internal links, Google Business Profile categories, services and service area, listing cleanup and a posting calendar. The aim is to appear in the map results and the organic results in the towns that bring you work.",
+      },
+      {
+        question: "Do you do SEO for landscapers in Rochester NY?",
+        answer:
+          "Yes. KP Landscaping serves Rochester, Buffalo and Batavia, and we rebuilt its Google Business Profile with seven categories, a written description for more than 30 services and a service area of 11 Rochester area towns and 9 Buffalo area towns. Our landscaping and lawn care page explains the full approach.",
+      },
+      {
+        question: "Can one website rank in both Rochester and Buffalo?",
+        answer:
+          "Yes, if each market gets its own structure. Branch Experts serves both from one domain, with a Rochester hub of 32 location pages and a Buffalo hub of 29, each with its own navigation group, so neither market waters down the other.",
+      },
+      {
+        question: "How do I get a quote for a Rochester website or SEO project?",
+        answer:
+          "Call +1 716 355 1231, email info@calibreassociates.com or book a free strategy call. We will ask about your services, the towns you cover and your goals, then send a scoped quote based on the pages and systems you actually need.",
+      },
+    ],
+    ctaHeadline: "Ready to Win More Work in Rochester and Monroe County?",
+    ctaDescription:
+      "Book a free consultation or call our North America line and we will review how your business shows up in Rochester area search today.",
+    explore: [
+      {
+        title: "Landscaping and lawn care marketing",
+        text: "Website design, SEO and lead generation for landscapers and lawn care companies.",
+        link: { to: LANDSCAPING_PATH, label: "Landscaping and lawn care marketing" },
+      },
+      {
+        title: "Tree service marketing",
+        text: "Website design, SEO and lead generation for tree companies.",
+        link: { to: TREE_PATH, label: "Tree service marketing" },
+      },
+      {
+        title: "Digital marketing agency in Buffalo NY",
+        text: "Our North America line and the rest of our Western New York work.",
+        link: { to: BUFFALO_PATH, label: "Digital marketing agency in Buffalo NY" },
       },
     ],
   },

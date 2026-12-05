@@ -78,12 +78,16 @@ const LocationPage = () => {
       logo: LOGO_URL,
       telephone: biz.telephone,
       email: biz.email,
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: biz.addressLocality,
-        addressRegion: biz.addressRegion,
-        addressCountry: biz.addressCountry,
-      },
+      ...(biz.addressLocality
+        ? {
+            address: {
+              '@type': 'PostalAddress',
+              addressLocality: biz.addressLocality,
+              addressRegion: biz.addressRegion,
+              addressCountry: biz.addressCountry,
+            },
+          }
+        : {}),
       areaServed: biz.areaServed.map((area) => ({ '@type': area.type, name: area.name })),
       parentOrganization: { '@id': `${SITE_URL}/#organization` },
       founder: {
