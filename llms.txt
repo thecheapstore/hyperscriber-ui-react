@@ -8,6 +8,7 @@
 - Founder and CEO: Abhijeet Jain, who is also Managing Director of 716 Lawn Care in Buffalo, New York
 - Co Founder and Talent Manager: Manasvi Pathak (Agra, India)
 - Markets: India and the United States, with most portfolio work for local service businesses around Buffalo, Rochester and Syracuse, New York
+- Team: a founding and core team who lead every project personally, working with a wider team of specialists
 - Booking: https://calendly.com/calibreassociates/meeting
 - Email: info@calibreassociates.com
 - Phone India: +91 9792848868. Phone USA (Buffalo, NY): +1 716 355 1231
@@ -31,6 +32,7 @@
 - [Landscaping and Lawn Care Marketing](https://calibreassociates.com/industries/landscaping-and-lawn-care-marketing/)
 - [Digital Marketing Agency in Lucknow, India](https://calibreassociates.com/locations/lucknow-india/)
 - [Digital Marketing Agency in Buffalo, New York](https://calibreassociates.com/locations/buffalo-new-york/)
+- [Web Design and Local SEO for Rochester, New York and Monroe County](https://calibreassociates.com/locations/rochester-new-york/): Rochester area tree service, landscaping and home service work, served from the Buffalo office. There is no separate Rochester office.
 
 ## Work and case studies
 
@@ -82,7 +84,7 @@
 ## Company and people
 
 - [Why Us](https://calibreassociates.com/why-us/): How Calibre Associates works and why businesses choose it.
-- [Our Team](https://calibreassociates.com/our-team/): The founders and experts behind Calibre Associates.
+- [Our Team](https://calibreassociates.com/our-team/): The founding and core team behind Calibre Associates.
 - [Abhijeet Jain, Founder and CEO](https://calibreassociates.com/our-team/abhijeet-jain/)
 - [Manasvi Pathak, Co Founder and Talent Manager](https://calibreassociates.com/our-team/manasvi-pathak/)
 - [Pawan Sharma, Co Founder](https://calibreassociates.com/our-team/pawan-sharma/)
@@ -109,6 +111,10 @@ Long form articles by Abhijeet Jain on the Calibre Associates insights blog. A f
 - [WhatsApp Automation for Indian Small Businesses](https://insights.calibreassociates.com/articles/whatsapp-automation-for-indian-small-business/)
 - [What a Brand Identity Project Actually Includes](https://insights.calibreassociates.com/articles/brand-identity-project-includes/)
 - [Google Ads vs Meta Ads for Lead Generation](https://insights.calibreassociates.com/articles/google-ads-vs-meta-ads/)
+
+## Full text
+
+- [llms-full.txt](https://calibreassociates.com/llms-full.txt): The plain text of every page on this site in one file, rebuilt on every deploy.
 
 ## Optional
 
