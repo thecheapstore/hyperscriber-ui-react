@@ -320,12 +320,12 @@ Website Design and SEO Case Studies for Local Service Businesses
 
 THE SHORT ANSWER
 
-Calibre Associates documents its work as 34 case studies covering website design, local SEO and Google Business Profile programs, ecommerce stores and brand identity. Most of the proof comes from local service businesses around Buffalo, Rochester and Syracuse, such as tree service, landscaping, lawn care and deck building companies, alongside ecommerce brands and a personal brand in India. Every card opens a full case study with the challenge, what we built and what was verified.
+Calibre Associates documents its work as 35 case studies covering website design, local SEO and Google Business Profile programs, ecommerce stores and brand identity. Most of the proof comes from local service businesses around Buffalo, Rochester and Syracuse, such as tree service, landscaping, lawn care and deck building companies, alongside ecommerce brands and a personal brand in India. Every card opens a full case study with the challenge, what we built and what was verified.
 
 Book a Free Strategy Call
 Browse the Case Studies
 Local service businesses
-13
+14
 Ecommerce and personal brands
 6
 Seo and google business profile
@@ -504,6 +504,19 @@ Website Strategy
 Brand Led UI Design
 Scroll Film Hero
 Elementor Pro Development
+Read Case Study
+
+TMP Landscaping
+
+CUSTOM WORDPRESS THEME LANDSCAPING WEBSITE
+TMP Landscaping
+
+TMP Landscaping is an Amherst, New York landscaping, outdoor construction, tree care and snow plowing company serving Western New York and Greater Rochester, on a custom WordPress theme with 35 service pages, 6 regional hubs and 62 community pages, planned in 12 Markdown specification files and built with AI.
+
+Website Strategy
+Specification Led Design
+AI Assisted Development
+Custom WordPress Theme
 Read Case Study
 ECOMMERCE AND PERSONAL BRANDS
 Ecommerce and Personal Brand Websites
@@ -1278,7 +1291,7 @@ URL: https://calibreassociates.com/privacy-policy/
 
 Privacy Policy
 
-Last updated: 12/5/2026
+Last updated: 12/6/2026
 
 1. Information We Collect
 
@@ -1324,7 +1337,7 @@ URL: https://calibreassociates.com/terms-conditions/
 
 Terms and Conditions
 
-Last updated: 12/5/2026
+Last updated: 12/6/2026
 
 1. Introduction
 
@@ -1936,6 +1949,19 @@ Brand Led UI Design
 Scroll Film Hero
 Elementor Pro Development
 Read Case Study
+
+TMP Landscaping
+
+CUSTOM WORDPRESS THEME LANDSCAPING WEBSITE
+TMP Landscaping
+
+TMP Landscaping is an Amherst, New York landscaping, outdoor construction, tree care and snow plowing company serving Western New York and Greater Rochester, on a custom WordPress theme with 35 service pages, 6 regional hubs and 62 community pages, planned in 12 Markdown specification files and built with AI.
+
+Website Strategy
+Specification Led Design
+AI Assisted Development
+Custom WordPress Theme
+Read Case Study
 Ecommerce
 
 Flo Mattress
@@ -2044,6 +2070,8 @@ ROI focused lead generation and paid advertising campaigns across Google Ads and
 custom software and web app development
 Custom web apps, SaaS platforms, and business software development engineered for performance, security, and scale.
 Case studies
+TMP Landscaping website
+A custom WordPress theme planned in 12 Markdown files and built with AI.
 Apex Tree Service website
 A Rochester tree service site with a scroll film hero and 34 town pages.
 Arborix Tree Services website
@@ -8160,6 +8188,242 @@ Request a Proposal
 
 ---
 
+## TMP Landscaping Website Design Case Study | Calibre Associates
+
+URL: https://calibreassociates.com/services/website-development/projects/tmp-landscaping/
+
+Home
+/
+Services
+/
+Website Development
+/
+TMP Landscaping
+
+TMP Landscaping
+
+CUSTOM WORDPRESS THEME LANDSCAPING WEBSITE
+TMP Landscaping
+
+TMP Landscaping is an Amherst, New York landscaping, outdoor construction, tree care and snow plowing company serving Western New York and Greater Rochester, on a custom WordPress theme with 35 service pages, 6 regional hubs and 62 community pages, planned in 12 Markdown specification files and built with AI.
+
+PROJECT HIGHLIGHTS
+Website Strategy
+Specification Led Design
+AI Assisted Development
+Custom WordPress Theme
+Local SEO Architecture
+Answer Engine Optimization
+CRM Integration
+Technical SEO Foundation
+View Live Website
+PROJECT OVERVIEW
+
+TMP Landscaping covers almost everything outside a building: landscape design, patios, decks, fences and retaining walls, tree removal, seasonal cleanups, lawn mowing and snow plowing, for homes and businesses across six regions of Western New York and Greater Rochester. That breadth was the hard part of the website, because 19 core services, 16 specialist services and 62 communities can easily turn into a maze. Pawan Sharma, Co Founder of Calibre Associates, planned the whole site in twelve Markdown files before a single page was built, then used AI to turn that plan into a custom WordPress theme where a visitor can see what TMP does, where it works and how to get an estimate within the first screen.
+
+BUSINESS
+
+Landscaping, Outdoor Construction, Tree Care, Seasonal Cleanup & Snow Plowing
+
+INDUSTRY
+
+Landscaping & Outdoor Services
+
+LOCATION
+
+Amherst, Buffalo, Rochester & Western New York
+
+CLIENT GOALS
+Make a large service offering easy to browse, with a direct route to every service from the homepage
+Show clearly which services run in which region, since lawn mowing and snow plowing are offered only in Erie and Niagara counties
+Answer the questions customers ask about each service on the page itself, before they call
+Give urgent storm, tree and snow problems a call first path and planned projects a dedicated estimate form
+Keep the navigation stable as new communities are added
+Keep every build decision traceable to a written business rule
+THE CHALLENGE
+
+TMP is not a single service company. It builds decks, fences, patios, pergolas, porches and retaining walls, removes and trims trees, grinds stumps, handles spring and fall cleanups, mulching, sod and hydroseeding, and mows lawns and plows snow, for homes and commercial properties alike. It also works across six regions that do not all get the same services: lawn mowing and snow plowing are available in Buffalo and Erie County and in Niagara County, but not in the Genesee, Monroe, Ontario or Livingston County service areas. Without a plan, that much scope ends up as a long menu, vague service pages and location pages that promise work the crew does not offer there. The site needed one source of truth for services, regions and rules that every page, menu and answer would follow.
+
+OUR STRATEGY
+
+Pawan treated the website as a specification before treating it as a design. He started by collecting the facts: the services, the approved service areas, contact details, business hours and the primary calls to action. He then grouped the questions people search for by service and gave every answer a home in a page section or an FAQ. Those decisions went into twelve Markdown files, each with one job. PROJECT.md held the business data, audiences, goals and scope, SITEMAP.md the navigation, URLs, services and locations, CONTENT.md the page sections and customer questions, and DESIGN.md the type, color, spacing, responsive layout and motion. COMPONENTS.md, WORDPRESS.md, SEO.md, ASSETS.md, QA.md, REFERENCE.md and README.md covered the rest, and AGENTS.md told the AI which documents to read and which one governed each decision. The written specifications did the job a Figma mockup usually does in a design handoff. A rule such as where lawn mowing and snow plowing are offered was defined once, so the AI applied it the same way in the copy, the navigation and every location page.
+
+THE SOLUTION
+
+The requirements were prepared in ChatGPT, the build continued through Claude on a Hostinger staging site, and the site reached production as a custom WordPress theme. The homepage opens on a video hero with the line Outdoors Built Better Across Western New York, a Call Now button and a Request an Estimate link, with the phone number always in the header. It then moves through a service preview strip, a short story about why a yard matters, four trust cards (10+ years of experience, licensed and insured, free estimates, residential and commercial), a horizontal catalog of all 19 core services that advances as the reader scrolls, a four step process, separate paths for outdoor construction and seasonal property care, a project gallery, residential and commercial cards, a scale panel, a review module for Google Business Profile reviews, regional cards that state what runs in each region, an urgent service section and an embedded LeadConnector estimate form. Every core service page follows one answer first template: a service hero, what the service is, what is included, signs you may need it, what to know before you call, a short summary, service specific FAQs, related services and an estimate block. Deck and fence work carries its own specialist pages, such as composite decking, covered decks, deck inspections, vinyl and PVC fencing and gate installation, for 35 service pages in all. The service area index explains what is offered where, and six regional hubs, Buffalo and Erie County, Niagara County, Rochester and Monroe County, Batavia and Genesee County, Ontario County and Livingston County, lead to 62 community pages. Projects, About, Reviews, Emergency Services, a Request an Estimate page, Contact, a Blog with three local guides and the legal pages complete the site. Pawan Sharma, Co Founder of Calibre Associates, planned, specified and built it.
+
+HOW WE GOT THERE
+Design Process
+
+The path we took to bring TMP Landscaping to life.
+
+STEP 01
+Collect the facts
+
+Defined the client's services, approved service areas, contact details, business hours and primary calls to action before any design work started.
+
+STEP 02
+Map the customer questions
+
+Grouped the questions people search for by service and assigned each answer to a page section or an FAQ.
+
+STEP 03
+Write the handoff
+
+Wrote twelve Markdown files that made every requirement explicit, with AGENTS.md telling the AI which documents to read and which one governed each decision.
+
+STEP 04
+Build with AI
+
+Prepared the requirements in ChatGPT, continued the build through Claude on a Hostinger staging site and shipped it to production as a custom WordPress theme.
+
+STEP 05
+Finalize the visual layer
+
+Once the structure worked, refined the typography, spacing, imagery and motion so a long, service heavy site stays easy to read.
+
+STEP 06
+Review the live build
+
+Walked through the public homepage and representative service, regional, projects and estimate pages on 4 December 2026 and documented every section in an annotated case study.
+
+CRAFT & DETAIL
+Design Highlights
+Palette: Forest Green #153709, Olive #6D8900, Lime #B6E400 and Cream #F4F3EA
+Figtree headlines and Arimo body text, with a Playfair Display italic accent in lime on key words
+A video hero and dark green overlays that keep white headline text readable over photography
+A horizontal service catalog and a pinned process sequence that make a long page feel short
+Work photography paired with every service card, process step and seasonal service
+Typography, spacing and motion refined after the structure was proven, so 19 services stay readable
+WHAT SHIPPED
+Website Features
+Full architecture: Home, a Services index plus 35 service pages, a Service Areas index plus 6 regional hubs and 62 community pages, Projects, About, Reviews, Emergency Services, Request an Estimate, Contact, a Blog with 3 local guides and legal pages
+Custom WordPress theme built from twelve Markdown specification files
+Horizontal catalog of all 19 core services that advances as the visitor scrolls on desktop
+Four step scroll sequence that explains how a job runs: talk it through, review the site, confirm the work, complete the service
+Separate homepage paths for outdoor construction and for seasonal property care
+Regional cards and hubs that state where lawn mowing and snow plowing are and are not offered
+Answer first service template: what is included, signs you need it, before you call, the short version, FAQs and related services
+Urgent service section for storm cleanup, fallen tree removal, emergency snow plowing and emergency land clearing, with a call first path
+Embedded LeadConnector estimate form on the homepage and on a dedicated Request an Estimate page
+Review module built to show approved Google Business Profile reviews in their exact public wording
+Phone number in the header and a call bar fixed to the bottom of the screen on phones
+BUILT TO LAST
+Technical Foundation
+SEO FOUNDATION
+Descriptive URLs that name each service and community, grouped under a services folder and a service areas folder
+Linked service and service area indexes, so every service, hub and community is reachable from a conventional index
+Question led sections with the answer in visible text on every core service page, covering scope, timing and eligibility
+Service specific FAQs instead of one shared FAQ copied across pages
+LandscapingBusiness structured data with address and opening hours, plus BreadcrumbList, on the homepage
+Yoast SEO with an XML sitemap index covering pages, services, service areas and blog posts
+A written SEO specification that set metadata requirements, internal links, structured data and indexing checks for launch
+The same business name, address, phone, email and hours in the footer of every page
+THE OUTCOME
+Business Impact
+
+TMP Landscaping now has a website that matches the size of the business without overwhelming the visitor. Someone with a fallen tree can call from the first screen, someone planning a patio can request an estimate in two taps, and someone in Canandaigua can see before calling that TMP builds and cleans up there but does not mow or plow. Because every rule lives in a written specification, the site can grow by new communities and services without the navigation or the facts drifting.
+
+35 service pages, each answering the questions customers ask before they call
+Six regional hubs and 62 community pages that state exactly what is offered where
+A call first path for urgent jobs and a dedicated estimate form for planned projects
+One written source of truth for services, regions and rules that the AI followed on every page
+A structure that can add communities without changing the top level navigation
+A custom WordPress theme the client owns, with no page builder to maintain
+0
+
+URLs In The XML Sitemaps
+
+0
+
+Service Pages
+
+0
+
+Regional Hubs
+
+0
+
+Community Pages
+
+0
+
+Core Services In The Catalog
+
+0
+
+Markdown Specification Files
+
+This case study describes the site as built and reviewed on 4 December 2026. Rankings, traffic and lead figures are not shown because there is no reliable data to report yet. Page counts come from the live XML sitemaps.
+
+PROJECT FAQS
+Questions About the TMP Landscaping Project
+What platform is the TMP Landscaping website built on?
+How was AI used to build the TMP Landscaping website?
+How does the site show which services are offered in each region?
+Which areas does the TMP Landscaping website cover?
+Who built the TMP Landscaping website?
+OUR ROLE
+Built by Calibre Associates
+Website Strategy
+Specification Led Design
+AI Assisted Development
+Custom WordPress Theme
+Local SEO Architecture
+Answer Engine Optimization
+CRM Integration
+Technical SEO Foundation
+MORE WORK
+Related Projects
+
+716 Lawn Care
+
+LANDSCAPING & LAWN CARE
+716 Lawn Care
+
+716 Lawn Care grew from a single mowing route started in 2010 into a full landscaping, hardscaping, and snow plowing company covering more than two dozen towns across Erie and Niagara counties, built on the simple promise of showing up when they say they will.
+
+Custom WordPress Development
+Responsive Design
+Local SEO Structure
+Conversion Optimization
+Read Case Study
+
+RR Landscaping & Tree Services
+
+LANDSCAPING & TREE SERVICES
+RR Landscaping & Tree Services
+
+RR Landscaping & Tree Services runs 21 service lines across 11 towns in greater Syracuse, New York, rebuilt from a bloated Astra and Elementor stack into a hand coded theme, with a media library cut 87 percent and three genuinely tricky mobile bugs chased down on the client's own phone until each one was actually gone.
+
+Website Rebuild
+Custom WordPress Development
+No Page Builder
+Real Device Mobile QA
+Read Case Study
+
+Manasvi Pathak
+
+PERSONAL BRAND WEBSITE
+Manasvi Pathak, Personal Brand Website
+
+A premium personal brand website for actor, model, and content creator Manasvi Pathak, grown from a single cinematic landing page into a full multi page site with dedicated Home, About, Portfolio, Services, Blog, FAQ, and Contact pages for brands, casting agencies, and collaborators.
+
+UI/UX Design
+React Development
+Personal Brand Website
+Multi Page Architecture
+Read Case Study
+LET'S TALK
+Ready to Build Your Next Digital Success Story?
+
+Whether you're launching a new business, scaling an existing brand, or transforming your online presence, let's build something exceptional together.
+
+Book Your Free Strategy Call
+Request a Proposal
+
+---
+
 ## 716 Lawn Care SEO Case Study | Calibre Associates
 
 URL: https://calibreassociates.com/services/seo/projects/716-lawn-care/
@@ -11617,6 +11881,8 @@ As Co Founder of Calibre Associates, I focus on combining digital marketing, aut
 
 I care about practical strategy: the kind that turns leads into predictable growth using tools that keep working long after the initial setup, so clients get efficiency and sustainable growth instead of just more noise.
 
+My most recent build is the TMP Landscaping website for a Western New York landscaping and outdoor construction company. I planned it in twelve Markdown specification files covering business rules, sitemap, content, design, SEO and QA, then built it with AI into a custom WordPress theme with 35 service pages, 6 regional hubs and 62 community pages.
+
 MY JOURNEY
 From First Steps to Founding Team
 01Digital Marketing
@@ -11625,7 +11891,8 @@ From First Steps to Founding Team
 04AI Workflows
 05Business Systems
 06Co Founding Calibre Associates
-07Helping Businesses Scale
+07Built TMP Landscaping With AI
+08Helping Businesses Scale
 WHAT I DO
 Where I Add the Most Value
 Digital Marketing
@@ -11655,6 +11922,7 @@ n8n
 OpenAI
 Claude
 Gemini
+WordPress
 Meta Business Suite
 Google Ads
 Meta Ads
@@ -11672,6 +11940,19 @@ SELECTED PROJECTS
 Recent Work
 Web Development
 Brand Identity
+
+TMP Landscaping
+
+CUSTOM WORDPRESS THEME LANDSCAPING WEBSITE
+TMP Landscaping
+
+TMP Landscaping is an Amherst, New York landscaping, outdoor construction, tree care and snow plowing company serving Western New York and Greater Rochester, on a custom WordPress theme with 35 service pages, 6 regional hubs and 62 community pages, planned in 12 Markdown specification files and built with AI.
+
+Website Strategy
+Specification Led Design
+AI Assisted Development
+Custom WordPress Theme
+Read Case Study
 
 Meta Services NY
 
@@ -12919,7 +13200,7 @@ Book a Free Strategy Call
 See the Case Studies
 Key facts
 WEBSITE CASE STUDIES ON THIS PAGE
-5
+6
 SEO CASE STUDIES ON THIS PAGE
 6
 MARKETS
@@ -13063,6 +13344,19 @@ Landscaping and lawn care websites we have built
 
 Real landscaping, lawn care and outdoor construction businesses in Western New York and Syracuse. Each card opens the full case study.
 
+TMP Landscaping
+
+CUSTOM WORDPRESS THEME LANDSCAPING WEBSITE
+TMP Landscaping
+
+TMP Landscaping is an Amherst, New York landscaping, outdoor construction, tree care and snow plowing company serving Western New York and Greater Rochester, on a custom WordPress theme with 35 service pages, 6 regional hubs and 62 community pages, planned in 12 Markdown specification files and built with AI.
+
+Website Strategy
+Specification Led Design
+AI Assisted Development
+Custom WordPress Theme
+Read Case Study
+
 716 Lawn Care
 
 LANDSCAPING & LAWN CARE
@@ -13127,6 +13421,7 @@ WordPress Development
 UI/UX Design
 Responsive Development
 Read Case Study
+TMP Landscaping was planned in 12 Markdown specification files and built with AI into a custom WordPress theme with 35 service pages, 6 regional hubs and 62 community pages.
 716 Lawn Care is organized into four real service groups, with a projects gallery and a blog on practical local topics such as hydroseeding versus sod.
 KP Landscaping was rebuilt with more than 1,600 pages, with cross page similarity cut from 93 to 95 percent down to 8 to 16 percent.
 RR Landscaping and Tree Services covers 21 service lines across 11 towns around Syracuse, with a media library cut by 87 percent.
@@ -13653,6 +13948,19 @@ Brand Led UI Design
 Elementor Pro Development
 Automated Build Pipeline
 Read Case Study
+
+TMP Landscaping
+
+CUSTOM WORDPRESS THEME LANDSCAPING WEBSITE
+TMP Landscaping
+
+TMP Landscaping is an Amherst, New York landscaping, outdoor construction, tree care and snow plowing company serving Western New York and Greater Rochester, on a custom WordPress theme with 35 service pages, 6 regional hubs and 62 community pages, planned in 12 Markdown specification files and built with AI.
+
+Website Strategy
+Specification Led Design
+AI Assisted Development
+Custom WordPress Theme
+Read Case Study
 GETTING STARTED
 How a Buffalo project works
 
@@ -13907,6 +14215,19 @@ Website Strategy
 Brand Led UI Design
 Elementor Pro Development
 Automated Build Pipeline
+Read Case Study
+
+TMP Landscaping
+
+CUSTOM WORDPRESS THEME LANDSCAPING WEBSITE
+TMP Landscaping
+
+TMP Landscaping is an Amherst, New York landscaping, outdoor construction, tree care and snow plowing company serving Western New York and Greater Rochester, on a custom WordPress theme with 35 service pages, 6 regional hubs and 62 community pages, planned in 12 Markdown specification files and built with AI.
+
+Website Strategy
+Specification Led Design
+AI Assisted Development
+Custom WordPress Theme
 Read Case Study
 GETTING STARTED
 How a Rochester project works
