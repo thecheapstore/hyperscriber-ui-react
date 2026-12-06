@@ -506,6 +506,11 @@ export const industryPages: IndustryPage[] = [
         "Real landscaping, lawn care and outdoor construction businesses in Western New York and Syracuse. Each card opens the full case study.",
       notes: [
         {
+          anchor: "TMP Landscaping",
+          to: "/services/website-development/projects/tmp-landscaping/",
+          text: "was planned in 12 Markdown specification files and built with AI into a custom WordPress theme with 35 service pages, 6 regional hubs and 62 community pages.",
+        },
+        {
           anchor: "716 Lawn Care",
           to: "/services/website-development/projects/716-lawn-care/",
           text: "is organized into four real service groups, with a projects gallery and a blog on practical local topics such as hydroseeding versus sod.",
@@ -532,6 +537,7 @@ export const industryPages: IndustryPage[] = [
         },
       ],
       websiteRefs: [
+        { serviceSlug: "website-development", slug: "tmp-landscaping" },
         { serviceSlug: "website-development", slug: "716-lawn-care" },
         { serviceSlug: "website-development", slug: "kp-landscaping" },
         { serviceSlug: "website-development", slug: "rr-landscaping" },
@@ -884,6 +890,7 @@ export const locationPages: LocationPage[] = [
         { serviceSlug: "website-development", slug: "rr-landscaping" },
         { serviceSlug: "website-development", slug: "branch-experts-rochester" },
         { serviceSlug: "website-development", slug: "ashton-tree-services-ny" },
+        { serviceSlug: "website-development", slug: "tmp-landscaping" },
       ],
     },
     quickFacts: [
@@ -1064,6 +1071,7 @@ export const locationPages: LocationPage[] = [
         { serviceSlug: "seo", slug: "kp-landscaping" },
         { serviceSlug: "website-development", slug: "tree-craft-tree-services" },
         { serviceSlug: "website-development", slug: "ashton-tree-services-ny" },
+        { serviceSlug: "website-development", slug: "tmp-landscaping" },
       ],
     },
     quickFacts: [

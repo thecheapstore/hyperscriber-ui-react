@@ -372,10 +372,11 @@ export const foundingTeam: FoundingTeamMember[] = [
     aboutParagraphs: [
       'As Co Founder of Calibre Associates, I focus on combining digital marketing, automation and AI into systems that scale, not one off campaigns that stop producing the moment attention moves elsewhere.',
       'I care about practical strategy: the kind that turns leads into predictable growth using tools that keep working long after the initial setup, so clients get efficiency and sustainable growth instead of just more noise.',
+      'My most recent build is the TMP Landscaping website for a Western New York landscaping and outdoor construction company. I planned it in twelve Markdown specification files covering business rules, sitemap, content, design, SEO and QA, then built it with AI into a custom WordPress theme with 35 service pages, 6 regional hubs and 62 community pages.',
     ],
     journey: [
       'Digital Marketing', 'Lead Generation', 'Marketing Automation', 'AI Workflows',
-      'Business Systems', 'Co Founding Calibre Associates', 'Helping Businesses Scale',
+      'Business Systems', 'Co Founding Calibre Associates', 'Built TMP Landscaping With AI', 'Helping Businesses Scale',
     ],
     whatIDo: [
       { title: 'Digital Marketing', description: 'Running campaigns across Meta and Google built around measurable outcomes.' },
@@ -385,7 +386,7 @@ export const foundingTeam: FoundingTeamMember[] = [
       { title: 'Growth Strategy', description: 'Mapping the marketing and automation systems a business needs to scale.' },
     ],
     techStack: [
-      'GoHighLevel', 'n8n', 'OpenAI', 'Claude', 'Gemini', 'Meta Business Suite', 'Google Ads',
+      'GoHighLevel', 'n8n', 'OpenAI', 'Claude', 'Gemini', 'WordPress', 'Meta Business Suite', 'Google Ads',
       'Meta Ads', 'Google Analytics', 'Google Search Console', 'Zapier', 'Make', 'WhatsApp Business',
       'CRM Automation', 'Email Marketing', 'AI Assistants', 'Marketing Automation', 'Lead Generation Systems',
     ],
@@ -394,6 +395,7 @@ export const foundingTeam: FoundingTeamMember[] = [
       {
         label: 'Web Development',
         projects: [
+          { serviceSlug: 'website-development', slug: 'tmp-landscaping' },
           { serviceSlug: 'website-development', slug: 'meta-services-ny' },
           { serviceSlug: 'website-development', slug: 'meta-tree-services-ny' },
         ],
