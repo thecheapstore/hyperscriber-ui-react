@@ -22,7 +22,7 @@ const ContactHero = () => {
               Contact Calibre Associates for a <span className="text-ink font-bold">Free Digital Marketing Consultation</span>
             </h1>
             <p className="text-lg text-muted-foreground mb-10 max-w-3xl mx-auto">
-              Talk to our digital marketing agency in India and the USA about website development, SEO, paid advertising or AI automation for your small business. Tell us where you are today and we will recommend what to fix first.
+              Talk to our digital marketing agency in India and the USA about website development, SEO, social media, influencer marketing, paid advertising or AI automation for your business. Tell us where you are today and we will recommend what to fix first.
             </p>
             <motion.div
               initial={{ opacity: 0, y: 20 }}

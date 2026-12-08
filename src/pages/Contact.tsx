@@ -14,7 +14,7 @@ import { pageTransition } from '@/lib/motion';
 
 const PAGE_TITLE = 'Contact Calibre Associates | Free Digital Marketing Consultation';
 const PAGE_DESCRIPTION =
-  'Contact Calibre Associates, a digital marketing agency in India and the USA, for a free consultation on website development, SEO, paid ads and AI automation.';
+  'Contact Calibre Associates for a free consultation on websites, SEO, social media, influencer marketing and AI automation, for businesses in India and the USA.';
 
 const contactPageSchema = {
   '@context': 'https://schema.org',
