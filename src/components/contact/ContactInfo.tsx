@@ -2,17 +2,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, Calendar, CheckCircle, Users } from 'lucide-react';
+import { Mail, Phone, MapPin, Calendar, CheckCircle } from 'lucide-react';
+import SendBriefButton from './SendBriefButton';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-
-const BRIEF_TEMPLATE = [
-  'Brand:',
-  'City or region:',
-  'Talent needed (influencers, UGC creators, models or actors):',
-  'Campaign goal:',
-  'Timeline:',
-].join('\n');
 
 const ContactInfo = () => {
   return (
@@ -45,14 +38,7 @@ const ContactInfo = () => {
           <p className="text-ink/80 mb-6">
             Tell us your brand, your city, the talent you need (influencers, UGC creators, models or actors) and your timeline. Our Talent Manager will reply with a plan for brands anywhere in India.
           </p>
-          <a href={`mailto:info@calibreassociates.com?subject=${encodeURIComponent('Talent campaign brief')}&body=${encodeURIComponent(BRIEF_TEMPLATE)}`}>
-            <Button
-              variant="default"
-              className="w-full rounded-pill py-6 bg-ink hover:bg-ink/90 text-inverse-ink transition-colors"
-            >
-              Send Your Brief <Users className="ml-2 h-4 w-4" />
-            </Button>
-          </a>
+          <SendBriefButton />
           <p className="text-sm text-ink/70 mt-4">
             See how it works:{' '}
             <Link to="/services/talent-management-influencer-marketing" className="text-ink underline underline-offset-4 hover:opacity-70">
