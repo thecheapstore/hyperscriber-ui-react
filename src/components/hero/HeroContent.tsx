@@ -28,7 +28,7 @@ const HeroContent = () => {
         className="mb-6 py-2"
         style={{ fontSize: 'clamp(2.25rem, 1.4rem + 3.6vw, 4.5rem)' }}
       >
-        Digital Marketing Agency in India and the USA <span className="text-ink font-bold">That Brings You More Customers</span>
+        Digital Marketing Agency in India, the USA and Canada <span className="text-ink font-bold">That Brings You More Customers</span>
       </motion.h1>
       <motion.p
         initial={{ opacity: 0 }}

@@ -47,7 +47,7 @@ export function getRoutes() {
   }
 
   // Industry and location landing pages
-  for (const [p] of all(read('src/data/landingPages.ts'), /const \w+_PATH\s*=\s*['"]([^'"]+)['"]/g)) {
+  for (const [p] of all(read('src/data/landingPaths.ts'), /const \w+_PATH\s*=\s*['"]([^'"]+)['"]/g)) {
     routes.push(p);
   }
 

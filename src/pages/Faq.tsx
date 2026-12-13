@@ -215,9 +215,9 @@ const CATEGORIES: FaqCategory[] = [
           'GoHighLevel is a CRM and marketing automation platform that combines lead pipelines, text and email follow ups, appointment booking and reporting in one place. You need it only if leads are slipping between tools today. If your current CRM already tracks every lead and follows up quickly, we can build the automation there instead.',
       },
       {
-        question: 'Do you work with businesses outside India and the USA?',
+        question: 'Do you work with businesses in Canada or outside India and the USA?',
         answer:
-          'Our clients and experience are in India and the USA, but most of our work is delivered remotely, so we are open to discussing projects elsewhere case by case. Time zones, payment methods and local search markets matter, so we talk through those on a call before agreeing to anything.',
+          'Yes. We serve India, the USA and Canada. Our case studies are in India and the USA, mostly Western New York, a short drive from the Ontario border, and Canadian landscaping, tree service and home service companies are served remotely through our North America line on +1 716 355 1231. Influencer marketing and talent management are for brands in India. Elsewhere we discuss projects case by case, since time zones, payment methods and local search markets matter.',
       },
       {
         question: 'Do you work with tree service and landscaping companies?',

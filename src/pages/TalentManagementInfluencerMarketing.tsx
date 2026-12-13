@@ -38,6 +38,16 @@ const NICHES: IndustryItem[] = [
 
 const TALENT_FAQS: FAQItem[] = [
   {
+    question: 'How do I choose an influencer marketing agency in India?',
+    answer:
+      'Ask three things. Who chooses the creators and on what basis, how usage rights and fees are agreed, and who runs the shoot and the approvals. Calibre Associates is an influencer marketing agency in India that shortlists creators on audience and brand fit, agrees every deliverable and usage right in writing before a shoot, and has a Talent Manager who has worked in front of the camera on brand campaigns herself.',
+  },
+  {
+    question: 'Which cities in India do you run influencer campaigns in?',
+    answer:
+      'We run campaigns for brands across India. Our head office is in Lucknow and our Talent Manager is based in Agra, and we regularly source creators for brands in Delhi NCR, including Noida and Gurugram, as well as Mumbai, Bengaluru and other cities. Creators can shoot where they are, so a campaign is not limited to the city your brand is in.',
+  },
+  {
     question: 'What is the difference between talent management and influencer marketing?',
     answer:
       'Influencer marketing is the campaign: creators with an audience promote your brand to their followers. Talent management is the work around the people: finding the right creators, models, actors or UGC talent, briefing them, agreeing terms and coordinating every shoot and approval. We do both together, so the campaign and the people running it are handled by one team.',
@@ -225,6 +235,9 @@ const TalentManagementInfluencerMarketing = () => {
           ]}
           moreLinks={[
             { label: 'All Calibre Associates services', to: '/services' },
+            { label: 'Influencer marketing agency in India', to: '/locations/india/' },
+            { label: 'Influencer marketing agency in Delhi NCR, Noida and Gurugram', to: '/locations/delhi-ncr-india/' },
+            { label: 'Influencer marketing and digital marketing in Agra', to: '/locations/agra-india/' },
             { label: 'Digital marketing agency in Lucknow, India', to: '/locations/lucknow-india' },
             { label: 'Start a talent or influencer campaign', to: '/contact' },
           ]}

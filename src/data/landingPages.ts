@@ -1,114 +1,29 @@
 // Copy and structure for the industry and location hub pages.
 // Every fact here comes from SOURCES.md or from the case study data in src/data/portfolio.
 // Visible copy follows the site rule: no hyphens or dashes, no invented numbers, no invented addresses.
+import type { IndustryPage, LocationPage } from "./landingTypes";
+import {
+  TREE_PATH,
+  LANDSCAPING_PATH,
+  HOME_SERVICES_PATH,
+  LUCKNOW_PATH,
+  INDIA_PATH,
+  AGRA_PATH,
+  DELHI_NCR_PATH,
+  BUFFALO_PATH,
+  BUFFALO_ADS_PATH,
+  ROCHESTER_PATH,
+  USA_PATH,
+  CANADA_PATH,
+} from "./landingPaths";
 
-export interface LandingFaq {
-  question: string;
-  answer: string;
-}
+import { homeServicesIndustry } from "./landing/homeServicesIndustry";
+import { indiaLocations } from "./landing/indiaLocations";
+import { northAmericaLocations } from "./landing/northAmericaLocations";
 
-export interface LandingLink {
-  to: string;
-  label: string;
-}
-
-export interface LandingTextItem {
-  title: string;
-  text: string;
-  link?: LandingLink;
-}
-
-export interface LandingProcessStep {
-  title: string;
-  description: string;
-}
-
-export interface LandingProjectRef {
-  serviceSlug: string;
-  slug: string;
-}
-
-export interface LandingProofNote {
-  /** Descriptive anchor text, links to the case study */
-  anchor: string;
-  to: string;
-  /** Text that follows the anchor */
-  text: string;
-}
-
-export interface LandingBase {
-  slug: string;
-  /** Canonical route path with a trailing slash */
-  path: string;
-  /** Full <title> tag */
-  title: string;
-  /** Short label for navigation menus and footer links */
-  navLabel: string;
-  /** One sentence summary for cards and menus */
-  summary: string;
-  /** Meta description, 140 to 160 characters */
-  metaDescription: string;
-  h1: string;
-  eyebrow: string;
-  /** The direct answer block shown under the H1 and reused by answer engines */
-  answer: string;
-  processTitle: string;
-  processIntro: string;
-  process: LandingProcessStep[];
-  faqs: LandingFaq[];
-  ctaHeadline: string;
-  ctaDescription: string;
-  /** Other hub pages worth linking to from the bottom of the page */
-  explore: LandingTextItem[];
-}
-
-export interface IndustryPage extends LandingBase {
-  serviceName: string;
-  serviceType: string;
-  areaServed: string[];
-  /** Extra rows for the "At a glance" card beside the hero. Case study counts are added by the page itself. */
-  quickFacts?: { label: string; value: string }[];
-  /** A numbered list of practical ideas, each tied to a real case study. Rendered as a section and as ItemList schema. */
-  ideas?: { title: string; intro: string; items: LandingTextItem[] };
-  loss: { title: string; intro: string; items: LandingTextItem[] };
-  build: { title: string; intro: string; items: LandingTextItem[] };
-  proof: {
-    title: string;
-    intro: string;
-    notes: LandingProofNote[];
-    websiteRefs: LandingProjectRef[];
-    seoTitle: string;
-    seoIntro: string;
-    seoRefs: LandingProjectRef[];
-  };
-}
-
-export interface LocationPage extends LandingBase {
-  about: { title: string; paragraphs: string[]; links: LandingLink[] };
-  services: { title: string; intro: string; items: LandingTextItem[] };
-  areas: { title: string; intro: string; places: string[]; note: string };
-  proof: { title: string; intro: string; refs: LandingProjectRef[] };
-  quickFacts: { label: string; value: string }[];
-  business: {
-    name: string;
-    telephone: string;
-    email: string;
-    /** Leave the address out where we have no office, so schema never claims one. */
-    addressLocality?: string;
-    addressRegion?: string;
-    addressCountry?: string;
-    areaServed: { type: 'City' | 'AdministrativeArea' | 'Country'; name: string }[];
-    description: string;
-  };
-}
-
-const TREE_PATH = "/industries/tree-service-marketing/";
-const LANDSCAPING_PATH = "/industries/landscaping-and-lawn-care-marketing/";
-const LUCKNOW_PATH = "/locations/lucknow-india/";
-const BUFFALO_PATH = "/locations/buffalo-new-york/";
-const ROCHESTER_PATH = "/locations/rochester-new-york/";
-
-export const industryPages: IndustryPage[] = [
+export * from "./landingTypes";
+export * from "./landingPaths";
+const coreIndustryPages: IndustryPage[] = [
   {
     slug: "tree-service-marketing",
     path: TREE_PATH,
@@ -454,9 +369,9 @@ export const industryPages: IndustryPage[] = [
       { label: "Inside knowledge", value: "Our founder is Managing Director of 716 Lawn Care, a Buffalo landscaping, lawn care and snow plowing company" },
     ],
     ideas: {
-      title: "Landscaping marketing ideas for Buffalo and Rochester NY",
+      title: "Landscaping and lawn care marketing ideas for Buffalo and Rochester NY",
       intro:
-        "Western New York landscapers sell lawn care, hardscaping and snow plowing on one calendar. These ideas come from landscaping and lawn care sites we built or optimized around Buffalo, Rochester and Syracuse, and each links to the case study behind it.",
+        "Western New York landscapers sell lawn care, hardscaping and snow plowing on one calendar. These landscaping business marketing ideas, lawn care marketing ideas and landscaping advertising ideas come from sites we built or optimized around Buffalo, Rochester and Syracuse, and each links to the case study or service behind it.",
       items: [
         {
           title: "Give every seasonal service its own page",
@@ -492,6 +407,21 @@ export const industryPages: IndustryPage[] = [
           title: "Answer the local questions customers ask",
           text: "Useful local articles earn search traffic and AI citations. The 716 Lawn Care blog covers practical topics such as hydroseeding versus sod and when to lay sod.",
           link: { to: "/services/website-development/projects/716-lawn-care/", label: "716 Lawn Care content" },
+        },
+        {
+          title: "Say which services run in which region",
+          text: "A customer outside your mowing area should learn that before they call. TMP Landscaping offers lawn mowing and snow plowing only in Erie and Niagara counties, and the site states that rule on the pages where it matters.",
+          link: { to: "/services/website-development/projects/tmp-landscaping/", label: "TMP Landscaping website case study" },
+        },
+        {
+          title: "Give urgent jobs a call first path",
+          text: "A fallen tree or a blocked driveway is a phone call, while a patio is a planned estimate. TMP Landscaping sends storm, tree and snow problems to a call first route and planned projects to a dedicated estimate form.",
+          link: { to: "/services/website-development/projects/tmp-landscaping/", label: "TMP Landscaping website case study" },
+        },
+        {
+          title: "Advertise the season that is about to start",
+          text: "Landscaping advertising works best when the ad, the landing page and the budget follow the calendar: spring cleanup and hardscaping before the thaw, snow contracts before the first storm. Send each ad to the page for that service, not the homepage.",
+          link: { to: BUFFALO_ADS_PATH, label: "Google Ads and lead generation in Buffalo" },
         },
         {
           title: "Follow up on every spring quote the same day",
@@ -604,6 +534,11 @@ export const industryPages: IndustryPage[] = [
           "Give each seasonal service, especially snow plowing, its own page. Switch your Google Business Profile primary category before each season, write town pages that genuinely differ, post to your profile on a fixed calendar, make a quote one tap away on mobile, be clear about the ZIP codes you cover and follow up on every request the same day. Each idea on this page links to a Western New York case study where we did it.",
       },
       {
+        question: "What are the best landscaping and lawn care advertising ideas?",
+        answer:
+          "Run ads by season and by service. Put Google Ads and Local Services Ads budget behind the work that is about to start, such as spring cleanup, hardscaping or snow contracts, send each ad to the page for that exact service, track calls and forms, and follow up every enquiry the same day. Meta Ads with before and after photos work well for design and hardscape projects, while search ads suit urgent jobs people look for on a phone.",
+      },
+      {
         question: "Do you offer SEO for landscapers in Rochester NY?",
         answer:
           "Yes. KP Landscaping serves Rochester, Buffalo and Batavia, and we rebuilt its Google Business Profile with seven categories, a written description for more than 30 services and a service area of 11 Rochester area towns and 9 Buffalo area towns. Our Rochester page lists the rest of our Rochester and Monroe County work.",
@@ -638,7 +573,7 @@ export const industryPages: IndustryPage[] = [
   },
 ];
 
-export const locationPages: LocationPage[] = [
+const coreLocationPages: LocationPage[] = [
   {
     slug: "lucknow-india",
     path: LUCKNOW_PATH,
@@ -808,7 +743,7 @@ export const locationPages: LocationPage[] = [
     summary:
       "Web design, local SEO and lead generation for Buffalo, Rochester and Syracuse businesses, with a North America phone line in Buffalo.",
     metaDescription:
-      "Web design, local SEO and lead generation for Buffalo, Rochester and Syracuse NY businesses. Call our Buffalo line or book a free strategy call with Calibre.",
+      "Home services marketing in Buffalo NY: web design, local SEO and lead generation for contractors in Buffalo, Rochester and Syracuse. Book a free strategy call.",
     h1: "Digital Marketing Agency in Buffalo NY for Web Design and Local SEO",
     eyebrow: "BUFFALO AND WESTERN NEW YORK",
     answer:
@@ -848,7 +783,7 @@ export const locationPages: LocationPage[] = [
         {
           title: "Lead generation and paid ads",
           text: "Google Ads and Meta Ads aimed at the services you most want to sell, with call tracking and landing pages that make it easy to request a quote on a phone.",
-          link: { to: "/services/lead-generation-paid-advertising/", label: "Lead generation for local business" },
+          link: { to: BUFFALO_ADS_PATH, label: "Google Ads and lead generation in Buffalo" },
         },
         {
           title: "CRM, AI receptionist and follow up",
@@ -857,8 +792,8 @@ export const locationPages: LocationPage[] = [
         },
         {
           title: "Industry specific marketing",
-          text: "If you run a tree company, landscaping business or lawn care service, start with our industry pages for the full approach and the matching case studies.",
-          link: { to: TREE_PATH, label: "Tree service marketing" },
+          text: "If you run a landscaping business or lawn care service, start with our page on SEO for landscapers in Buffalo, which covers the full approach and the matching case studies. Tree companies and other home service trades have their own pages too.",
+          link: { to: LANDSCAPING_PATH, label: "SEO for landscapers in Buffalo" },
         },
       ],
     },
@@ -957,6 +892,16 @@ export const locationPages: LocationPage[] = [
     ctaDescription:
       "Book a free consultation or call our Buffalo line and we will review how your business shows up in local search today.",
     explore: [
+      {
+        title: "Home services marketing",
+        text: "Websites, local SEO and lead generation for contractors and home service companies.",
+        link: { to: HOME_SERVICES_PATH, label: "Home services marketing" },
+      },
+      {
+        title: "Google Ads and lead generation in Buffalo",
+        text: "Paid search, Meta Ads and follow up for Western New York service businesses.",
+        link: { to: BUFFALO_ADS_PATH, label: "Google Ads and lead generation in Buffalo NY" },
+      },
       {
         title: "Web design and SEO in Rochester NY",
         text: "Our Rochester and Monroe County clients and how we work with them.",
@@ -1150,6 +1095,14 @@ export const locationPages: LocationPage[] = [
       },
     ],
   },
+];
+
+export const industryPages: IndustryPage[] = [...coreIndustryPages, homeServicesIndustry];
+
+export const locationPages: LocationPage[] = [
+  ...coreLocationPages,
+  ...indiaLocations,
+  ...northAmericaLocations,
 ];
 
 export const getIndustryPage = (slug: string | undefined): IndustryPage | undefined =>

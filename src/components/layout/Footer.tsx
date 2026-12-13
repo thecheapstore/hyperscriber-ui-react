@@ -199,10 +199,17 @@ const Footer = () => {
         <nav aria-label="Industries and locations" className="pb-8 mb-8 border-b border-hairline">
           <ul className="flex flex-wrap gap-x-8 gap-y-3 text-sm text-ink/70">
             {[
+              { name: 'Influencer Marketing Agency in India', path: '/locations/india/' },
+              { name: 'Influencer Marketing in Delhi NCR', path: '/locations/delhi-ncr-india/' },
+              { name: 'Digital Marketing Agency in Agra', path: '/locations/agra-india/' },
+              { name: 'Digital Marketing Agency in Lucknow, India', path: '/locations/lucknow-india' },
+              { name: 'Home Services Marketing', path: '/industries/home-services-marketing/' },
               { name: 'Tree Service Marketing', path: '/industries/tree-service-marketing' },
               { name: 'Landscaping and Lawn Care Marketing', path: '/industries/landscaping-and-lawn-care-marketing' },
-              { name: 'Digital Marketing Agency in Lucknow, India', path: '/locations/lucknow-india' },
+              { name: 'Home Service Marketing in the USA', path: '/locations/united-states/' },
+              { name: 'Home Service Marketing in Canada', path: '/locations/canada/' },
               { name: 'Digital Marketing for Buffalo, New York', path: '/locations/buffalo-new-york' },
+              { name: 'Google Ads and Lead Generation in Buffalo', path: '/locations/google-ads-lead-generation-buffalo-ny/' },
               { name: 'Web Design and SEO in Rochester, New York', path: '/locations/rochester-new-york' },
             ].map((hub) => (
               <li key={hub.path}>

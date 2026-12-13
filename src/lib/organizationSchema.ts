@@ -4,7 +4,7 @@ export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 
 const DESCRIPTION =
-  'Calibre Associates is a digital marketing agency in India and the USA. We build websites, run SEO and local SEO, manage social media and paid ads, and set up AI automation and CRM systems for growing businesses.';
+  'Calibre Associates is a digital marketing and influencer marketing agency serving India, the USA and Canada. We run influencer marketing and creator campaigns in India, build websites, run SEO and local SEO, manage social media and paid ads, and set up AI automation and CRM systems for growing businesses.';
 
 export const buildOrganizationSchema = () => ({
   '@context': 'https://schema.org',
@@ -14,7 +14,7 @@ export const buildOrganizationSchema = () => ({
       '@id': ORGANIZATION_ID,
       name: SITE_NAME,
       legalName: 'Calibre Associates',
-      alternateName: 'Calibre Associates Digital Marketing Agency',
+      alternateName: ['Calibre Associates Digital Marketing Agency', 'Caliber Associates'],
       url: `${SITE_URL}/`,
       logo: { '@type': 'ImageObject', url: LOGO_URL, width: 512, height: 512 },
       image: LOGO_URL,
@@ -31,14 +31,21 @@ export const buildOrganizationSchema = () => ({
       areaServed: [
         { '@type': 'Country', name: 'India' },
         { '@type': 'Country', name: 'United States' },
+        { '@type': 'Country', name: 'Canada' },
         { '@type': 'City', name: 'Buffalo, New York' },
         { '@type': 'City', name: 'Rochester, New York' },
         { '@type': 'AdministrativeArea', name: 'Monroe County, New York' },
         { '@type': 'AdministrativeArea', name: 'Western New York' },
         { '@type': 'City', name: 'Lucknow' },
+        { '@type': 'City', name: 'Agra' },
+        { '@type': 'AdministrativeArea', name: 'Delhi NCR' },
       ],
       knowsAbout: [
         'Digital marketing',
+        'Influencer marketing',
+        'Talent management',
+        'UGC content creation',
+        'Creator campaigns',
         'Website development',
         'Search engine optimization',
         'Local SEO',
@@ -54,6 +61,7 @@ export const buildOrganizationSchema = () => ({
         'Generative engine optimization',
         'Tree service marketing',
         'Landscaping marketing',
+        'Home services marketing',
         'Google Business Profile management',
       ],
       sameAs: [
@@ -69,7 +77,7 @@ export const buildOrganizationSchema = () => ({
           '@type': 'ContactPoint',
           telephone: '+1 716 355 1231',
           contactType: 'sales',
-          areaServed: 'US',
+          areaServed: ['US', 'CA'],
           availableLanguage: 'English',
           email: 'info@calibreassociates.com',
         },

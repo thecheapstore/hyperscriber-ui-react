@@ -1,13 +1,13 @@
 # Calibre Associates
 
-> Calibre Associates is a digital marketing agency serving businesses in India and the United States. It builds websites, runs SEO and local SEO, manages social media and paid advertising, edits video, and sets up AI automation and CRM systems. It was founded in December 2025 in Lucknow, Uttar Pradesh, and has a North America presence in Buffalo, New York.
+> Calibre Associates is a digital marketing and influencer marketing agency serving businesses in India, the United States and Canada. It builds websites, runs SEO and local SEO, manages social media and paid advertising, edits video, and sets up AI automation and CRM systems. It was founded in December 2025 in Lucknow, Uttar Pradesh, and has a North America presence in Buffalo, New York.
 
 ## Quick facts
 
-- Business type: digital marketing agency (websites, SEO, social media marketing, lead generation, paid ads, AI automation, CRM, brand identity, video editing)
+- Business type: digital marketing agency (influencer marketing and talent management in India, websites, SEO, social media marketing, lead generation, paid ads, AI automation, CRM, brand identity, video editing)
 - Founder and CEO: Abhijeet Jain, who is also Managing Director of 716 Lawn Care in Buffalo, New York
 - Co Founder and Talent Manager: Manasvi Pathak (Agra, India)
-- Markets: India and the United States, with most portfolio work for local service businesses around Buffalo, Rochester and Syracuse, New York
+- Markets: India, the United States and Canada. Influencer marketing, UGC and talent management are for brands in India. Canada is served remotely through the Buffalo line, with no Canadian office or Canadian case studies yet. Most portfolio work is for local service businesses around Buffalo, Rochester and Syracuse, New York
 - Team: a founding and core team who lead every project personally, working with a wider team of specialists
 - Booking: https://calendly.com/calibreassociates/meeting
 - Email: info@calibreassociates.com
@@ -22,7 +22,7 @@
 - [Lead Generation and Paid Advertising](https://calibreassociates.com/services/lead-generation-paid-advertising/): Google Ads, Meta Ads and CRM automation that bring in qualified leads.
 - [AI Automation and Solutions](https://calibreassociates.com/services/ai-automation-solutions/): AI automation and CRM workflows built on HighLevel and n8n.
 - [Brand Identity Development](https://calibreassociates.com/services/brand-identity-development/): Brand identity systems, packaging and campaign creative.
-- [Talent Management and Influencer Marketing](https://calibreassociates.com/services/talent-management-influencer-marketing/): Influencers, UGC creators, models and actors matched to brands and managed end to end, for brands in India only, any niche. Led by Talent Manager Manasvi Pathak.
+- [Influencer Marketing Agency in India (Talent Management)](https://calibreassociates.com/services/talent-management-influencer-marketing/): Influencer marketing campaigns in India: influencers, UGC creators, models and actors matched to brands and managed end to end, for brands in India only, any niche. Led by Talent Manager Manasvi Pathak.
 - [Application and Software Development](https://calibreassociates.com/services/application-software-development/): Custom web applications and business software.
 - [All Services](https://calibreassociates.com/services/): Overview of every service.
 
@@ -30,8 +30,15 @@
 
 - [Tree Service Website Design and SEO](https://calibreassociates.com/industries/tree-service-marketing/)
 - [Landscaping and Lawn Care Marketing](https://calibreassociates.com/industries/landscaping-and-lawn-care-marketing/)
+- [Home Services Marketing](https://calibreassociates.com/industries/home-services-marketing/): websites, local SEO and lead generation for contractors and home service companies, with Western New York case studies.
+- [Influencer Marketing and Digital Marketing Agency in India](https://calibreassociates.com/locations/india/): national hub for Indian brands.
+- [Influencer Marketing and Digital Marketing in Agra](https://calibreassociates.com/locations/agra-india/): where the Talent Manager is based. No separate Agra office.
+- [Influencer Marketing Agency in Delhi NCR](https://calibreassociates.com/locations/delhi-ncr-india/): Delhi, Noida and Gurugram brands, served remotely. No Delhi NCR office.
 - [Digital Marketing Agency in Lucknow, India](https://calibreassociates.com/locations/lucknow-india/)
+- [Home Service Marketing in the USA](https://calibreassociates.com/locations/united-states/): national hub for US home service companies.
+- [Home Service Marketing in Canada](https://calibreassociates.com/locations/canada/): Canadian landscaping, tree and contractor businesses, served remotely. No Canadian office.
 - [Digital Marketing Agency in Buffalo, New York](https://calibreassociates.com/locations/buffalo-new-york/)
+- [Google Ads and Lead Generation in Buffalo NY](https://calibreassociates.com/locations/google-ads-lead-generation-buffalo-ny/): Google Ads, Local Services Ads, Meta Ads and follow up for Western New York service businesses.
 - [Web Design and Local SEO for Rochester, New York and Monroe County](https://calibreassociates.com/locations/rochester-new-york/): Rochester area tree service, landscaping and home service work, served from the Buffalo office. There is no separate Rochester office.
 
 ## Work and case studies

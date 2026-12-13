@@ -156,6 +156,16 @@ const LocationPage = () => {
           </div>
         </section>
 
+        {page.highlights && (
+          <SectionShell
+            eyebrow={page.highlights.eyebrow ?? 'HIGHLIGHTS'}
+            title={page.highlights.title}
+            intro={page.highlights.intro}
+          >
+            <TextCardGrid items={page.highlights.items} />
+          </SectionShell>
+        )}
+
         <SectionShell id="proof" eyebrow="OUR WORK" title={page.proof.title} intro={page.proof.intro}>
           <ProjectGrid projects={projects} />
         </SectionShell>

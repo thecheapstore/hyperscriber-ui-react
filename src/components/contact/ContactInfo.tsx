@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
+import { Link } from '@/lib/routerLink';
 import { Mail, Phone, MapPin, Calendar, CheckCircle } from 'lucide-react';
 import SendBriefButton from './SendBriefButton';
 import { Button } from '@/components/ui/button';

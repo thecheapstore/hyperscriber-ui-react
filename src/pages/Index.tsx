@@ -19,7 +19,7 @@ import { pageTransition } from '@/lib/motion';
 
 const PAGE_TITLE = 'Digital Marketing Agency in India & USA | Calibre Associates';
 const PAGE_DESCRIPTION =
-  'Calibre Associates is a digital marketing agency for small business in India and the USA: website development, SEO, social media, paid ads and AI automation.';
+  'Calibre Associates is a digital marketing agency for India, the USA and Canada: influencer marketing, websites, SEO, ads and AI automation for small business.';
 
 const webPageSchema = {
   '@context': 'https://schema.org',
