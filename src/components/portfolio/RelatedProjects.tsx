@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import ProjectCard from './ProjectCard';
 import type { Project } from '@/data/portfolio/types';
+import { rankRelatedProjects } from '@/lib/caseStudyHubs';
 import { staggerContainer, fadeUp, viewportOnce } from '@/lib/motion';
 
 interface RelatedProjectsProps {
@@ -9,11 +10,9 @@ interface RelatedProjectsProps {
   allProjects: Project[];
 }
 
-/** Shows up to 3 other projects (same service preferred). Renders nothing if none exist yet. */
+/** Shows up to 3 other projects (same industry first, then same service). Renders nothing if none exist yet. */
 const RelatedProjects = ({ currentProject, allProjects }: RelatedProjectsProps) => {
-  const others = allProjects.filter((p) => p.slug !== currentProject.slug || p.serviceSlug !== currentProject.serviceSlug);
-  const sameService = others.filter((p) => p.serviceSlug === currentProject.serviceSlug);
-  const related = (sameService.length > 0 ? sameService : others).slice(0, 3);
+  const related = rankRelatedProjects(currentProject, allProjects, 3);
 
   if (related.length === 0) return null;
 

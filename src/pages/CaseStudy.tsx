@@ -29,6 +29,8 @@ import StatsSection from '@/components/services/sections/StatsSection';
 import FinalCTA from '@/components/services/sections/FinalCTA';
 import FAQSection from '@/components/services/sections/FAQSection';
 import { buildFaqSchema } from '@/lib/faqSchema';
+import { ExploreLinks } from '@/components/landing/LandingBlocks';
+import { caseStudyHubLinks } from '@/lib/caseStudyHubs';
 
 const SERVICE_NOUN: Record<string, string> = {
   'website-development': 'Website Design',
@@ -61,6 +63,7 @@ const CaseStudy = () => {
   const hasBrief = Boolean(project.goals?.length || project.challenge || project.strategy || project.solution);
   const hasTechnicalFoundation = Boolean(project.seoFoundation?.length || project.performanceOptimizations?.length);
   const hasImpact = Boolean(project.businessImpact?.length || project.results.length > 0);
+  const hubLinks = caseStudyHubLinks(project);
 
   const caseStudySchema = {
     '@context': 'https://schema.org',
@@ -321,6 +324,8 @@ const CaseStudy = () => {
         )}
 
         <BuiltBySection services={project.highlights} />
+
+        {hubLinks.length > 0 && <ExploreLinks title="Related services and areas" items={hubLinks} />}
 
         <RelatedProjects currentProject={project} allProjects={allPortfolioProjects} />
 
