@@ -754,9 +754,11 @@ const coreLocationPages: LocationPage[] = [
         "Calibre Associates is run from Lucknow, Uttar Pradesh, India, and serves businesses in India and the USA. For North American clients we keep a Buffalo phone line, +1 716 355 1231, so you can reach us on a local number. We do not list a street address, and projects are managed remotely through scheduled calls.",
         "What ties us to this region is the work. Abhijeet Jain, our Founder and CEO, is also Managing Director of 716 Lawn Care, a Buffalo landscaping, lawn care and snow plowing company, where he oversees operations, strategy, marketing and technology. That means we see the seasonal swings and lead handling problems of a local service business from the inside, not only from a spreadsheet.",
         "The case studies below show the pattern. We have built websites and run local SEO for tree service, landscaping, lawn care, deck building and property service companies serving Buffalo, Rochester, Syracuse and the towns between them.",
+        "Buffalo sits across the Niagara River from Ontario, and the same remote process and Buffalo line serve home service companies on the Canadian side. Our page on home service marketing in Canada explains what we offer there and is open that our case studies so far are all in Western New York.",
       ],
       links: [
         { to: "/our-team/abhijeet-jain/", label: "Meet Abhijeet Jain, Founder and CEO" },
+        { to: CANADA_PATH, label: "Home service marketing in Canada and Ontario" },
         { to: "/contact/", label: "Contact Calibre Associates" },
       ],
     },
@@ -947,6 +949,7 @@ const coreLocationPages: LocationPage[] = [
       links: [
         { to: "/our-team/abhijeet-jain/", label: "Meet Abhijeet Jain, Founder and CEO" },
         { to: BUFFALO_PATH, label: "Our Buffalo and Western New York page" },
+        { to: CANADA_PATH, label: "Home service marketing in Canada and Ontario" },
       ],
     },
     services: {
