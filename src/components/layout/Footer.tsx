@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from '@/lib/routerLink';
 import { Mail, MapPin, Phone, Linkedin, Instagram, ExternalLink } from 'lucide-react';
 import logo from '@/assets/logo.webp';
+import logoSmall from '@/assets/logo-320w.webp';
 import TrustBox from './TrustBox';
 
 const Footer = () => {
@@ -17,6 +18,10 @@ const Footer = () => {
             <div className="mb-4 flex items-start">
               <img
                 src={logo}
+                srcSet={`${logoSmall} 320w, ${logo} 800w`}
+                sizes="96px"
+                width={800}
+                height={305}
                 alt="Calibre Associates digital marketing agency logo"
                 className="w-24 h-auto object-contain"
                 loading="lazy"

@@ -10,6 +10,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import ServicesDropdown from './ServicesDropdown';
 import { servicesDropdownItems } from './servicesDropdownItems';
 import logo from '@/assets/logo.webp';
+import logoSmall from '@/assets/logo-320w.webp';
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -62,6 +63,10 @@ const Navbar = () => {
         >
           <img
             src={logo}
+            srcSet={`${logoSmall} 320w, ${logo} 800w`}
+            sizes="112px"
+            width={800}
+            height={305}
             alt="Calibre Associates Logo"
             className="w-28 h-auto object-contain"
           />

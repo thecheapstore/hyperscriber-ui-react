@@ -1,0 +1,33 @@
+// Generated 20 Dec 2026: original width of each portfolio screenshot that has an 800px copy in this folder.
+const widths: Record<string, number> = {
+  '716lawncare.webp': 1600,
+  'aone-tree-logo.webp': 1024,
+  'apex-tree-service-desktop-homepage.webp': 1440,
+  'apex-tree-service-website-design.webp': 1344,
+  'arborix-tree-services-desktop-homepage.webp': 1440,
+  'arborix-tree-services-website-design.webp': 1344,
+  'ashton-tree-services-desktop-homepage.webp': 1440,
+  'ashton-tree-services-website-design.webp': 1344,
+  'branch-experts-rochester-desktop-homepage.webp': 1440,
+  'branch-experts-rochester-website-design.webp': 1344,
+  'buffalo-deck-snap.webp': 1346,
+  'buffalo-tree-specialists.webp': 1600,
+  'flo.webp': 1600,
+  'gemmenial.webp': 1600,
+  'hatti-kappi.webp': 1600,
+  'kishoram.webp': 1600,
+  'kplandscaping.webp': 1342,
+  'manasvi-logo.webp': 1080,
+  'manasvi-thumbnail.webp': 1600,
+  'meta-tree-services.webp': 1600,
+  'metaservices.webp': 1600,
+  'rrlandscaping.webp': 1343,
+  'scentita.webp': 1600,
+  'tmp-landscaping-desktop-homepage.webp': 1440,
+  'tmp-landscaping-website-design.webp': 1344,
+  'treecraft-treeservices.webp': 1344,
+  'tulsi.webp': 1600,
+  'wny-tree-specialists.webp': 1600,
+};
+
+export default widths;

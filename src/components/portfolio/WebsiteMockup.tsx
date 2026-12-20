@@ -1,4 +1,5 @@
 import React from 'react';
+import { portfolioSrcSet } from '@/lib/responsiveImages';
 
 type MockupDevice = 'desktop' | 'tablet' | 'mobile';
 
@@ -9,6 +10,8 @@ interface WebsiteMockupProps {
   device?: MockupDevice;
   /** Set to "eager" together with fetchPriority only for the single LCP image on a page */
   loading?: 'lazy' | 'eager';
+  /** Rendered width hint for srcset; the default fits cards in a two or three column grid */
+  sizes?: string;
 }
 
 // Intrinsic dimensions reserve space (no layout shift) while CSS aspect ratio classes control the rendered size.
@@ -27,9 +30,19 @@ const PlaceholderContent = () => (
 );
 
 /** Reusable browser / tablet / phone frame used for portfolio thumbnails and case study screenshots. */
-const WebsiteMockup = ({ imageUrl, alt = 'Website preview', className = '', device = 'desktop', loading = 'lazy' }: WebsiteMockupProps) => {
+const WebsiteMockup = ({ imageUrl, alt = 'Website preview', className = '', device = 'desktop', loading = 'lazy', sizes = '(min-width: 1024px) 50vw, 100vw' }: WebsiteMockupProps) => {
   const content = imageUrl ? (
-    <img src={imageUrl} alt={alt} width={INTRINSIC_SIZE[device].width} height={INTRINSIC_SIZE[device].height} loading={loading} decoding="async" className="w-full h-full object-cover object-top" />
+    <img
+      src={imageUrl}
+      srcSet={portfolioSrcSet(imageUrl)}
+      sizes={sizes}
+      alt={alt}
+      width={INTRINSIC_SIZE[device].width}
+      height={INTRINSIC_SIZE[device].height}
+      loading={loading}
+      decoding="async"
+      className="w-full h-full object-cover object-top"
+    />
   ) : (
     <PlaceholderContent />
   );
