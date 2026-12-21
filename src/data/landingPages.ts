@@ -295,7 +295,7 @@ const coreIndustryPages: IndustryPage[] = [
     serviceName: "Landscaping and Lawn Care Marketing, Website Design and SEO",
     serviceType: "Digital marketing for landscaping and lawn care companies",
     answer:
-      "Landscaping and lawn care marketing works when your website, Google Business Profile and follow up match how the business really earns money across the year: mowing and landscaping in summer, hardscaping and decks in spring and fall, snow plowing in winter. Calibre Associates builds landscaping websites with a page for each service and each town, runs lawn care SEO and Google Business Profile management timed to the season, adds paid ads for landscaping lead generation, and connects every inquiry to a CRM and an AI receptionist. Our proof comes from landscaping, lawn care and outdoor construction companies across Buffalo, Rochester and Syracuse, including 716 Lawn Care, where our founder is Managing Director.",
+      "SEO for landscapers in Buffalo NY means ranking in Google and the map pack for each service you sell, in each town you serve, before its season starts. Landscaping and lawn care marketing works when your website, Google Business Profile and follow up match how the business really earns money across the year: mowing and landscaping in summer, hardscaping and decks in spring and fall, snow plowing in winter. Calibre Associates builds landscaping websites with a page for each service and each town, runs lawn care SEO and Google Business Profile management timed to the season, adds paid ads for landscaping lead generation, and connects every inquiry to a CRM and an AI receptionist. Our proof comes from landscaping, lawn care and outdoor construction companies across Buffalo, Rochester and Syracuse, including 716 Lawn Care, where our founder is Managing Director.",
     loss: {
       title: "Why local service businesses like landscapers lose leads online",
       intro:
@@ -498,6 +498,11 @@ const coreIndustryPages: IndustryPage[] = [
       { title: "Follow up and report", description: "We connect your CRM and AI receptionist and review calls, forms and results with you regularly." },
     ],
     faqs: [
+      {
+        question: "What does SEO for landscapers in Buffalo NY include?",
+        answer:
+          "Landscaper SEO in Buffalo covers four things: a technical audit checked against the live site, a page for each service and each town that genuinely differ, a Google Business Profile whose categories and posts follow the season, and schema and internal links that tie it together. For 716 Lawn Care in Buffalo we traced a blank Site Title field that was overriding 24 page titles, rewrote 30 location pages to an average similarity of 17.5 percent, moved schema from Article to Service on 31 pages and set Snow Removal Service as the primary profile category with a 32 post calendar across 13 towns.",
+      },
       {
         question: "How much does landscaping website design cost?",
         answer:

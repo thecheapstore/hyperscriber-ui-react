@@ -278,7 +278,7 @@ export const homeServicesIndustry: IndustryPage = {
     {
       title: "Landscaping and lawn care marketing",
       text: "Seasonal SEO and websites for landscaping, lawn care, hardscaping and snow plowing companies.",
-      link: { to: LANDSCAPING_PATH, label: "Landscaping and lawn care marketing" },
+      link: { to: LANDSCAPING_PATH, label: "SEO for landscapers in Buffalo NY" },
     },
     {
       title: "Digital marketing agency in Buffalo NY",
