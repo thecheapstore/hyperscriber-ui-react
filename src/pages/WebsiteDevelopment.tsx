@@ -155,7 +155,7 @@ const WebsiteDevelopment = () => {
                 <>
                   Clear service pages, service area pages and click to call buttons for tree service, landscaping and deck
                   building companies. Read our{' '}
-                  <InlineLink to="/industries/tree-service-marketing">tree service marketing</InlineLink> and{' '}
+                  <InlineLink to="/industries/tree-service-marketing">tree service web design</InlineLink> and{' '}
                   <InlineLink to="/industries/landscaping-and-lawn-care-marketing">landscaping marketing</InlineLink> guides,
                   or see the <InlineLink to={`${CASE}/arborix-tree-services`}>Arborix Tree Services website</InlineLink>.
                 </>
@@ -245,7 +245,7 @@ const WebsiteDevelopment = () => {
             { label: 'All Calibre Associates projects', to: '/portfolio', description: 'Browse every website, SEO and brand project.' },
           ]}
           moreLinks={[
-            { label: 'Tree service marketing', to: '/industries/tree-service-marketing' },
+            { label: 'Tree service web design and SEO', to: '/industries/tree-service-marketing' },
             { label: 'Landscaping and lawn care marketing', to: '/industries/landscaping-and-lawn-care-marketing' },
             { label: 'Meet Abhijeet Jain, Founder and CEO', to: '/our-team/abhijeet-jain' },
             { label: 'Request a website quote', to: '/contact' },

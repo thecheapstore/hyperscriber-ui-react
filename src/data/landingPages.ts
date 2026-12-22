@@ -38,7 +38,7 @@ const coreIndustryPages: IndustryPage[] = [
     serviceName: "Tree Service Marketing, Website Design and SEO",
     serviceType: "Digital marketing for tree service companies",
     answer:
-      "Tree service marketing works when your website, your Google Business Profile and your follow up all answer the question a homeowner has with a fallen limb or a dying oak: who can come, how fast, and can I trust them. Calibre Associates builds tree service websites with a page for every service and every town you work in, runs local SEO and Google Business Profile management, adds paid search for storm and emergency demand, and connects every call and form to a CRM and an AI receptionist so no lead goes unanswered. We have done this for tree companies across Buffalo, Rochester and the rest of Western New York.",
+      "Tree service web design is a fast, mobile first website built around the way homeowners search for tree work: a page for every service, a page for every town you cover, a storm line one tap away and real job photos that show the crew is real. Calibre Associates designs and builds tree service websites that way, then adds local SEO, Google Business Profile management, paid search for storm and emergency demand, and a CRM with an AI receptionist so every call and form gets answered. We have built tree service websites for companies across Buffalo, Rochester and the rest of Western New York, including Apex Tree Service, Buffalo Tree Specialists, TreeCraft Tree Service and WNY Tree Specialists.",
     loss: {
       title: "Why local service businesses like tree companies lose leads online",
       intro:
@@ -218,6 +218,11 @@ const coreIndustryPages: IndustryPage[] = [
       { title: "Follow up and report", description: "We connect your CRM and AI receptionist, add paid ads where they make sense and review results with you regularly." },
     ],
     faqs: [
+      {
+        question: "What should a tree service website design include?",
+        answer:
+          "A tree service web design that brings in calls has a separate page for each service, such as tree removal, trimming, stump grinding, land clearing and storm cleanup, a page for each town you want work from, an emergency page with a storm line that is one tap away, real photos of your crews and jobs, and the trust points homeowners compare, such as crane ownership or a no subcontractor policy. On our builds that meant 34 town pages and a tap to call storm line on every page for Apex Tree Service, and 62 towns and 5 services rendered from two data files for TreeCraft Tree Service. Every site also gets schema, fast loading on a phone and forms that go straight into a CRM.",
+      },
       {
         question: "How much does tree service website design cost?",
         answer:
