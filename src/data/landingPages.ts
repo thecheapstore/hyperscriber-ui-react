@@ -743,6 +743,21 @@ const coreLocationPages: LocationPage[] = [
         text: "Our strongest niche proof, local service businesses in New York.",
         link: { to: TREE_PATH, label: "Tree service marketing" },
       },
+      {
+        title: "Influencer marketing in Delhi NCR",
+        text: "Creator and UGC campaigns for brands in Delhi, Noida and Gurugram, managed from our Lucknow head office.",
+        link: { to: DELHI_NCR_PATH, label: "Influencer marketing agency in Delhi NCR" },
+      },
+      {
+        title: "Influencer marketing across India",
+        text: "Our national page for creator campaigns, UGC and talent management.",
+        link: { to: INDIA_PATH, label: "Influencer marketing agency in India" },
+      },
+      {
+        title: "Influencer marketing in Agra",
+        text: "Where our Co Founder and Talent Manager, Manasvi Pathak, is based.",
+        link: { to: AGRA_PATH, label: "Influencer marketing in Agra" },
+      },
     ],
   },
   {

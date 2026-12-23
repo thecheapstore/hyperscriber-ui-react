@@ -134,6 +134,12 @@ const LocationPage = () => {
           <TextCardGrid items={page.services.items} />
         </SectionShell>
 
+        {page.method && (
+          <SectionShell eyebrow={page.method.eyebrow} title={page.method.title} intro={page.method.intro}>
+            <TextCardGrid items={page.method.items} />
+          </SectionShell>
+        )}
+
         <section className="py-20 md:py-24 bg-surface-soft">
           <div className="container mx-auto px-4 sm:px-6">
             <div className="max-w-3xl mx-auto text-center">

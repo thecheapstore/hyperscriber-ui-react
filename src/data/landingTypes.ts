@@ -89,6 +89,8 @@ export interface LocationPage extends LandingBase {
   areas: { title: string; intro: string; places: string[]; note: string };
   /** Optional extra card section shown before the case study grid, for proof that is not a portfolio case study (for example talent campaign work). */
   highlights?: { eyebrow?: string; title: string; intro: string; items: LandingTextItem[] };
+  /** Optional card section shown right after the services, for practical detail on how the work is done. */
+  method?: { eyebrow: string; title: string; intro: string; items: LandingTextItem[] };
   proof: { title: string; intro: string; refs: LandingProjectRef[] };
   quickFacts: { label: string; value: string }[];
   business: {

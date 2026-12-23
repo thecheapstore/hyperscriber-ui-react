@@ -460,7 +460,7 @@ export const indiaLocations: LocationPage[] = [
     h1: "Influencer Marketing Agency in Delhi NCR, Serving Delhi, Noida and Gurugram",
     eyebrow: "DELHI, NOIDA AND GURUGRAM",
     answer:
-      "Calibre Associates runs influencer marketing for brands in Delhi NCR, including Delhi, Noida and Gurugram (Gurgaon). We shortlist influencers, UGC creators, models and actors whose audience fits your customer, agree fees, deliverables and usage rights in writing, coordinate the shoots and approvals, and hand back content you can post or run as paid ads. Every campaign is led by Manasvi Pathak, our Co Founder and Talent Manager, who has worked in front of the camera for more than five years, including ongoing brand content for Priya Living in Gurugram since October 2025. We have no Delhi NCR office: campaigns are managed remotely from our Lucknow head office, with Manasvi based in Agra.",
+      "An influencer marketing agency in Delhi finds creators whose followers match your customer, agrees fees and usage rights with them, and manages the content until it is live. Calibre Associates does that for brands across Delhi NCR, including Delhi, Noida and Gurugram (Gurgaon). We shortlist influencers, UGC creators, models and actors whose audience fits your customer, agree fees, deliverables and usage rights in writing, coordinate the shoots and approvals, and hand back content you can post or run as paid ads. Every campaign is led by Manasvi Pathak, our Co Founder and Talent Manager, who has worked in front of the camera for more than five years, including ongoing brand content for Priya Living in Gurugram since October 2025. We have no Delhi NCR office: campaigns are managed remotely from our Lucknow head office, with Manasvi based in Agra.",
     about: {
       title: "Choosing creators in Delhi NCR by fit, not follower count",
       paragraphs: [
@@ -508,6 +508,38 @@ export const indiaLocations: LocationPage[] = [
           title: "Landing pages for campaign traffic",
           text: "Creator content sends people somewhere. We build the landing pages and ecommerce stores that traffic lands on, with tracking, so you can see which creators brought buyers and not only views.",
           link: { to: "/services/website-development/", label: "Website development services" },
+        },
+      ],
+    },
+    method: {
+      eyebrow: "HOW WE CHOOSE",
+      title: "How we choose influencers for a Delhi NCR campaign",
+      intro:
+        "Six things we settle before anyone films. They are also fair questions to put to any influencer marketing agency in Delhi you are comparing us with.",
+      items: [
+        {
+          title: "Where the followers live",
+          text: "A creator can live in Delhi and be followed mostly from other cities. For a restaurant in Noida or a clinic in Gurugram, the share of followers who can actually visit matters more than the total.",
+        },
+        {
+          title: "How people respond",
+          text: "Follower count shows size, not interest. Comments that ask about the price, the size or the address say more about a creator's influence than a large number on the profile.",
+        },
+        {
+          title: "Fit with the brand",
+          text: "Style, language and values have to match before the first message goes out. A creator who already talks about your category needs less scripting, and the result looks less like an advert.",
+        },
+        {
+          title: "The right format",
+          text: "A visit video suits a cafe or a store, a product demo suits a D2C brand, and a run of UGC clips suits an ad account that needs fresh creative. We pick the format from the goal, then write the brief around it.",
+        },
+        {
+          title: "Usage rights in writing",
+          text: "Where you may use the video, for how long, and whether it can run as a paid ad are agreed before the shoot, along with fees, deliverables and timelines.",
+        },
+        {
+          title: "Clear disclosure",
+          text: "Paid and gifted partnerships have to be labelled under the ASCI influencer advertising guidelines. We put disclosure in every brief, so it is never an argument after the post is live.",
         },
       ],
     },
@@ -589,14 +621,24 @@ export const indiaLocations: LocationPage[] = [
           "Pick the agency that chooses creators by audience fit, puts terms in writing and can tell you exactly who manages your campaign. At Calibre Associates that is Manasvi Pathak, our Co Founder and Talent Manager, who has more than five years in front of the camera and has created ongoing brand content for Priya Living in Gurugram. We serve Delhi, Noida and Gurugram remotely from our Lucknow head office.",
       },
       {
+        question: "What does an influencer marketing agency in Delhi do?",
+        answer:
+          "It plans the campaign, finds creators whose audience matches your customer, agrees fees, deliverables and usage rights, writes the briefs, coordinates shoots and approvals, and reviews what worked. At Calibre Associates the same team can also edit the videos, run them as paid ads and build the landing page they point to.",
+      },
+      {
+        question: "How much does influencer marketing cost in Delhi?",
+        answer:
+          "It depends on how many creators you need, how large their audience is, the content formats, and whether you want organic posts only or paid ad usage as well. We do not sell fixed packages. After a free consultation we send a clear quote, including talent fees and usage, before anything is booked.",
+      },
+      {
         question: "Do you work with brands in Noida and Gurgaon?",
         answer:
           "Yes. We work with brands across Delhi NCR, including Noida, Greater Noida, Gurugram (Gurgaon), Ghaziabad and Faridabad. Briefs, shortlists, approvals and reporting run over calls and shared updates, so where you sit inside NCR makes no difference to how the campaign is managed.",
       },
       {
-        question: "Do you have an office in Delhi, Noida or Gurugram?",
+        question: "Is there an influencer marketing agency near me in Delhi, Noida or Gurugram?",
         answer:
-          "No. Our head office is in Lucknow, Uttar Pradesh, and our Talent Manager is based in Agra. Delhi NCR campaigns are managed remotely, and we would rather tell you that plainly than list an address we do not have.",
+          "Calibre Associates serves all three, but we do not have an office in Delhi NCR. Our head office is in Lucknow, Uttar Pradesh, and our Talent Manager is based in Agra. Campaigns are managed remotely over calls and shared updates, while the creators can film where your store, restaurant or product is.",
       },
       {
         question: "Is there a talent management agency in Delhi for models and actors?",
