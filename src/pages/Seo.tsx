@@ -217,7 +217,7 @@ const SeoServicePage = () => {
         <ServiceContentSection
           tone="canvas"
           eyebrow="OUR NICHE"
-          title="SEO for Tree Service and Landscaping Companies"
+          title="SEO for Contractors, Tree Service and Landscaping Companies"
           intro="Most of our SEO work supports local service businesses in Western and Central New York, and the lessons carry over to any business that serves a local area."
           cards={[
             {
@@ -238,7 +238,20 @@ const SeoServicePage = () => {
                 <>
                   Seasonal demand, service areas and a trustworthy Google Business Profile drive landscaping leads. See the{' '}
                   <InlineLink to={`${CASE}/kp-landscaping`}>KP Landscaping Google Business Profile campaign</InlineLink> and our{' '}
-                  <InlineLink to="/industries/landscaping-and-lawn-care-marketing">landscaping and lawn care marketing guide</InlineLink>.
+                  <InlineLink to="/industries/landscaping-and-lawn-care-marketing">guide to SEO for landscapers in Buffalo NY</InlineLink>.
+                </>
+              ),
+            },
+            {
+              heading: 'Contractor and home services SEO',
+              body: (
+                <>
+                  Deck builders, fence installers and property service companies need one strong page per service and a crawl
+                  of the live site, not the editor. We merged five overlapping deck and fence pages into two for{' '}
+                  <InlineLink to={`${CASE}/ashton-services-ny`}>Ashton Services NY</InlineLink> and traced a plugin defect
+                  that had blanked meta descriptions across 772 pages for{' '}
+                  <InlineLink to={`${CASE}/buffalo-deck-builders`}>Buffalo Deck Builders</InlineLink>. Read how we approach{' '}
+                  <InlineLink to="/industries/home-services-marketing">SEO for contractors in Buffalo NY</InlineLink>.
                 </>
               ),
             },
@@ -273,6 +286,7 @@ const SeoServicePage = () => {
           moreLinks={[
             { label: 'Tree service marketing', to: '/industries/tree-service-marketing' },
             { label: 'Landscaping and lawn care marketing', to: '/industries/landscaping-and-lawn-care-marketing' },
+            { label: 'Home services marketing in Buffalo NY', to: '/industries/home-services-marketing' },
             { label: 'Meet Tej Pratap, Performance Manager', to: '/our-team/tej-pratap' },
             { label: 'Book an SEO consultation', to: '/contact' },
           ]}

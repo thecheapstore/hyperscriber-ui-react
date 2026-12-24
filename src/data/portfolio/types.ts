@@ -107,6 +107,8 @@ export interface Project {
   dataNote?: string;
   /** Project specific questions and answers, shown as a FAQ section and emitted as FAQPage schema */
   faqs?: { question: string; answer: string }[];
+  /** Anchor text overrides for the related hub links, keyed by hub path, so a case study names the query its hub should answer */
+  hubLinkLabels?: Record<string, string>;
   /** Marks this as an in-house concept/demo project rather than a real client engagement. Shows a disclosure badge instead of a live-site link. */
   isConcept?: boolean;
   /** Full media set for content-led case studies (campaign photography, stills) */

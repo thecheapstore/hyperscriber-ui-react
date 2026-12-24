@@ -112,6 +112,10 @@ export const seoProjects: Project[] = [
       { label: 'Google Business Posts Scheduled', value: 32 },
       { label: 'Towns Covered', value: 13 },
     ],
+    hubLinkLabels: {
+      '/industries/landscaping-and-lawn-care-marketing/': 'SEO for landscapers in Buffalo NY',
+      '/industries/home-services-marketing/': 'Home services marketing in Buffalo NY',
+    },
     dataNote,
     faqs: [
       {

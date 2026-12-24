@@ -114,7 +114,10 @@ export function caseStudyHubLinks(project: Project): LandingTextItem[] {
 
   push(SERVICE_LINKS[project.serviceSlug]);
 
-  return out.slice(0, 4);
+  return out.slice(0, 4).map((item) => {
+    const label = item.link && project.hubLinkLabels?.[item.link.to];
+    return label && item.link ? { ...item, link: { ...item.link, label } } : item;
+  });
 }
 
 const industryWords = (p: Project) =>

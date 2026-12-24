@@ -38,7 +38,7 @@ export const ExternalInlineLink = ({ href, children }: { href: string; children:
 const ServiceContentSection = ({ eyebrow, title, intro, cards, tone = 'soft' }: ServiceContentSectionProps) => {
   const bg = tone === 'soft' ? 'bg-surface-soft' : 'bg-canvas';
   const cardBg = tone === 'soft' ? 'bg-canvas' : 'bg-surface-soft';
-  const columns = cards.length === 2 ? 'md:grid-cols-2' : 'md:grid-cols-2 lg:grid-cols-3';
+  const columns = cards.length === 2 || cards.length === 4 ? 'md:grid-cols-2' : 'md:grid-cols-2 lg:grid-cols-3';
 
   return (
     <section className={`py-20 md:py-24 ${bg}`}>
