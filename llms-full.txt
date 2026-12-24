@@ -1334,7 +1334,7 @@ URL: https://calibreassociates.com/privacy-policy/
 
 Privacy Policy
 
-Last updated: 12/23/2026
+Last updated: 12/24/2026
 
 1. Information We Collect
 
@@ -1380,7 +1380,7 @@ URL: https://calibreassociates.com/terms-conditions/
 
 Terms and Conditions
 
-Last updated: 12/23/2026
+Last updated: 12/24/2026
 
 1. Introduction
 
@@ -2938,7 +2938,7 @@ Google Business Profile Management
 Technical SEO
 View Case Study
 OUR NICHE
-SEO for Tree Service and Landscaping Companies
+SEO for Contractors, Tree Service and Landscaping Companies
 
 Most of our SEO work supports local service businesses in Western and Central New York, and the lessons carry over to any business that serves a local area.
 
@@ -2948,7 +2948,11 @@ Emergency and seasonal searches decide who gets the call. See our work for WNY T
 
 Landscaping and lawn care SEO
 
-Seasonal demand, service areas and a trustworthy Google Business Profile drive landscaping leads. See the KP Landscaping Google Business Profile campaign and our landscaping and lawn care marketing guide.
+Seasonal demand, service areas and a trustworthy Google Business Profile drive landscaping leads. See the KP Landscaping Google Business Profile campaign and our guide to SEO for landscapers in Buffalo NY.
+
+Contractor and home services SEO
+
+Deck builders, fence installers and property service companies need one strong page per service and a crawl of the live site, not the editor. We merged five overlapping deck and fence pages into two for Ashton Services NY and traced a plugin defect that had blanked meta descriptions across 772 pages for Buffalo Deck Builders. Read how we approach SEO for contractors in Buffalo NY.
 
 SEO agency in India and the USA
 
@@ -3017,6 +3021,7 @@ Browse every SEO, website and brand project.
 Industries, team and contact
 Tree service marketing
 Landscaping and lawn care marketing
+Home services marketing in Buffalo NY
 Meet Tej Pratap, Performance Manager
 Book an SEO consultation
 Trusted references
@@ -8999,12 +9004,12 @@ Landscaper SEO and web design
 
 Websites, local SEO and lead generation for landscaping, lawn care, hardscaping and snow plowing companies.
 
-Landscaping and lawn care marketing
+SEO for landscapers in Buffalo NY
 Home services marketing
 
 One system for contractors and home service companies: website, local SEO, Google Ads and follow up.
 
-Home services marketing
+Home services marketing in Buffalo NY
 Digital marketing agency in Buffalo NY
 
 Our Western New York work for local service businesses in Buffalo, Erie County and nearby towns.
