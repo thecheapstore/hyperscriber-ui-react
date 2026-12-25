@@ -16,9 +16,9 @@ import { foundingTeam } from "@/data/team/foundingTeam";
 import { memberImageUrl, personId, profilePath, PROFILE_DATE_MODIFIED } from "@/lib/personSchema";
 
 const PATH = "/our-team";
-const PAGE_TITLE = "Our Team | Founders and Experts at Calibre Associates";
+const PAGE_TITLE = "Calibre Associates Team | Founders, Web and SEO Experts";
 const PAGE_DESCRIPTION =
-  "Meet Abhijeet Jain, Founder and CEO, Manasvi Pathak, Co Founder and Talent Manager, and the experts at Calibre Associates. Web, SEO, AI automation and creative.";
+  "Meet the Calibre Associates team behind websites and local SEO for home service companies in Buffalo NY and brands in India. See who does the work, then book a call.";
 
 const collectionSchema = {
   "@context": "https://schema.org",

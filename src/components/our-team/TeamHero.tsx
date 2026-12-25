@@ -66,7 +66,21 @@ const TeamHero = () => {
 
           <motion.p variants={fadeUp} className="text-base text-ink/60 max-w-2xl mx-auto">
             When you work with us, you work directly with the people building your project,
-            not layers of account managers.
+            not layers of account managers. That covers{" "}
+            <Link
+              to="/industries/home-services-marketing"
+              className="font-semibold text-ink underline underline-offset-2 hover:no-underline"
+            >
+              websites and local SEO for home services companies in Buffalo NY
+            </Link>{" "}
+            and{" "}
+            <Link
+              to="/services/talent-management-influencer-marketing"
+              className="font-semibold text-ink underline underline-offset-2 hover:no-underline"
+            >
+              influencer marketing for brands in India
+            </Link>
+            .
           </motion.p>
         </motion.div>
 

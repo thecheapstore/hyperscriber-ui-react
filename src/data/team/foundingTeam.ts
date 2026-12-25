@@ -997,9 +997,9 @@ export const foundingTeam: FoundingTeamMember[] = [
       'Software Engineering', 'UI and UX Design', 'WordPress Development', 'CRM Systems',
       'Frontend Development', 'Responsive Web Design', 'Business Applications',
     ],
-    metaTitle: 'Nirosh | Software Engineer and UI/UX Designer | Calibre',
+    metaTitle: 'Nirosh, Software Engineer and UI/UX Designer | Calibre Associates',
     metaDescription:
-      'Nirosh is a software engineer and UI/UX designer at Calibre Associates, building WordPress sites, CRM systems and responsive web applications for businesses.',
+      'Nirosh builds WordPress sites, CRM systems and web apps at Calibre Associates. See the Buffalo Tree Specialists website, the tech stack and book a free consultation.',
   },
   {
     slug: 'jitpaul',
