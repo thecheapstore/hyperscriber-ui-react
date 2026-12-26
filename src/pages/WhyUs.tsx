@@ -166,10 +166,33 @@ const WhyUs = () => {
                 Meet the people behind the work:{' '}
                 <Link to="/our-team/abhijeet-jain" className="text-ink underline underline-offset-4 hover:opacity-70">
                   Abhijeet Jain, founder and CEO
-                </Link>{' '}
-                and{' '}
+                </Link>
+                ;{' '}
                 <Link to="/our-team/manasvi-pathak" className="text-ink underline underline-offset-4 hover:opacity-70">
                   Manasvi Pathak, co founder and talent manager
+                </Link>
+                ;{' '}
+                <Link to="/our-team/pawan-sharma" className="text-ink underline underline-offset-4 hover:opacity-70">
+                  Pawan Sharma, co founder and digital marketing and AI specialist
+                </Link>
+                ;{' '}
+                <Link to="/our-team/tej-pratap" className="text-ink underline underline-offset-4 hover:opacity-70">
+                  Tej Pratap, performance manager
+                </Link>
+                ;{' '}
+                <Link to="/our-team/nirosh" className="text-ink underline underline-offset-4 hover:opacity-70">
+                  Nirosh, software engineer and UI/UX designer
+                </Link>
+                ; and{' '}
+                <Link to="/our-team/jitpaul" className="text-ink underline underline-offset-4 hover:opacity-70">
+                  Jitpaul, UI/UX and graphic designer
+                </Link>. You can also see{' '}
+                <Link to="/our-team" className="text-ink underline underline-offset-4 hover:opacity-70">
+                  the whole Calibre Associates team
+                </Link>{' '}
+                on one page, or read our{' '}
+                <Link to="/faq" className="text-ink underline underline-offset-4 hover:opacity-70">
+                  digital marketing FAQ on website costs, local SEO timelines and lead costs
                 </Link>
                 .
               </p>

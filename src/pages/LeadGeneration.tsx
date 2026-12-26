@@ -213,7 +213,11 @@ const LeadGeneration = () => {
               heading: 'Paid ads and local SEO working together',
               body: (
                 <>
-                  Ads bring leads this week and local SEO builds leads for next year. Read our{' '}
+                  Ads bring leads this week and local SEO builds leads for next year. In Western New York, start with{' '}
+                  <InlineLink to="/locations/google-ads-lead-generation-buffalo-ny">
+                    Google Ads and lead generation in Buffalo NY
+                  </InlineLink>
+                  . For the wider plan, read our{' '}
                   <InlineLink to="/services/seo">SEO services and local SEO</InlineLink> page and the{' '}
                   <InlineLink to="/industries/tree-service-marketing">tree service marketing guide</InlineLink>.
                 </>
@@ -253,9 +257,13 @@ const LeadGeneration = () => {
             { label: 'All Calibre Associates projects', to: '/portfolio', description: 'Browse every website, SEO and brand project.' },
           ]}
           moreLinks={[
+            { label: 'Lead generation in Buffalo NY', to: '/locations/google-ads-lead-generation-buffalo-ny' },
+            { label: 'Home services marketing', to: '/industries/home-services-marketing' },
             { label: 'Tree service marketing', to: '/industries/tree-service-marketing' },
             { label: 'Landscaping and lawn care marketing', to: '/industries/landscaping-and-lawn-care-marketing' },
             { label: 'Meet Tej Pratap, Performance Manager', to: '/our-team/tej-pratap' },
+            { label: 'Why businesses choose Calibre Associates', to: '/why-us' },
+            { label: 'Digital marketing and lead cost FAQ', to: '/faq' },
             { label: 'Book a lead generation consultation', to: '/contact' },
           ]}
           external={[
