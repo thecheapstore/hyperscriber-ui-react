@@ -587,7 +587,7 @@ const coreLocationPages: LocationPage[] = [
   {
     slug: "lucknow-india",
     path: LUCKNOW_PATH,
-    title: "Digital Marketing Agency in Lucknow | Calibre Associates",
+    title: "Calibre Associates Lucknow: Digital Marketing Agency",
     navLabel: "Lucknow, India",
     summary:
       "Our head office: a digital marketing, website development, SEO and AI automation agency in Lucknow, Uttar Pradesh, serving India and the USA.",
