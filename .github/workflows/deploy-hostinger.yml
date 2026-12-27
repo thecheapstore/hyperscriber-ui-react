@@ -60,6 +60,9 @@ jobs:
 
       - name: Optimise images (Netlify's Image Optim plugin)
         run: |
+          # Newer npm skips install scripts unless allowed; these four download the image binaries.
+          mkdir -p "$RUNNER_TEMP/imgopt"
+          echo "allow-scripts=gifsicle,jpegtran-bin,optipng-bin,pngquant-bin" > "$RUNNER_TEMP/imgopt/.npmrc"
           npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/imgopt" netlify-plugin-image-optim@0.4.0
           node -e "require(process.env.RUNNER_TEMP + '/imgopt/node_modules/netlify-plugin-image-optim').onPostBuild({ constants: { PUBLISH_DIR: 'dist' } })"
 
