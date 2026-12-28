@@ -84,7 +84,7 @@ export const services: Service[] = [
       { label: "Website Case Studies", value: 17, suffix: "" },
       { label: "Published Case Studies", value: 32, suffix: "" },
       { label: "Markets Served", value: 2, suffix: "" },
-      { label: "Specialists on the Team", value: 6, suffix: "" }
+      { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [
       { label: "Website Screenshots", description: "Full page captures of recent website builds." },
@@ -164,7 +164,7 @@ export const services: Service[] = [
     stats: [
       { label: "Published Case Studies", value: 32, suffix: "" },
       { label: "Markets Served", value: 2, suffix: "" },
-      { label: "Specialists on the Team", value: 6, suffix: "" },
+      { label: "Live Websites in Our Portfolio", value: 20, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [],
@@ -247,7 +247,7 @@ export const services: Service[] = [
     stats: [
       { label: "Published Case Studies", value: 32, suffix: "" },
       { label: "Markets Served", value: 2, suffix: "" },
-      { label: "Specialists on the Team", value: 6, suffix: "" },
+      { label: "Live Websites in Our Portfolio", value: 20, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [
@@ -328,7 +328,7 @@ export const services: Service[] = [
       { label: "SEO Case Studies", value: 11, suffix: "" },
       { label: "Website Case Studies", value: 17, suffix: "" },
       { label: "Markets Served", value: 2, suffix: "" },
-      { label: "Specialists on the Team", value: 6, suffix: "" }
+      { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [
       { label: "Ranking Improvements", description: "Keyword position gains tracked over time." },
@@ -407,7 +407,7 @@ export const services: Service[] = [
     stats: [
       { label: "Published Case Studies", value: 32, suffix: "" },
       { label: "Markets Served", value: 2, suffix: "" },
-      { label: "Specialists on the Team", value: 6, suffix: "" },
+      { label: "Live Websites in Our Portfolio", value: 20, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [
@@ -486,7 +486,7 @@ export const services: Service[] = [
     stats: [
       { label: "Published Case Studies", value: 32, suffix: "" },
       { label: "Markets Served", value: 2, suffix: "" },
-      { label: "Specialists on the Team", value: 6, suffix: "" },
+      { label: "Meta Ads Conversations Started in 2026", value: 4771, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [],
@@ -568,7 +568,7 @@ export const services: Service[] = [
     stats: [
       { label: "Published Case Studies", value: 32, suffix: "" },
       { label: "Markets Served", value: 2, suffix: "" },
-      { label: "Specialists on the Team", value: 6, suffix: "" },
+      { label: "Live Websites in Our Portfolio", value: 20, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [],
@@ -744,7 +744,7 @@ export const services: Service[] = [
       { label: "Years On Camera, Our Talent Manager", value: 5, suffix: "+" },
       { label: "Brand Collaborations as Talent", value: 10, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" },
-      { label: "Specialists on the Team", value: 6, suffix: "" }
+      { label: "Published Case Studies", value: 32, suffix: "" }
     ],
     portfolioCategories: [],
     whyChooseReasons: [

@@ -20,6 +20,7 @@ import FinalCTA from '@/components/services/sections/FinalCTA';
 import PricingTiers from '@/components/services/shared/PricingTiers';
 import PlatformsGrid from '@/components/services/shared/PlatformsGrid';
 import IndustryIconGrid, { type IndustryItem } from '@/components/services/shared/IndustryIconGrid';
+import MetaAdsReport from '@/components/services/shared/MetaAdsReport';
 
 import LeadGenHero from '@/components/services/lead-generation/LeadGenHero';
 import LeadGenEcosystem from '@/components/services/lead-generation/LeadGenEcosystem';
@@ -57,6 +58,11 @@ const LEAD_GEN_FAQS: FAQItem[] = [
     question: 'How long does it take to see results from paid advertising and lead generation campaigns?',
     answer:
       'Paid campaigns typically start generating leads within the first one to two weeks of launch, though the first month is mainly about gathering data, testing audiences, and identifying what converts. Meaningful optimization and a lower, more stable cost per lead usually show up by month two or three, once we have enough data to refine targeting and creative.',
+  },
+  {
+    question: 'What results has Calibre Associates\' performance manager delivered with Meta Ads?',
+    answer:
+      'From 1 January to 26 December 2026, Tej Pratap, our Performance Manager, ran ₹1,65,182 of Meta Ads across seven business types. The ads were shown 64,15,795 times and started 4,771 conversations and 2,554 website signups. The lowest costs were ₹9.79 per signup for a dating website and ₹11.51 per conversation for a raw honey brand, while a hospital paid ₹91.15 per conversation. These were his own Meta Ads campaigns, not Calibre Associates client accounts, and a conversation is an enquiry rather than a confirmed customer.',
   },
   {
     question: 'What is lead generation for a small business?',
@@ -194,6 +200,18 @@ const LeadGeneration = () => {
 
         <StatsSection stats={service.stats} />
 
+        <MetaAdsReport
+          eyebrow="META ADS PORTFOLIO"
+          title="Meta Ads Lead Generation Results From 2026"
+          intro="Before you hand anyone your ad budget, see what they did with someone else's. These are the Meta Ads campaigns our Performance Manager Tej Pratap ran in 2026, across seven very different businesses."
+          footer={
+            <>
+              Read more about how Tej plans and optimizes campaigns on{' '}
+              <InlineLink to="/our-team/tej-pratap">Tej Pratap's profile</InlineLink>.
+            </>
+          }
+        />
+
         <ProcessTimeline
           process={processSteps}
           eyebrow="OUR PROCESS"
@@ -228,7 +246,8 @@ const LeadGeneration = () => {
               body: (
                 <>
                   <InlineLink to="/our-team/tej-pratap">Tej Pratap</InlineLink>, our Performance Manager, manages Meta Ads and
-                  Google Ads, conversion tracking and reporting.{' '}
+                  Google Ads, conversion tracking and reporting. In 2026 his Meta Ads started 4,771 conversations and
+                  2,554 website signups from ₹1,65,182 of spend.{' '}
                   <InlineLink to="/our-team/abhijeet-jain">Abhijeet Jain</InlineLink>, Founder and CEO, designs the CRM and lead
                   systems behind them.
                 </>

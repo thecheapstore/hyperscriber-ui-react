@@ -798,7 +798,7 @@ export const foundingTeam: FoundingTeamMember[] = [
     heroImageAlt: 'Tej Pratap, Manager, performance marketer and WordPress developer at Calibre Associates',
     image: tejImg,
     cardIntro:
-      'Performance marketer, trainer and WordPress developer with more than five years in Meta and Google Ads and SEO, who built three tree service websites from scratch on WordPress and Elementor.',
+      'Performance marketer, trainer and WordPress developer with more than five years in Meta and Google Ads and SEO. His 2026 Meta Ads started 4,771 conversations and 2,554 signups, and he built three tree service websites from scratch.',
     cardBadges: ['Performance Marketing', 'Meta Ads', 'Google Ads'],
     heroBadges: [
       'Performance Marketing', 'Meta Ads', 'Google Ads', 'SEO', 'SEO for Tree Service Companies', 'WordPress', 'Elementor Development',
@@ -811,16 +811,18 @@ export const foundingTeam: FoundingTeamMember[] = [
     aboutParagraphs: [
       "I've always been drawn to strategic digital marketing, not just running ads and hoping for the best. Over more than five years I've built experience across performance marketing, WordPress development, SEO, Meta Ads, Google Ads, content marketing and ecommerce.",
       'As Manager at Calibre Associates, I work closely with our team to make sure every campaign is tied to a real business outcome, not just impressions.',
+      'My own Meta Ads work in 2026 shows what that means in practice. From January to December I ran ₹1,65,182 of Meta Ads for seven businesses, from a hospital and an academy to a raw honey brand, a ghee brand, a dating website, a video editing service and a shop on rent. Those ads were shown 64,15,795 times and started 4,771 conversations and 2,554 website signups, with the best results at ₹9.79 per signup and ₹11.51 per conversation.',
       'Three recent projects show how I work. I built the WNY Tree Specialists, Branch Experts Rochester and Arborix Tree Services websites from scratch on WordPress and Elementor. Branch Experts and Arborix each run on a hub and spoke SEO architecture with more than 60 location pages, and WNY Tree Specialists covers a five county service area from Buffalo to greater Rochester. I handled each build end to end, from page structure and design to the internal linking between hubs and town pages, schema markup, page speed and conversion tracking.',
       'That is the approach I bring to any local service company: structure the site so every location page earns its place in search, then measure what it produces.',
     ],
     journey: [
       'Digital Marketing', 'WordPress Development', 'SEO & Organic Growth', 'Performance Advertising',
       'Ecommerce Experience', 'Marketing Training', 'Manager, Calibre Associates',
+      'Ran ₹1,65,182 of Meta Ads in 2026 for 4,771 conversations and 2,554 signups',
       'Built WNY Tree Specialists, Branch Experts Rochester and Arborix Tree Services from scratch', 'Helping Businesses Scale',
     ],
     whatIDo: [
-      { title: 'Performance Marketing', description: 'Running Meta and Google campaigns optimized for real conversions.' },
+      { title: 'Performance Marketing', description: 'Running Meta and Google campaigns optimized for real conversions, from WhatsApp and Messenger conversations to website signups.' },
       { title: 'Search Engine Optimization', description: 'Improving organic visibility and rankings through structured SEO.' },
       { title: 'SEO for Tree Service Companies', description: 'Hub and spoke site structures, location pages, internal linking and schema for tree service websites.' },
       { title: 'Google & Meta Advertising', description: 'Managing paid campaigns across search, display and social.' },
@@ -833,6 +835,7 @@ export const foundingTeam: FoundingTeamMember[] = [
       'Canva', 'Content Marketing', 'Performance Analytics', 'Conversion Tracking', 'Campaign Optimization',
       'SEO Auditing', 'Local SEO',
     ],
+    showMetaAdsReport2026: true,
     projectsVariant: 'cards',
     projects: [
       { serviceSlug: 'website-development', slug: 'wny-tree-specialists' },
@@ -869,7 +872,7 @@ export const foundingTeam: FoundingTeamMember[] = [
       {
         label: 'Lead generation and paid advertising',
         href: '/services/lead-generation-paid-advertising',
-        description: 'Meta Ads and Google Ads campaigns built for conversions.',
+        description: 'Meta Ads and Google Ads campaigns built for conversions, with his 2026 Meta Ads results.',
       },
     ],
     philosophyHeading: 'Every Campaign Should Have a Purpose.',
@@ -895,13 +898,13 @@ export const foundingTeam: FoundingTeamMember[] = [
       { label: 'Book Free Consultation', href: '/contact' },
     ],
     knowsAbout: [
-      'Performance Marketing', 'Meta Ads', 'Google Ads', 'SEO', 'SEO for Tree Service Companies',
-      'Local SEO', 'Hub and Spoke SEO Architecture', 'WordPress Development', 'Elementor', 'Conversion Tracking',
+      'Performance Marketing', 'Meta Ads', 'Google Ads', 'Lead Generation', 'Meta Ads for Healthcare',
+      'Meta Ads for Education', 'SEO', 'SEO for Tree Service Companies', 'Local SEO', 'Hub and Spoke SEO Architecture', 'WordPress Development', 'Elementor', 'Conversion Tracking',
       'Content Marketing',
     ],
     metaTitle: 'Tej Pratap | Performance Marketing Manager | Calibre',
     metaDescription:
-      'Tej Pratap is a performance marketing manager, trainer and WordPress developer at Calibre Associates who builds and markets tree service websites.',
+      'Tej Pratap, performance marketing manager at Calibre Associates. His 2026 Meta Ads started 4,771 conversations and 2,554 signups from ₹1,65,182 spend.',
     faqs: [
       {
         question: 'Who is Tej Pratap?',
@@ -912,6 +915,11 @@ export const foundingTeam: FoundingTeamMember[] = [
         question: 'What does a performance marketing manager at Calibre Associates do?',
         answer:
           'A performance marketing manager at Calibre Associates plans and optimizes paid and organic campaigns around measurable results. Tej Pratap manages Meta Ads and Google Ads, SEO, conversion tracking and reporting, and works with the development team so websites load quickly and turn visitors into enquiries.',
+      },
+      {
+        question: 'What Meta Ads results did Tej Pratap deliver in 2026?',
+        answer:
+          'From 1 January to 26 December 2026, Tej Pratap ran ₹1,65,182 of Meta Ads across seven business types: a hospital, a raw honey brand, a dating website, an academy, a ghee brand, a video editing service and a shop on rent. The ads were shown 64,15,795 times and started 4,771 conversations and 2,554 website signups. The dating website paid ₹9.79 per signup, the raw honey brand ₹11.51 per conversation, the academy ₹22.60 and the hospital ₹91.15. These were his own Meta Ads campaigns, not Calibre Associates client accounts.',
       },
       {
         question: 'Does Tej Pratap do SEO for tree service companies?',

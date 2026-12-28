@@ -160,6 +160,8 @@ export interface FoundingTeamMember {
   /** Press release features and news mentions, rendered in an "In the News" section and added to Person JSON-LD as subjectOf. */
   pressFeatures?: PressFeature[];
   relatedLinks?: RelatedLink[];
+  /** Shows the 2026 Meta Ads results report (src/data/portfolio/tejMetaAds2026.ts) after "What I Do". */
+  showMetaAdsReport2026?: boolean;
   relatedLinksHeading?: string;
   /** Overrides the default "{name} | Founding Team | Calibre Associates" page title. */
   metaTitle?: string;

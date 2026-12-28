@@ -25,6 +25,8 @@ import ProfileFinalCTA from "@/components/team-profile/ProfileFinalCTA";
 import TalentNetworkSection from "@/components/team-profile/TalentNetworkSection";
 import TalentWorkflowSection from "@/components/team-profile/TalentWorkflowSection";
 import FAQSection from "@/components/services/sections/FAQSection";
+import MetaAdsReport from "@/components/services/shared/MetaAdsReport";
+import { Link } from "@/lib/routerLink";
 import { buildFaqSchema } from "@/lib/faqSchema";
 import {
   buildProfilePageSchema,
@@ -87,6 +89,26 @@ const TeamProfilePage = () => {
         )}
 
         <ProfileWhatIDo items={member.whatIDo} />
+
+        {member.showMetaAdsReport2026 && (
+          <MetaAdsReport
+            eyebrow="META ADS PORTFOLIO"
+            title={`${member.name}'s Meta Ads Lead Generation Report 2026`}
+            intro={`Every Meta Ads campaign ${member.name} ran from January to December 2026, across seven businesses that sell very different things: from a hospital and an academy to raw honey, ghee and a dating website.`}
+            footer={
+              <>
+                Want this kind of reporting on your own campaigns? See{" "}
+                <Link
+                  to="/services/lead-generation-paid-advertising"
+                  className="font-semibold text-ink underline underline-offset-2 hover:no-underline"
+                >
+                  lead generation and paid advertising
+                </Link>
+                .
+              </>
+            }
+          />
+        )}
 
         {member.experience && <ProfileExperience items={member.experience} />}
 
