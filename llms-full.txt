@@ -1071,7 +1071,7 @@ Tej Pratap
 
 Performance Marketing Manager, Trainer & WordPress Developer
 
-Performance marketer, trainer and WordPress developer with more than five years in Meta and Google Ads and SEO, who built three tree service websites from scratch on WordPress and Elementor.
+Performance marketer, trainer and WordPress developer with more than five years in Meta and Google Ads and SEO. His 2026 Meta Ads started 4,771 conversations and 2,554 signups, and he built three tree service websites from scratch.
 
 PERFORMANCE MARKETING
 META ADS
@@ -1334,7 +1334,7 @@ URL: https://calibreassociates.com/privacy-policy/
 
 Privacy Policy
 
-Last updated: 12/27/2026
+Last updated: 12/28/2026
 
 1. Information We Collect
 
@@ -1380,7 +1380,7 @@ URL: https://calibreassociates.com/terms-conditions/
 
 Terms and Conditions
 
-Last updated: 12/27/2026
+Last updated: 12/28/2026
 
 1. Introduction
 
@@ -2290,7 +2290,7 @@ Markets Served
 
 0
 
-Specialists on the Team
+Live Websites in Our Portfolio
 
 0
 
@@ -2449,7 +2449,7 @@ Markets Served
 
 0
 
-Specialists on the Team
+Live Websites in Our Portfolio
 
 0
 
@@ -3167,7 +3167,7 @@ Markets Served
 
 0
 
-Specialists on the Team
+Live Websites in Our Portfolio
 
 0
 
@@ -3619,11 +3619,125 @@ Markets Served
 
 0
 
-Specialists on the Team
+Meta Ads Conversations Started in 2026
 
 0
 
 Services Under One Roof
+
+META ADS PORTFOLIO
+Meta Ads Lead Generation Results From 2026
+
+Before you hand anyone your ad budget, see what they did with someone else's. These are the Meta Ads campaigns our Performance Manager Tej Pratap ran in 2026, across seven very different businesses.
+
+Meta Ads run by Tej Pratap, 1 January to 26 December 2026
+
+₹1,65,182
+
+total Meta Ads spend across 7 business types
+
+4,771
+
+conversations started
+
+2,554
+
+website signups
+
+64,15,795
+
+times ads were shown (6.4 million)
+
+Hospital
+
+Healthcare
+
+839 conversations
+
+Spend
+₹76,476
+Cost each
+₹91.15
+Impressions
+41,98,046
+Raw Honey
+
+Food product
+
+2,508 conversations
+
+Spend
+₹28,873
+Cost each
+₹11.51
+Impressions
+9,73,161
+Dating Website
+
+Online platform
+
+2,554 signups
+
+Spend
+₹24,999
+Cost each
+₹9.79
+Impressions
+2,11,419
+Academy
+
+Education
+
+1,071 conversations
+
+Spend
+₹24,206
+Cost each
+₹22.60
+Impressions
+8,07,118
+Ghee
+
+Food product
+
+88 conversations
+
+Spend
+₹5,185
+Cost each
+₹58.92
+Impressions
+1,15,208
+Video Editing Services
+
+Creative service
+
+245 conversations
+
+Spend
+₹4,821
+Cost each
+₹19.68
+Impressions
+88,944
+Shop on Rent
+
+Property
+
+20 conversations
+
+Spend
+₹622
+Cost each
+₹31.08
+Impressions
+21,899
+
+Source: Meta Ads Manager reports. Cost each is the cost per conversation started, and per signup for the Dating Website. Hospital combines two reports. Each business sells something different, so costs are not directly comparable.
+
+A conversation or signup is an enquiry, not a confirmed customer. These were Tej Pratap's own Meta Ads campaigns, not Calibre Associates client accounts.
+
+Read more about how Tej plans and optimizes campaigns on Tej Pratap's profile.
 
 OUR PROCESS
 The Lead Generation Process
@@ -3736,7 +3850,7 @@ Ads bring leads this week and local SEO builds leads for next year. In Western N
 
 Managed by performance specialists
 
-Tej Pratap, our Performance Manager, manages Meta Ads and Google Ads, conversion tracking and reporting. Abhijeet Jain, Founder and CEO, designs the CRM and lead systems behind them.
+Tej Pratap, our Performance Manager, manages Meta Ads and Google Ads, conversion tracking and reporting. In 2026 his Meta Ads started 4,771 conversations and 2,554 website signups from ₹1,65,182 of spend. Abhijeet Jain, Founder and CEO, designs the CRM and lead systems behind them.
 
 Landing pages and CRM follow up
 
@@ -3796,6 +3910,7 @@ What are the most effective SaaS lead generation strategies for the Indian marke
 What is the difference between Google Ads and Meta Ads for lead generation?
 How do marketing agencies measure return on investment for lead generation campaigns?
 How long does it take to see results from paid advertising and lead generation campaigns?
+What results has Calibre Associates' performance manager delivered with Meta Ads?
 What is lead generation for a small business?
 How much should I spend on Google Ads and Meta Ads?
 What are Google Local Services Ads?
@@ -4059,7 +4174,7 @@ Markets Served
 
 0
 
-Specialists on the Team
+Live Websites in Our Portfolio
 
 0
 
@@ -4662,7 +4777,7 @@ Services Under One Roof
 
 0
 
-Specialists on the Team
+Published Case Studies
 
 WHO LEADS IT
 Run by Someone Who Has Been the Talent
@@ -13056,6 +13171,8 @@ I've always been drawn to strategic digital marketing, not just running ads and 
 
 As Manager at Calibre Associates, I work closely with our team to make sure every campaign is tied to a real business outcome, not just impressions.
 
+My own Meta Ads work in 2026 shows what that means in practice. From January to December I ran ₹1,65,182 of Meta Ads for seven businesses, from a hospital and an academy to a raw honey brand, a ghee brand, a dating website, a video editing service and a shop on rent. Those ads were shown 64,15,795 times and started 4,771 conversations and 2,554 website signups, with the best results at ₹9.79 per signup and ₹11.51 per conversation.
+
 Three recent projects show how I work. I built the WNY Tree Specialists, Branch Experts Rochester and Arborix Tree Services websites from scratch on WordPress and Elementor. Branch Experts and Arborix each run on a hub and spoke SEO architecture with more than 60 location pages, and WNY Tree Specialists covers a five county service area from Buffalo to greater Rochester. I handled each build end to end, from page structure and design to the internal linking between hubs and town pages, schema markup, page speed and conversion tracking.
 
 That is the approach I bring to any local service company: structure the site so every location page earns its place in search, then measure what it produces.
@@ -13069,13 +13186,14 @@ From First Steps to Founding Team
 05Ecommerce Experience
 06Marketing Training
 07Manager, Calibre Associates
-08Built WNY Tree Specialists, Branch Experts Rochester and Arborix Tree Services from scratch
-09Helping Businesses Scale
+08Ran ₹1,65,182 of Meta Ads in 2026 for 4,771 conversations and 2,554 signups
+09Built WNY Tree Specialists, Branch Experts Rochester and Arborix Tree Services from scratch
+10Helping Businesses Scale
 WHAT I DO
 Where I Add the Most Value
 Performance Marketing
 
-Running Meta and Google campaigns optimized for real conversions.
+Running Meta and Google campaigns optimized for real conversions, from WhatsApp and Messenger conversations to website signups.
 
 Search Engine Optimization
 
@@ -13096,6 +13214,120 @@ Building WordPress and Elementor websites from scratch, tuned for speed, local S
 Content Marketing
 
 Planning content that supports both SEO and paid performance.
+
+META ADS PORTFOLIO
+Tej Pratap's Meta Ads Lead Generation Report 2026
+
+Every Meta Ads campaign Tej Pratap ran from January to December 2026, across seven businesses that sell very different things: from a hospital and an academy to raw honey, ghee and a dating website.
+
+Meta Ads run by Tej Pratap, 1 January to 26 December 2026
+
+₹1,65,182
+
+total Meta Ads spend across 7 business types
+
+4,771
+
+conversations started
+
+2,554
+
+website signups
+
+64,15,795
+
+times ads were shown (6.4 million)
+
+Hospital
+
+Healthcare
+
+839 conversations
+
+Spend
+₹76,476
+Cost each
+₹91.15
+Impressions
+41,98,046
+Raw Honey
+
+Food product
+
+2,508 conversations
+
+Spend
+₹28,873
+Cost each
+₹11.51
+Impressions
+9,73,161
+Dating Website
+
+Online platform
+
+2,554 signups
+
+Spend
+₹24,999
+Cost each
+₹9.79
+Impressions
+2,11,419
+Academy
+
+Education
+
+1,071 conversations
+
+Spend
+₹24,206
+Cost each
+₹22.60
+Impressions
+8,07,118
+Ghee
+
+Food product
+
+88 conversations
+
+Spend
+₹5,185
+Cost each
+₹58.92
+Impressions
+1,15,208
+Video Editing Services
+
+Creative service
+
+245 conversations
+
+Spend
+₹4,821
+Cost each
+₹19.68
+Impressions
+88,944
+Shop on Rent
+
+Property
+
+20 conversations
+
+Spend
+₹622
+Cost each
+₹31.08
+Impressions
+21,899
+
+Source: Meta Ads Manager reports. Cost each is the cost per conversation started, and per signup for the Dating Website. Hospital combines two reports. Each business sells something different, so costs are not directly comparable.
+
+A conversation or signup is an enquiry, not a confirmed customer. These were Tej Pratap's own Meta Ads campaigns, not Calibre Associates client accounts.
+
+Want this kind of reporting on your own campaigns? See lead generation and paid advertising.
 
 TOOLKIT
 Technologies & Platforms
@@ -13176,7 +13408,7 @@ SEO and organic growth services
 Technical SEO, local SEO and content planning.
 View page
 Lead generation and paid advertising
-Meta Ads and Google Ads campaigns built for conversions.
+Meta Ads and Google Ads campaigns built for conversions, with his 2026 Meta Ads results.
 View page
 PHILOSOPHY
 Every Campaign Should Have a Purpose.
@@ -13212,6 +13444,7 @@ FAQS
 Questions About Tej Pratap
 Who is Tej Pratap?
 What does a performance marketing manager at Calibre Associates do?
+What Meta Ads results did Tej Pratap deliver in 2026?
 Does Tej Pratap do SEO for tree service companies?
 What is hub and spoke SEO for a tree service website?
 Which websites has Tej Pratap worked on at Calibre Associates?
