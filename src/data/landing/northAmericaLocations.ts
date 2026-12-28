@@ -38,6 +38,7 @@ const usaPage: LocationPage = {
     ],
     links: [
       { to: "/our-team/abhijeet-jain/", label: "Meet Abhijeet Jain, Founder and CEO" },
+      { to: LANDSCAPING_PATH, label: "Marketing for landscapers in New York" },
       { to: "/portfolio/", label: "Browse home service case studies" },
       { to: "/contact/", label: "Contact Calibre Associates" },
     ],
@@ -82,18 +83,18 @@ const usaPage: LocationPage = {
     items: [
       {
         title: "Tree service companies",
-        text: "Removal, trimming, stump grinding, storm cleanup and emergency work, each with its own page, and a storm line one tap away. Our deepest proof, from Buffalo to Rochester.",
-        link: { to: TREE_PATH, label: "Tree service marketing" },
+        text: "Looking for a tree service SEO company? Our tree page covers local SEO, web design and lead generation for removal, trimming, stump grinding and storm work, with the sites we have built from Buffalo to Rochester.",
+        link: { to: TREE_PATH, label: "Tree service SEO company" },
       },
       {
         title: "Landscaping and lawn care companies",
-        text: "Mowing and landscaping in summer, hardscaping in spring and fall, snow plowing in winter. Sites and profiles that follow the way the business earns money across the year.",
-        link: { to: LANDSCAPING_PATH, label: "Landscaping and lawn care marketing" },
+        text: "If you are comparing lawn care marketing agencies, start here. Our landscaping and lawn care page explains the SEO, website and lead generation work for mowing, hardscaping and snow plowing, with 716 Lawn Care as the working example.",
+        link: { to: LANDSCAPING_PATH, label: "Lawn care marketing agency" },
       },
       {
         title: "Decks, fencing, snow and other home services",
         text: "Deck builders, fence and patio contractors and snow removal companies need the same foundation: a page per service and town, an honest service area and fast follow up.",
-        link: { to: HOME_SERVICES_PATH, label: "Home services marketing" },
+        link: { to: HOME_SERVICES_PATH, label: "Home services marketing agency" },
       },
     ],
   },
