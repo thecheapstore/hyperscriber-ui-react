@@ -68,6 +68,11 @@ const BRAND_IDENTITY_FAQS: FAQItem[] = [
       'A logo is one mark. A brand identity is the whole system around it: wordmark, color palette, typography, imagery style, packaging and tone of voice. The system is what makes a business look consistent across a website, packaging, social posts and ads.',
   },
   {
+    question: 'How do I choose a brand identity development agency?',
+    answer:
+      'Ask four things. Which parts of the identity are included, from positioning to packaging and voice? Can you see full projects rather than single logos? Which portfolio pieces are client work and which are concepts? Who will build the website, ads and video afterwards? At Calibre Associates every concept project is labeled as a concept, and the same team can carry the identity into your website, social media and video.',
+  },
+  {
     question: 'How much does brand identity design cost?',
     answer:
       'It depends on scope, from a focused wordmark and color system to a full identity with packaging, campaign photography and a video reel. We scope the work on a free discovery call and give you a clear quote before you commit to anything.',
@@ -143,6 +148,58 @@ const BrandIdentityDevelopment = () => {
                   <InlineLink to="/services/brand-identity-development/projects/plume">Plume</InlineLink> and{' '}
                   <InlineLink to="/services/brand-identity-development/projects/volta">Volta</InlineLink> concept campaigns, each
                   labeled as in house demo work.
+                </>
+              ),
+            },
+          ]}
+        />
+
+        <ServiceContentSection
+          tone="canvas"
+          eyebrow="MATCHED TO YOUR BUSINESS"
+          title="Brand Identity Development Services by Type of Business"
+          intro="The right starting point depends on where customers first meet you: a shelf, a feed or a website. The brands named here are our own in house concepts, so you can inspect every step."
+          cards={[
+            {
+              heading: 'Food, drink and packaged goods',
+              body: (
+                <>
+                  We start with the pack, because it does most of the selling. For the{' '}
+                  <InlineLink to="/services/brand-identity-development/projects/volta">Volta drink concept</InlineLink> the can was
+                  drawn first as a flat label in cobalt and acid yellow, then every campaign image was checked against that label
+                  for shape, color and wordmark position.
+                </>
+              ),
+            },
+            {
+              heading: 'Beauty and personal care',
+              body: (
+                <>
+                  Packaging, ingredients and imagery have to tell one story. The{' '}
+                  <InlineLink to="/services/brand-identity-development/projects/plume">Plume haircare concept</InlineLink> pairs a
+                  cream label on an emerald bottle with a rosemary ingredient story, and shows the product in use as well as on its
+                  own.
+                </>
+              ),
+            },
+            {
+              heading: 'Brands that sell through social ads',
+              body: (
+                <>
+                  The identity has to be recognized in a fast scroll. The{' '}
+                  <InlineLink to="/services/brand-identity-development/projects/slick">Slick concept</InlineLink> uses black, lime
+                  and a checkerboard pattern, with one creative brief for each funnel stage: awareness, consideration and
+                  conversion.
+                </>
+              ),
+            },
+            {
+              heading: 'Service and local businesses',
+              body: (
+                <>
+                  Most customers meet a service business on its website, so we plan the wordmark, colors and type for the screen
+                  first and carry them into{' '}
+                  <InlineLink to="/services/website-development">small business website design</InlineLink>, social posts and ads.
                 </>
               ),
             },

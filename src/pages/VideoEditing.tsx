@@ -213,7 +213,9 @@ const VideoEditing = () => {
               heading: 'Brands and campaigns',
               body: (
                 <>
-                  Campaign video that matches a brand system. See how short form reels sit inside a full identity in the{' '}
+                  Campaign video that matches a brand system. If the brand itself is still taking shape, start with our{' '}
+                  <InlineLink to="/services/brand-identity-development">brand identity development services</InlineLink>. See how
+                  short form reels sit inside a full identity in the{' '}
                   <InlineLink to="/services/brand-identity-development/projects/slick">Slick brand identity and full funnel campaign</InlineLink>.
                 </>
               ),
@@ -250,6 +252,7 @@ const VideoEditing = () => {
           ]}
           moreLinks={[
             { label: 'Meet Manasvi Pathak, Co Founder and Talent Manager', to: '/our-team/manasvi-pathak' },
+            { label: 'Brand identity development for new brands', to: '/services/brand-identity-development' },
             { label: 'Start a video editing project', to: '/contact' },
           ]}
           external={[
