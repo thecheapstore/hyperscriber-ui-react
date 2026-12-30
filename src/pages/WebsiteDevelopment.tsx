@@ -83,9 +83,9 @@ const WEBSITE_DEV_FAQS: FAQItem[] = [
       'We build the technical foundation for search from day one: clean markup, fast loading pages, mobile first layouts, structured data and a clear internal link structure. Rankings also depend on content, competition and local signals, so nobody can honestly guarantee a position. If you want steady growth in search, pair the build with our SEO services.',
   },
   {
-    question: 'Do you offer website development in India and the USA?',
+    question: 'Do you offer website development in India, the USA and Canada?',
     answer:
-      'Yes. Calibre Associates works from Lucknow, India and serves clients in the United States, including Buffalo, New York where we keep a local phone line. Projects run remotely with scheduled calls and shared reviews, so location never slows a build down.',
+      'Yes. Calibre Associates works from Lucknow, India and serves clients in the United States and Canada, including Buffalo, New York where we keep a local phone line. Projects run remotely with scheduled calls and shared reviews, so location never slows a build down.',
   },
 ];
 
@@ -209,7 +209,7 @@ const WebsiteDevelopment = () => {
           tone="canvas"
           eyebrow="WHERE WE WORK"
           title="Website Development Company in India and Buffalo, NY"
-          intro="One team, two markets. We work from Lucknow, India and build for businesses across India and the United States."
+          intro="One team, three markets. We work from Lucknow, India and build for businesses across India, the United States and Canada."
           cards={[
             {
               heading: 'Website development company in India',
@@ -227,6 +227,7 @@ const WebsiteDevelopment = () => {
                   Most of our local service work is around Buffalo, Rochester and Syracuse, New York. See our{' '}
                   <InlineLink to="/locations/buffalo-new-york">Buffalo, New York page</InlineLink> or call{' '}
                   <a href="tel:+17163551231" className="font-semibold text-ink underline underline-offset-2 hover:no-underline">+1 716 355 1231</a>.
+                  We also build for businesses across Canada; see our <InlineLink to="/locations/canada/">Canada page</InlineLink>.
                 </>
               ),
             },

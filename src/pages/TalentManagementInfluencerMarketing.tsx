@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import {
-  Shirt, Sparkles, UtensilsCrossed, Hotel, Building2, GraduationCap, Store, Gem,
+  Shirt, Sparkles, Dumbbell, Plane, Music, Wine, ShoppingBag, Store,
 } from 'lucide-react';
 
 import Navbar from '@/components/layout/Navbar';
@@ -21,18 +21,21 @@ import ServiceAnswerBlock from '@/components/services/sections/ServiceAnswerBloc
 import ServiceContentSection, { ExternalInlineLink, InlineLink } from '@/components/services/sections/ServiceContentSection';
 import ServiceResourceLinks from '@/components/services/sections/ServiceResourceLinks';
 import { buildServiceJsonLd, getServiceSeo } from '@/components/services/lib/serviceSchema';
+import SelectedCampaigns from '@/components/services/talent/SelectedCampaigns';
+import CreatorRoster from '@/components/services/talent/CreatorRoster';
+import BrandWall from '@/components/services/talent/BrandWall';
 
 const SLUG = 'talent-management-influencer-marketing';
 
 // Not niche specific: these are examples of the brands we source talent for, not a closed list.
 const NICHES: IndustryItem[] = [
-  { label: 'Fashion and Apparel', icon: Shirt },
   { label: 'Beauty and Skincare', icon: Sparkles },
-  { label: 'Jewellery', icon: Gem },
-  { label: 'Food and Restaurants', icon: UtensilsCrossed },
-  { label: 'Hotels and Hospitality', icon: Hotel },
-  { label: 'Real Estate', icon: Building2 },
-  { label: 'Education and Coaching', icon: GraduationCap },
+  { label: 'Fashion and Fragrance', icon: Shirt },
+  { label: 'Fitness and Activewear', icon: Dumbbell },
+  { label: 'Travel and Lifestyle', icon: Plane },
+  { label: 'Concerts and Live Events', icon: Music },
+  { label: 'Premium Spirits', icon: Wine },
+  { label: 'Beauty Retail and Sales', icon: ShoppingBag },
   { label: 'Local Businesses and Retail', icon: Store },
 ];
 
@@ -40,12 +43,12 @@ const TALENT_FAQS: FAQItem[] = [
   {
     question: 'How do I choose an influencer marketing agency in India?',
     answer:
-      'Ask three things. Who chooses the creators and on what basis, how usage rights and fees are agreed, and who runs the shoot and the approvals. Calibre Associates is an influencer marketing agency in India that shortlists creators on audience and brand fit, agrees every deliverable and usage right in writing before a shoot, and has a Talent Manager who has worked in front of the camera on brand campaigns herself.',
+      'Ask three things. Who chooses the creators and on what basis, how usage rights and fees are agreed, and who runs the shoot and the approvals. Calibre Associates is an influencer marketing agency in India that shortlists creators on audience and brand fit, agrees every deliverable and usage right in writing before a shoot, and can show its own selected work, including launches for Plum and Ruby\'s Organics, an event for The Singleton and a campaign with more than 1,000 creators for O\'Shea Herbals.',
   },
   {
     question: 'Which cities in India do you run influencer campaigns in?',
     answer:
-      'We run campaigns for brands across India. Our head office is in Lucknow and our Talent Manager is based in Agra, and we regularly source creators for brands in Delhi NCR, including Noida and Gurugram, as well as Mumbai, Bengaluru and other cities. Creators can shoot where they are, so a campaign is not limited to the city your brand is in.',
+      'We run campaigns for brands across India. Our head office is in Lucknow and our Talent Manager is based in Agra, and we regularly run creators and events in Delhi NCR, including Noida and Gurugram, as well as Mumbai, Bengaluru and other cities. Creators can shoot where they are, so a campaign is not limited to the city your brand is in.',
   },
   {
     question: 'What is the difference between talent management and influencer marketing?',
@@ -70,7 +73,17 @@ const TALENT_FAQS: FAQItem[] = [
   {
     question: 'Who manages the creators and talent?',
     answer:
-      'Manasvi Pathak, Co Founder and Talent Manager at Calibre Associates, leads this service. She is an actress, fashion model and UGC creator with more than five years in front of the camera, so she briefs and coordinates talent the way creators actually work.',
+      'Manasvi Pathak, Co Founder and Talent Manager at Calibre Associates, leads this service and has led every campaign on this page, from creator sourcing and briefs to event coordination and delivery.',
+  },
+  {
+    question: 'Which brands have you run influencer campaigns for?',
+    answer:
+      'We have partnered with more than 100 brands. Selected work includes Plum, Nykaa, The Singleton, Carlton London, Ruby\'s Organics, Blue Heaven, O\'Shea Herbals, Boldfit, Togetha Club, Delhi Laser Clinic and the HUGEL and Emberstone Irish Whiskey concert in New Delhi. Some of these were run directly with the brand and some alongside agency partners.',
+  },
+  {
+    question: 'Can you manage a large creator campaign or an event?',
+    answer:
+      'Yes. Our largest single campaign so far, for O\'Shea Herbals, involved sourcing, onboarding and coordinating more than 1,000 creators. We also run creators at live events, such as The Singleton\'s premium event and HUGEL\'s Make The Girls Dance concert in New Delhi.',
   },
   {
     question: 'How much does an influencer marketing campaign cost?',
@@ -111,17 +124,23 @@ const TalentManagementInfluencerMarketing = () => {
       <main className="mt-16">
         <ServiceHero
           service={service}
-          badges={['India Only', 'Any Niche', 'Influencers', 'UGC Creators', 'Models and Actors']}
-          secondaryCtaLabel="See What We Handle"
+          badges={['100+ Brands', '1 Cr+ Reach', '1,000+ Creators', 'Pan India', 'Events and Launches']}
+          secondaryCtaLabel="See Selected Work"
         />
 
         <ServiceAnswerBlock heading={service.answerHeading!} answer={service.answer!} />
 
-        <div id="portfolio">
+        <SelectedCampaigns />
+
+        <CreatorRoster />
+
+        <BrandWall />
+
+        <div>
           <ServiceContentSection
             eyebrow="WHAT WE HANDLE"
             title="Influencer Marketing, UGC and Talent for Brands in India"
-            intro="Three ways brands work with us, from a single UGC video to a face for the whole brand."
+            intro="Three ways brands work with us, from a single UGC video to a campaign with hundreds of creators."
             cards={[
               {
                 heading: 'Influencer campaigns',
@@ -148,7 +167,8 @@ const TalentManagementInfluencerMarketing = () => {
                 heading: 'Brand ambassadors and casting',
                 body: (
                   <>
-                    A consistent face for your brand, or the right model or actor for an ad film or shoot. Casting is led by{' '}
+                    A consistent face for your brand, or the right model or actor for an ad film, shoot or event. Casting and
+                    every campaign are led by{' '}
                     <InlineLink to="/our-team/manasvi-pathak">Manasvi Pathak, our Co Founder and Talent Manager</InlineLink>.
                   </>
                 ),
@@ -161,7 +181,7 @@ const TalentManagementInfluencerMarketing = () => {
           items={NICHES}
           eyebrow="ANY NICHE"
           title="Talent for Every Kind of Brand"
-          description="We are not niche specific. These are some of the brands we source creators and talent for across India, and the list keeps growing."
+          description="We are not niche specific. These are the categories our selected work covers, and we source creators for other kinds of brands across India too."
         />
 
         <WhyChooseUs
@@ -183,31 +203,24 @@ const TalentManagementInfluencerMarketing = () => {
         <ServiceContentSection
           tone="canvas"
           eyebrow="WHO LEADS IT"
-          title="Run by Someone Who Has Been the Talent"
-          intro="Our Talent Manager has spent years in front of the camera, and it shows in how briefs are written and shoots are run."
+          title="One Talent Manager Behind Every Campaign"
+          intro="Every campaign on this page was led by the same person, so brands get one point of contact from brief to delivery."
           cards={[
             {
-              heading: 'On camera experience',
+              heading: 'Led by our Co Founder',
               body: (
                 <>
-                  Manasvi Pathak is an actress, fashion model and UGC creator based in Agra with more than five years of
-                  commercial, editorial and creator work. See her work on her{' '}
-                  <ExternalInlineLink href="https://manasvipathak.netlify.app/portfolio">portfolio</ExternalInlineLink>.
+                  <InlineLink to="/our-team/manasvi-pathak">Manasvi Pathak, Co Founder and Talent Manager</InlineLink>, runs
+                  creator sourcing, briefs, terms, events and approvals for every talent and influencer campaign we take on.
                 </>
               ),
             },
             {
-              heading: 'Real brand campaigns',
+              heading: 'Nano, micro and macro creators',
               body: (
                 <>
-                  Her brand work includes the{' '}
-                  <ExternalInlineLink href="https://manasvipathak.netlify.app/work/ap-jewellers-diwali-campaign">A.P Jewellers Diwali campaign</ExternalInlineLink>,
-                  a{' '}
-                  <ExternalInlineLink href="https://manasvipathak.netlify.app/work/togetha-club-solo-trip-testimonial">Togetha Club travel testimonial</ExternalInlineLink>,
-                  the{' '}
-                  <ExternalInlineLink href="https://manasvipathak.netlify.app/work/doubletree-hilton-agra-campaign">DoubleTree by Hilton Agra campaign</ExternalInlineLink>{' '}
-                  and the{' '}
-                  <ExternalInlineLink href="https://manasvipathak.netlify.app/work/kapda-mandir-bridal-fashion-shoot">Kapda Mandir bridal fashion shoot</ExternalInlineLink>.
+                  From creators with a few thousand engaged followers to names followed by more than 200,000 people, we pick the
+                  mix that fits the brief and the budget, not the biggest numbers by default.
                 </>
               ),
             },
@@ -229,7 +242,7 @@ const TalentManagementInfluencerMarketing = () => {
           service={service}
           intro="Meet the person who leads this service and explore the services that put creator content to work."
           caseStudies={[
-            { label: 'Manasvi Pathak, Co Founder and Talent Manager', to: '/our-team/manasvi-pathak', description: 'Actress, fashion model, UGC creator and Talent Manager.' },
+            { label: 'Manasvi Pathak, Co Founder and Talent Manager', to: '/our-team/manasvi-pathak', description: 'Leads every talent and influencer campaign at Calibre Associates.' },
             { label: 'Brand identity development', to: '/services/brand-identity-development', description: 'The identity and campaign content creators work from.' },
             { label: 'Social media marketing', to: '/services/social-media-marketing', description: 'Content calendars and posting that creator content plugs into.' },
           ]}
@@ -243,7 +256,6 @@ const TalentManagementInfluencerMarketing = () => {
           ]}
           external={[
             { label: 'ASCI influencer advertising guidelines', href: 'https://www.ascionline.in/', description: 'Disclosure rules for influencer content in India.' },
-            { label: 'Manasvi Pathak portfolio', href: 'https://manasvipathak.netlify.app/', description: 'Acting, modelling and UGC work by our Talent Manager.' },
           ]}
         />
 

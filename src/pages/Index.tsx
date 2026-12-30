@@ -10,6 +10,7 @@ import PricingBenefits from '@/components/our-team/TeamStrengths';
 import HomeAnswerBlock from '@/components/home/HomeAnswerBlock';
 import WhoWeServe from '@/components/home/WhoWeServe';
 import FeaturedWorkStrip from '@/components/home/FeaturedWorkStrip';
+import InfluencerWorkStrip from '@/components/home/InfluencerWorkStrip';
 import FoundersBlock from '@/components/home/FoundersBlock';
 import { HOME_FAQS } from '@/components/home/homeFaqs';
 import FAQSection from '@/components/services/sections/FAQSection';
@@ -56,6 +57,7 @@ const Index = () => {
         <ServicesSection />
         <WhoWeServe />
         <FeaturedWorkStrip />
+        <InfluencerWorkStrip />
         <PricingBenefits />
         <FoundersBlock />
         <FAQSection

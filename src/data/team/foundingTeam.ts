@@ -506,6 +506,7 @@ export const foundingTeam: FoundingTeamMember[] = [
     portfolioImageAlt:
       'Manasvi Pathak portfolio website homepage showing her actress, fashion model and UGC creator work from Agra',
     secondaryPortfolioCta: { label: 'Work With Manasvi', href: 'https://manasvipathak.netlify.app/contact', external: true },
+    showTalentCampaigns: true,
     relatedLinksHeading: 'Work With Manasvi',
     relatedLinks: [
       {

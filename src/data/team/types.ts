@@ -127,6 +127,8 @@ export interface FoundingTeamMember {
   portfolioImageAlt?: string;
   /** Optional second CTA shown alongside the portfolio link (e.g. "Work With Manasvi" -> /contact). */
   secondaryPortfolioCta?: CtaLink;
+  /** Adds a Talent Manager tab (Calibre influencer campaigns) beside the personal portfolio preview. */
+  showTalentCampaigns?: boolean;
   philosophyHeading: string;
   philosophyPoints: string[];
   beyondHeading: string;

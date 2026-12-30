@@ -83,7 +83,7 @@ export const services: Service[] = [
     stats: [
       { label: "Website Case Studies", value: 17, suffix: "" },
       { label: "Published Case Studies", value: 32, suffix: "" },
-      { label: "Markets Served", value: 2, suffix: "" },
+      { label: "Markets Served", value: 3, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [
@@ -163,7 +163,7 @@ export const services: Service[] = [
     bgLight: "bg-block-cream",
     stats: [
       { label: "Published Case Studies", value: 32, suffix: "" },
-      { label: "Markets Served", value: 2, suffix: "" },
+      { label: "Markets Served", value: 3, suffix: "" },
       { label: "Live Websites in Our Portfolio", value: 20, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
@@ -246,7 +246,7 @@ export const services: Service[] = [
     bgLight: "bg-block-pink",
     stats: [
       { label: "Published Case Studies", value: 32, suffix: "" },
-      { label: "Markets Served", value: 2, suffix: "" },
+      { label: "Markets Served", value: 3, suffix: "" },
       { label: "Live Websites in Our Portfolio", value: 20, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
@@ -327,7 +327,7 @@ export const services: Service[] = [
     stats: [
       { label: "SEO Case Studies", value: 11, suffix: "" },
       { label: "Website Case Studies", value: 17, suffix: "" },
-      { label: "Markets Served", value: 2, suffix: "" },
+      { label: "Markets Served", value: 3, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
     portfolioCategories: [
@@ -406,7 +406,7 @@ export const services: Service[] = [
     bgLight: "bg-block-coral",
     stats: [
       { label: "Published Case Studies", value: 32, suffix: "" },
-      { label: "Markets Served", value: 2, suffix: "" },
+      { label: "Markets Served", value: 3, suffix: "" },
       { label: "Live Websites in Our Portfolio", value: 20, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
@@ -485,7 +485,7 @@ export const services: Service[] = [
     bgLight: "bg-block-lime",
     stats: [
       { label: "Published Case Studies", value: 32, suffix: "" },
-      { label: "Markets Served", value: 2, suffix: "" },
+      { label: "Markets Served", value: 3, suffix: "" },
       { label: "Meta Ads Conversations Started in 2026", value: 4771, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
@@ -567,7 +567,7 @@ export const services: Service[] = [
     bgLight: "bg-block-mint",
     stats: [
       { label: "Published Case Studies", value: 32, suffix: "" },
-      { label: "Markets Served", value: 2, suffix: "" },
+      { label: "Markets Served", value: 3, suffix: "" },
       { label: "Live Websites in Our Portfolio", value: 20, suffix: "" },
       { label: "Services Under One Roof", value: 9, suffix: "" }
     ],
@@ -680,23 +680,25 @@ export const services: Service[] = [
     seoTitle: "Influencer Marketing Agency in India | Calibre Associates",
     seoDescription: "Influencer marketing agency in India: creators, UGC talent, models and actors matched to your brand, with talent management end to end. Book a free call.",
     h1: "Influencer Marketing Agency in India for Creators, UGC and Talent Management",
-    heroSubheading: "We find, brief and manage the right creators, UGC talent, models and actors for your brand, then run the collaboration from first outreach to final delivery, for brands across India.",
+    heroSubheading: "We have partnered with more than 100 brands, including Plum, Nykaa, Carlton London and The Singleton, to find, brief and manage the right creators, from a single launch to campaigns with more than 1,000 creators.",
     primaryKeyword: "influencer marketing agency in India",
     secondaryKeywords: ["talent management agency India", "influencer marketing agency in Delhi NCR", "influencer marketing company in Noida", "ugc creator agency India", "influencer campaign management", "UGC creators India", "brand ambassador management", "model and actor casting for ads", "creator partnerships"],
     answerHeading: "What does a talent management and influencer marketing agency do?",
-    answer: "It connects brands with the right on camera people and runs the work in between. We shortlist influencers, UGC creators, models and actors whose audience and style fit your brand, brief them, agree deliverables and timelines, coordinate shoots and approvals, and deliver content you can post or run as ads. We work with brands across India, in any niche.",
+    answer: "It connects brands with the right on camera people and runs the work in between. We shortlist influencers, UGC creators, models and actors whose audience and style fit your brand, brief them, agree deliverables and timelines, coordinate shoots, events and approvals, and deliver content you can post or run as ads. Our team has partnered with more than 100 brands across India, from product launches that reached more than 1 crore people to campaigns with more than 1,000 creators.",
     anchorText: "talent management and influencer marketing in India",
     relatedServiceSlugs: ["social-media-marketing", "video-editing", "brand-identity-development", "lead-generation-paid-advertising"],
     icon: React.createElement(Users, { className: "h-8 w-8" }),
     title: "Talent Management & Influencer Marketing",
     shortDescription: "The right creators, UGC talent, models and actors for your brand, briefed and managed from outreach to delivery, for brands across India.",
-    description: "Influencer marketing and talent management for brands in India: creator and influencer sourcing, UGC content, brand ambassadors and casting for ad films, managed end to end by our Talent Manager.",
+    description: "Influencer marketing and talent management for brands in India: creator and influencer sourcing, UGC content, brand ambassadors and casting for ad films, with selected work for Plum, Nykaa, The Singleton, Carlton London, Boldfit and more.",
     previewImage: talentManagerPreview,
-    previewAlt: "Talent management and influencer marketing dashboard mockup by Calibre Associates, showing Manasvi Pathak in a Reel, a talent profile card, a creator and brand match, campaign growth, a brief checklist and a creator roster",
+    previewAlt: "Collage of creators managed by Calibre Associates with campaign results: 1 crore plus reach for the Plum Jelly Serum launch, more than 1,000 creators onboarded for O'Shea Herbals, and logos of brands including Plum, Nykaa, Carlton London and Emberstone",
     details: [
-      "Influencer and creator sourcing in any niche",
+      "Influencer and creator sourcing in any niche, nano to macro",
       "UGC creator content for organic posts and ads",
       "Brand ambassador and face of the brand campaigns",
+      "Product launch, festive and sale campaigns",
+      "Event and concert influencer marketing",
       "Model and actor casting for ad films and shoots",
       "Briefs, deliverables, usage and timelines agreed upfront",
       "Coordination from first outreach to final delivery"
@@ -706,7 +708,7 @@ export const services: Service[] = [
       "One point of contact instead of chasing creators yourself",
       "Clear briefs, so content comes back usable the first time",
       "Content you can post organically or run as paid ads",
-      "A Talent Manager who has worked in front of the camera herself"
+      "Experience at scale, from a handful of creators to more than 1,000 in one campaign"
     ],
     process: [
       {
@@ -731,26 +733,26 @@ export const services: Service[] = [
       }
     ],
     caseStudy: {
-      client: "Led by Our Talent Manager",
+      client: "Selected Influencer Marketing Work",
       results: [
-        "More than five years in front of the camera as an actress, model and UGC creator",
-        "Brand work with names including A.P Jewellers, Togetha Club, Kapda Mandir and DoubleTree by Hilton Agra",
-        "Creator partnerships managed from outreach through execution"
+        "Plum Jelly Serum launch: creator content reached more than 1 crore people",
+        "O'Shea Herbals: more than 1,000 creators sourced, onboarded and coordinated for one campaign",
+        "The Singleton premium event: creators with more than 100,000 followers each managed on the night"
       ]
     },
     color: "bg-block-lilac",
     bgLight: "bg-block-lilac",
     stats: [
-      { label: "Years On Camera, Our Talent Manager", value: 5, suffix: "+" },
-      { label: "Brand Collaborations as Talent", value: 10, suffix: "" },
-      { label: "Services Under One Roof", value: 9, suffix: "" },
-      { label: "Published Case Studies", value: 32, suffix: "" }
+      { label: "Brands Partnered With", value: 100, suffix: "+" },
+      { label: "Reach on One Product Launch", value: 1, suffix: " Cr+" },
+      { label: "Creators Onboarded in One Campaign", value: 1000, suffix: "+" },
+      { label: "Selected Campaigns on This Page", value: 11, suffix: "" }
     ],
     portfolioCategories: [],
     whyChooseReasons: [
       { icon: React.createElement(UserCheck, { className: "h-6 w-6" }), title: "Fit Over Follower Count", description: "We pick talent whose audience, style and values already match your brand, not just the biggest numbers." },
-      { icon: React.createElement(Star, { className: "h-6 w-6" }), title: "Run by Someone Who Has Been the Talent", description: "Our Talent Manager is an actress, model and UGC creator, so briefs are written the way creators actually work." },
-      { icon: React.createElement(Globe, { className: "h-6 w-6" }), title: "Any Niche, Across India", description: "Fashion, beauty, food, hospitality, real estate, education or local business, we source talent for the brand in front of us." },
+      { icon: React.createElement(Star, { className: "h-6 w-6" }), title: "Proven With Brands You Know", description: "Selected work for Plum, Nykaa, The Singleton, Carlton London, Boldfit and more, from launches and festive pushes to live events." },
+      { icon: React.createElement(Globe, { className: "h-6 w-6" }), title: "Pan India Creator Network", description: "Beauty, skincare, fashion, fitness, travel, lifestyle and entertainment creators across India, sourced for the brand in front of us." },
       { icon: React.createElement(Handshake, { className: "h-6 w-6" }), title: "Managed End to End", description: "Outreach, terms, briefs, shoots, approvals and delivery handled by one team, not left to your inbox." },
       { icon: React.createElement(Megaphone, { className: "h-6 w-6" }), title: "Content Built for Ads Too", description: "UGC and creator content is planned so it can also run as paid ads, not just one organic post." },
       { icon: React.createElement(ShieldCheck, { className: "h-6 w-6" }), title: "Clear Terms Upfront", description: "Deliverables, usage rights and timelines are agreed before anyone picks up a camera." },
