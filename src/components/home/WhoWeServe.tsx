@@ -29,9 +29,10 @@ const AUDIENCES: Audience[] = [
   },
   {
     title: 'Startups and growing brands in India',
-    body: 'Founders and young brands across India work with our Lucknow team on branding, websites, social media marketing and AI automation that keeps leads and follow ups organized.',
+    body: 'Founders and young brands across India work with our Lucknow team on branding, websites, social media marketing and AI automation that keeps leads and follow ups organized. Influencer and UGC campaigns are led by our Talent Manager in Agra.',
     bg: 'bg-block-cream',
     links: [
+      { to: '/locations/india/', label: 'Influencer marketing agency in India' },
       { to: '/locations/lucknow-india/', label: 'Digital marketing agency in Lucknow, India' },
       { to: '/services/brand-identity-development/', label: 'Brand identity development' },
     ],
