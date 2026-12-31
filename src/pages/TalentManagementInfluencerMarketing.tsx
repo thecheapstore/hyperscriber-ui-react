@@ -24,6 +24,7 @@ import { buildServiceJsonLd, getServiceSeo } from '@/components/services/lib/ser
 import SelectedCampaigns from '@/components/services/talent/SelectedCampaigns';
 import CreatorRoster from '@/components/services/talent/CreatorRoster';
 import BrandWall from '@/components/services/talent/BrandWall';
+import InfluencerCityLinks from '@/components/services/talent/InfluencerCityLinks';
 
 const SLUG = 'talent-management-influencer-marketing';
 
@@ -48,7 +49,7 @@ const TALENT_FAQS: FAQItem[] = [
   {
     question: 'Which cities in India do you run influencer campaigns in?',
     answer:
-      'We run campaigns for brands across India. Our head office is in Lucknow and our Talent Manager is based in Agra, and we regularly run creators and events in Delhi NCR, including Noida and Gurugram, as well as Mumbai, Bengaluru and other cities. Creators can shoot where they are, so a campaign is not limited to the city your brand is in.',
+      'We run campaigns for brands across India, including Delhi NCR, Mumbai, Bengaluru, Hyderabad, Chennai, Kolkata, Pune, Ahmedabad, Jaipur, Chandigarh and Indore. Every campaign is run in hybrid mode by our Talent Manager, Manasvi Pathak, and creators can shoot where they are, so a campaign is not limited to the city your brand is in.',
   },
   {
     question: 'What is the difference between talent management and influencer marketing?',
@@ -236,6 +237,12 @@ const TalentManagementInfluencerMarketing = () => {
               ),
             },
           ]}
+        />
+
+        <InfluencerCityLinks
+          title="Influencer Marketing Agency by City"
+          intro="We run creator campaigns for brands across India, each one in hybrid mode under our Talent Manager. Pick your city for how we plan campaigns there."
+          tone="soft"
         />
 
         <ServiceResourceLinks

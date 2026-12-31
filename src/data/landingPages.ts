@@ -19,6 +19,7 @@ import {
 
 import { homeServicesIndustry } from "./landing/homeServicesIndustry";
 import { indiaLocations } from "./landing/indiaLocations";
+import { metroLocations } from "./landing/metro";
 import { northAmericaLocations } from "./landing/northAmericaLocations";
 
 export * from "./landingTypes";
@@ -745,7 +746,7 @@ const coreLocationPages: LocationPage[] = [
       },
       {
         title: "Influencer marketing in Delhi NCR",
-        text: "Creator and UGC campaigns for brands in Delhi, Noida and Gurugram, managed from our Lucknow head office.",
+        text: "Creator and UGC campaigns for brands in Delhi, Noida and Gurugram, run in hybrid mode by our Talent Manager.",
         link: { to: DELHI_NCR_PATH, label: "Influencer marketing agency in Delhi NCR" },
       },
       {
@@ -1130,6 +1131,7 @@ export const industryPages: IndustryPage[] = [...coreIndustryPages, homeServices
 export const locationPages: LocationPage[] = [
   ...coreLocationPages,
   ...indiaLocations,
+  ...metroLocations,
   ...northAmericaLocations,
 ];
 

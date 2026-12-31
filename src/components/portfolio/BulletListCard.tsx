@@ -48,7 +48,7 @@ const VARIANT_DESCRIPTION: Record<BulletListCardVariant, string> = {
 
 /** Reusable bullet-list card, powers Client Goals, SEO Foundation, Performance Optimization, and Business Impact. */
 const BulletListCard = ({ icon, eyebrow, title, description, items, variant = 'light', className = '' }: BulletListCardProps) => (
-  <motion.div variants={fadeUp} className={`rounded-lg p-8 ${VARIANT_STYLES[variant]} ${className}`}>
+  <motion.div variants={fadeUp} className={`min-w-0 rounded-lg p-6 sm:p-8 ${VARIANT_STYLES[variant]} ${className}`}>
     <div className={`w-11 h-11 rounded-lg flex items-center justify-center mb-5 ${VARIANT_ICON_WRAP[variant]}`}>
       {icon}
     </div>
@@ -59,7 +59,7 @@ const BulletListCard = ({ icon, eyebrow, title, description, items, variant = 'l
       {items.map((item, index) => (
         <li key={`${index}-${item}`} className="flex items-start gap-2.5">
           <CheckCircle2 className={`h-4 w-4 flex-shrink-0 mt-0.5 ${VARIANT_CHECK[variant]}`} />
-          <span className="text-sm leading-relaxed">{item}</span>
+          <span className="min-w-0 text-sm leading-relaxed [overflow-wrap:anywhere]">{item}</span>
         </li>
       ))}
     </ul>

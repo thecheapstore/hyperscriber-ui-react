@@ -22,6 +22,8 @@ import {
 import { findProject } from '@/data/portfolio';
 import type { Project } from '@/data/portfolio/types';
 import { getLocationPage } from '@/data/landingPages';
+import InfluencerCityLinks from '@/components/services/talent/InfluencerCityLinks';
+import InfluencerProofSection from '@/components/services/talent/InfluencerProofSection';
 import { buildFaqSchema } from '@/lib/faqSchema';
 import { pageTransition } from '@/lib/motion';
 import { LOGO_URL, SITE_URL, absUrl, breadcrumbSchema } from '@/lib/seo';
@@ -161,6 +163,20 @@ const LocationPage = () => {
             </div>
           </div>
         </section>
+
+        {page.cityLinks && (
+          <InfluencerCityLinks title={page.cityLinks.title} intro={page.cityLinks.intro} exclude={page.path} />
+        )}
+
+        {page.influencerWork && (
+          <InfluencerProofSection
+            id="selected-work"
+            eyebrow={page.influencerWork.eyebrow ?? 'SELECTED WORK'}
+            title={page.influencerWork.title}
+            intro={page.influencerWork.intro}
+            tone="soft"
+          />
+        )}
 
         {page.highlights && (
           <SectionShell

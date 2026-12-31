@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Eye, Sparkles, Users, BookOpen, Presentation, TrendingUp, Target, Lightbulb, Zap, Wand2, Layers, ShieldCheck, Bot, PlayCircle } from 'lucide-react';
 
+import InfluencerProofSection from '@/components/services/talent/InfluencerProofSection';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import Seo from '@/components/seo/Seo';
@@ -191,6 +192,18 @@ const VideoEditing = () => {
             <PortfolioCategoryTabs />
           </div>
         </section>
+
+        <InfluencerProofSection
+          eyebrow="CREATOR CAMPAIGNS"
+          title="Creator Campaigns Our Footage Comes From"
+          intro={
+            <>
+              Many of the UGC and creator videos we edit come from campaigns our{' '}
+              <InlineLink to="/services/talent-management-influencer-marketing">influencer marketing team</InlineLink> runs,
+              for brands such as Plum, Nykaa, The Singleton and Carlton London.
+            </>
+          }
+        />
 
         <ProcessTimeline
           process={creativeWorkflow}

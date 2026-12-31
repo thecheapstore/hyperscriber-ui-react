@@ -88,10 +88,10 @@ const ServicesSection = () => {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="flex justify-center mt-14 md:mt-16"
         >
-          <Button className="rounded-pill px-8 py-6 group" asChild>
+          <Button className="rounded-pill px-6 sm:px-8 py-4 sm:py-6 h-auto max-w-full whitespace-normal text-center group" asChild>
             <Link to="/services">
               View All Digital Marketing Services
-              <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+              <ArrowRight className="ml-2 h-5 w-5 shrink-0 transition-transform group-hover:translate-x-1" />
             </Link>
           </Button>
         </motion.div>

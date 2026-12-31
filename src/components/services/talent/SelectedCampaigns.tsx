@@ -135,7 +135,7 @@ const SelectedCampaigns = () => {
             <motion.div key={s.label} variants={fadeUp} className="bg-canvas p-6 text-center">
               <dt className="sr-only">{s.label}</dt>
               <dd>
-                <span className="block text-3xl md:text-4xl font-bold tracking-tight">{s.value}</span>
+                <span className="block text-2xl min-[360px]:text-3xl md:text-4xl font-bold tracking-tight">{s.value}</span>
                 <span className="text-sm text-ink/60">{s.label}</span>
               </dd>
             </motion.div>

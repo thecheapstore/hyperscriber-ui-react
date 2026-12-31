@@ -41,7 +41,7 @@ const ProfileJourney = ({ steps }: ProfileJourneyProps) => {
                   <div className="absolute left-4 md:left-1/2 -translate-x-1/2 z-10">
                     <div className="w-3.5 h-3.5 rounded-full bg-primary ring-4 ring-canvas" />
                   </div>
-                  <div className={`md:w-[calc(50%-2rem)] ${isEven ? "md:text-right" : "md:text-left"}`}>
+                  <div className={`min-w-0 md:w-[calc(50%-2rem)] ${isEven ? "md:text-right" : "md:text-left"}`}>
                     <div
                       className={`inline-block bg-surface-soft border border-hairline px-5 py-2.5 ${
                         step.length > 40 ? "rounded-2xl text-left" : "rounded-pill"

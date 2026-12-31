@@ -29,10 +29,10 @@ const ContactForm = () => {
       <div className="space-y-6">
         {/* Phone 1 */}
         <div className="flex items-start gap-4">
-          <div className="w-10 h-10 rounded-full bg-surface-soft flex items-center justify-center">
+          <div className="w-10 h-10 shrink-0 rounded-full bg-surface-soft flex items-center justify-center">
             <Phone className="h-5 w-5 text-ink" />
           </div>
-          <div>
+          <div className="min-w-0">
             <p className="font-medium">North America Office</p>
             <a href="tel:+17163551231" className="text-muted-foreground hover:text-ink">
               +1 716 355 1231
@@ -42,10 +42,10 @@ const ContactForm = () => {
 
         {/* Phone 2 */}
         <div className="flex items-start gap-4">
-          <div className="w-10 h-10 rounded-full bg-surface-soft flex items-center justify-center">
+          <div className="w-10 h-10 shrink-0 rounded-full bg-surface-soft flex items-center justify-center">
             <Phone className="h-5 w-5 text-ink" />
           </div>
-          <div>
+          <div className="min-w-0">
             <p className="font-medium">India Office</p>
             <a href="tel:+919792848868" className="text-muted-foreground hover:text-ink">
               +91 9792848868
@@ -55,12 +55,12 @@ const ContactForm = () => {
 
         {/* Email */}
         <div className="flex items-start gap-4">
-          <div className="w-10 h-10 rounded-full bg-surface-soft flex items-center justify-center">
+          <div className="w-10 h-10 shrink-0 rounded-full bg-surface-soft flex items-center justify-center">
             <Mail className="h-5 w-5 text-ink" />
           </div>
-          <div>
+          <div className="min-w-0">
             <p className="font-medium">Email</p>
-            <a href="mailto:info@calibreassociates.com" className="text-muted-foreground hover:text-ink">
+            <a href="mailto:info@calibreassociates.com" className="text-muted-foreground hover:text-ink [overflow-wrap:anywhere]">
               info@calibreassociates.com
             </a>
           </div>
@@ -68,10 +68,10 @@ const ContactForm = () => {
 
         {/* Location 1 */}
         <div className="flex items-start gap-4">
-          <div className="w-10 h-10 rounded-full bg-surface-soft flex items-center justify-center">
+          <div className="w-10 h-10 shrink-0 rounded-full bg-surface-soft flex items-center justify-center">
             <MapPin className="h-5 w-5 text-ink" />
           </div>
-          <div>
+          <div className="min-w-0">
             <p className="font-medium">North America Operations</p>
             <p className="text-muted-foreground">
               Buffalo, New York, USA
@@ -81,10 +81,10 @@ const ContactForm = () => {
 
         {/* Location 2 */}
         <div className="flex items-start gap-4">
-          <div className="w-10 h-10 rounded-full bg-surface-soft flex items-center justify-center">
+          <div className="w-10 h-10 shrink-0 rounded-full bg-surface-soft flex items-center justify-center">
             <MapPin className="h-5 w-5 text-ink" />
           </div>
-          <div>
+          <div className="min-w-0">
             <p className="font-medium">Head Office</p>
             <p className="text-muted-foreground">
               Lucknow, Uttar Pradesh, India

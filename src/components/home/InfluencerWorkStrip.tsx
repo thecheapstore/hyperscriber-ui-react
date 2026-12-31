@@ -49,7 +49,7 @@ const InfluencerWorkStrip = () => {
                 <div key={s.label} className="rounded-2xl bg-canvas border border-hairline p-4">
                   <dt className="sr-only">{s.label}</dt>
                   <dd>
-                    <span className="block text-2xl md:text-3xl font-bold tracking-tight">{s.value}</span>
+                    <span className="block text-xl min-[360px]:text-2xl md:text-3xl font-bold tracking-tight">{s.value}</span>
                     <span className="text-xs md:text-sm text-ink/60">{s.label}</span>
                   </dd>
                 </div>

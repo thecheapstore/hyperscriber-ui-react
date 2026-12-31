@@ -65,13 +65,13 @@ const ProcessTimeline = ({
                   </div>
 
                   {/* Content card */}
-                  <div className={`md:w-[calc(50%-2rem)] ${isEven ? 'md:text-right' : 'md:text-left'}`}>
+                  <div className={`min-w-0 md:w-[calc(50%-2rem)] ${isEven ? 'md:text-right' : 'md:text-left'}`}>
                     <div className="bg-canvas border border-hairline rounded-lg p-6">
                       <span className="font-mono text-caption text-ink/40 uppercase tracking-[0.6px]">
                         Step {String(index + 1).padStart(2, '0')}
                       </span>
                       <h3 className="text-xl font-bold my-2">{step.title}</h3>
-                      <p className="text-sm text-ink/70">{step.description}</p>
+                      <p className="text-sm text-ink/70 [overflow-wrap:anywhere]">{step.description}</p>
                     </div>
                   </div>
 

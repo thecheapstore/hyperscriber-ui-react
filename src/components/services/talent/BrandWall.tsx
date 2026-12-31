@@ -32,7 +32,7 @@ const BrandWall = () => (
         whileInView="visible"
         viewport={{ once: true, amount: 0.1 }}
         variants={staggerContainer}
-        className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-5 mb-14"
+        className="grid grid-cols-2 min-[420px]:grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-5 mb-14"
       >
         {INFLUENCER_BRANDS.map((brand) => {
           const inner = (
@@ -66,7 +66,7 @@ const BrandWall = () => (
         >
           <h3 className="text-xl font-bold mb-2">Agency partners</h3>
           <p className="text-sm text-ink/65 mb-6">Marketing agencies we have worked with on influencer and creator campaigns.</p>
-          <ul className="grid grid-cols-3 gap-4">
+          <ul className="grid grid-cols-2 min-[420px]:grid-cols-3 gap-4">
             {AGENCY_PARTNERS.map((a) => (
               <li key={a.id} className="text-center">
                 <a href={a.href} target="_blank" rel="noopener noreferrer" className="block rounded-block p-2 hover:bg-canvas transition-colors">

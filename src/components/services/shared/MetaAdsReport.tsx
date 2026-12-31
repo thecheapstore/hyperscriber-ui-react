@@ -53,7 +53,7 @@ const MetaAdsReport = ({ eyebrow, title, intro, footer }: MetaAdsReportProps) =>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
             {headline.map((stat) => (
               <div key={stat.label}>
-                <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-inverse-ink tabular-nums mb-2">{stat.value}</div>
+                <div className="text-xl min-[360px]:text-2xl sm:text-3xl md:text-4xl font-bold text-inverse-ink tabular-nums mb-2">{stat.value}</div>
                 <p className="text-sm text-inverse-ink/70">{stat.label}</p>
               </div>
             ))}
@@ -89,7 +89,7 @@ const MetaAdsReport = ({ eyebrow, title, intro, footer }: MetaAdsReportProps) =>
                     </p>
                   </div>
                   <dl
-                    className={`grid grid-cols-3 gap-3 text-sm border-t pt-4 ${
+                    className={`grid grid-cols-3 gap-3 text-xs min-[360px]:text-sm border-t pt-4 ${
                       featured ? 'mt-5 border-inverse-ink/20 md:mt-0 md:border-t-0 md:pt-0 md:min-w-[26rem]' : 'border-hairline mt-5'
                     }`}
                   >

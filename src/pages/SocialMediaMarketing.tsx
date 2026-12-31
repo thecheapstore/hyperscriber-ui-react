@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Target, Clapperboard, CalendarClock, TrendingUp, BarChart3, Layers, PlayCircle } from 'lucide-react';
 
+import InfluencerProofSection from '@/components/services/talent/InfluencerProofSection';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import Seo from '@/components/seo/Seo';
@@ -206,6 +207,18 @@ const SocialMediaMarketing = () => {
             <PortfolioTabs />
           </div>
         </section>
+
+        <InfluencerProofSection
+          eyebrow="CREATOR CAMPAIGNS"
+          title="Influencer and Creator Campaigns We Have Run"
+          intro={
+            <>
+              Social content works harder with the right creators behind it. Our{' '}
+              <InlineLink to="/services/talent-management-influencer-marketing">influencer marketing team</InlineLink> has run
+              campaigns for brands such as Plum, Nykaa, The Singleton and Carlton London.
+            </>
+          }
+        />
 
         <ServiceContentSection
           tone="canvas"

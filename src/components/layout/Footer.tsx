@@ -11,7 +11,7 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto pt-20 pb-12 px-6">
 
         {/* MAIN GRID */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 xl:gap-16">
 
           {/* Company Info */}
           <div className="col-span-1 md:col-span-2 lg:col-span-1">
@@ -143,8 +143,8 @@ const Footer = () => {
 
             <ul className="space-y-5">
               <li className="flex items-start">
-                <Phone className="h-5 w-5 text-ink mr-3 mt-0.5" />
-                <div>
+                <Phone className="h-5 w-5 shrink-0 text-ink mr-3 mt-0.5" />
+                <div className="min-w-0">
                   <p className="text-sm font-medium text-ink">North America Office</p>
                   <a href="tel:+17163551231" className="text-ink/70 hover:text-ink">
                     +1 (716) 355-1231
@@ -153,8 +153,8 @@ const Footer = () => {
               </li>
 
               <li className="flex items-start">
-                <Phone className="h-5 w-5 text-ink mr-3 mt-0.5" />
-                <div>
+                <Phone className="h-5 w-5 shrink-0 text-ink mr-3 mt-0.5" />
+                <div className="min-w-0">
                   <p className="text-sm font-medium text-ink">India Office</p>
                   <a href="tel:+919792848868" className="text-ink/70 hover:text-ink">
                     +91 97928 48868
@@ -163,12 +163,12 @@ const Footer = () => {
               </li>
 
               <li className="flex items-start">
-                <Mail className="h-5 w-5 text-ink mr-3 mt-0.5" />
-                <div>
+                <Mail className="h-5 w-5 shrink-0 text-ink mr-3 mt-0.5" />
+                <div className="min-w-0">
                   <p className="text-sm font-medium text-ink">Email</p>
                   <a
                     href="mailto:info@calibreassociates.com"
-                    className="text-ink/70 hover:text-ink"
+                    className="text-ink/70 hover:text-ink [overflow-wrap:anywhere]"
                   >
                     info@calibreassociates.com
                   </a>
@@ -176,16 +176,16 @@ const Footer = () => {
               </li>
 
               <li className="flex items-start">
-                <MapPin className="h-5 w-5 text-ink mr-3 mt-0.5" />
-                <div>
+                <MapPin className="h-5 w-5 shrink-0 text-ink mr-3 mt-0.5" />
+                <div className="min-w-0">
                   <p className="text-sm font-medium text-ink">North America Operations</p>
                   <p className="text-ink/70">Buffalo, New York, USA</p>
                 </div>
               </li>
 
               <li className="flex items-start">
-                <MapPin className="h-5 w-5 text-ink mr-3 mt-0.5" />
-                <div>
+                <MapPin className="h-5 w-5 shrink-0 text-ink mr-3 mt-0.5" />
+                <div className="min-w-0">
                   <p className="text-sm font-medium text-ink">Head Office</p>
                   <p className="text-ink/70">Uttar Pradesh, India</p>
                 </div>

@@ -22,7 +22,7 @@ export const indiaLocations: LocationPage[] = [
     h1: "Digital Marketing and Influencer Marketing Agency in India",
     eyebrow: "INFLUENCER AND DIGITAL MARKETING, INDIA",
     answer:
-      "An influencer marketing agency in India plans a brand's creator campaign, finds the influencers whose followers match its customers, and manages terms, filming, approvals and disclosure until the content is live. Calibre Associates does that for brands across India from its head office in Lucknow, Uttar Pradesh, with influencers, UGC creators, models and actors chosen for audience fit rather than follower count. That work is led from Agra by Manasvi Pathak, our Co Founder and Talent Manager, and our team has partnered with more than 100 brands, including Plum, Nykaa, The Singleton and Carlton London. The same team builds the websites and ecommerce stores campaign traffic lands on, and runs SEO, paid ads, social media and AI automation, so a brand anywhere in India can hand the whole system to one agency instead of four.",
+      "An influencer marketing agency in India plans a brand's creator campaign, finds the influencers whose followers match its customers, and manages terms, filming, approvals and disclosure until the content is live. Calibre Associates does that for brands across India, with influencers, UGC creators, models and actors chosen for audience fit rather than follower count. Every campaign is run in hybrid mode by Manasvi Pathak, our Co Founder and Talent Manager, and our team has partnered with more than 100 brands, including Plum, Nykaa, The Singleton and Carlton London. The same team builds the websites and ecommerce stores campaign traffic lands on, and runs SEO, paid ads, social media and AI automation, so a brand anywhere in India can hand the whole system to one agency instead of four.",
     about: {
       title: "One agency for the creators and the systems behind them",
       paragraphs: [
@@ -108,9 +108,9 @@ export const indiaLocations: LocationPage[] = [
     areas: {
       title: "Where in India we work",
       intro:
-        "We work with brands across India from our Lucknow head office, with our Talent Manager in Agra. These are some of the places we serve.",
+        "We run influencer campaigns for brands across India, in hybrid mode. These are some of the places we serve.",
       places: ["Delhi NCR", "Mumbai", "Bengaluru", "Lucknow", "Agra", "Pune", "Hyderabad", "Uttar Pradesh"],
-      note: "Lucknow is our only office. Everywhere else, including Agra, Delhi NCR, Mumbai and Bengaluru, is served remotely through calls, shared briefs and scheduled updates, with shoots arranged where the brand and the talent are.",
+      note: "Our only office is in Lucknow. Influencer campaigns in every city, including Delhi NCR, Mumbai and Bengaluru, are run in hybrid mode by our Talent Manager, with shoots arranged where the brand and the talent are.",
     },
     highlights: {
       eyebrow: "SELECTED WORK",
@@ -149,6 +149,10 @@ export const indiaLocations: LocationPage[] = [
           link: { to: TALENT_SERVICE_PATH, label: "All selected campaigns" },
         },
       ],
+    },
+    cityLinks: {
+      title: "Influencer marketing by city",
+      intro: "City pages for brands that want creators close to their customers. Every campaign is run in hybrid mode by our Talent Manager.",
     },
     proof: {
       title: "Websites we have built for Indian brands",
@@ -222,12 +226,12 @@ export const indiaLocations: LocationPage[] = [
       {
         question: "Can you run influencer campaigns in states like Manipur and Arunachal Pradesh?",
         answer:
-          "Yes. Our influencer marketing service covers the whole of India, including the North East and the island territories, and it is managed remotely from Lucknow and Agra. We have no office in those places. For a smaller state we start with where a creator's followers live and which languages they use, because a local audience matters more than a large national one. If the right local creators are hard to find, UGC videos run as ads to that area are often the better plan.",
+          "Yes. Our influencer marketing service covers the whole of India, including the North East and the island territories, and campaigns are run in hybrid mode by our Talent Manager. We have no office in those places. For a smaller state we start with where a creator's followers live and which languages they use, because a local audience matters more than a large national one. If the right local creators are hard to find, UGC videos run as ads to that area are often the better plan.",
       },
       {
         question: "Do you only work with brands in Lucknow and Agra?",
         answer:
-          "No. Our head office is in Lucknow and our Talent Manager is in Agra, but we work with brands anywhere in India, including Delhi NCR, Mumbai and Bengaluru, through calls and shared updates. Influencer marketing and talent management are India only, while websites, SEO, ads and automation also serve clients in the USA.",
+          "No. Our head office is in Lucknow, but we work with brands anywhere in India, including Delhi NCR, Mumbai, Bengaluru, Hyderabad, Chennai, Kolkata and Pune, and every influencer campaign is run in hybrid mode by our Talent Manager. Influencer marketing and talent management are India only, while websites, SEO, ads and automation also serve clients in the USA.",
       },
       {
         question: "Do influencers in India have to disclose paid partnerships?",
@@ -241,7 +245,7 @@ export const indiaLocations: LocationPage[] = [
     explore: [
       {
         title: "Influencer and digital marketing in Agra",
-        text: "Where our Talent Manager is based and where much of her campaign work was shot.",
+        text: "Where our Co Founder and Talent Manager, Manasvi Pathak, is based.",
         link: { to: AGRA_PATH, label: "Agra influencer marketing" },
       },
       {
@@ -283,13 +287,13 @@ export const indiaLocations: LocationPage[] = [
     h1: "Influencer Marketing and Digital Marketing Agency in Agra",
     eyebrow: "AGRA, UTTAR PRADESH",
     answer:
-      "If you want an influencer marketing or digital marketing agency in Agra, Calibre Associates is the agency whose Talent Manager lives and works here. Manasvi Pathak, our Co Founder and Talent Manager, is based in Agra and has led every influencer campaign in our selected work, from the Plum Jelly Serum launch to an O'Shea Herbals activation with more than 1,000 creators. We find and manage creators and on camera talent for Agra brands, and our wider team builds websites, runs local SEO and Google Business Profile work, and manages paid ads. We have no Agra office: projects run remotely from our Lucknow head office, with Manasvi based in Agra.",
+      "If you want an influencer marketing or digital marketing agency in Agra, Calibre Associates is the agency whose Talent Manager lives and works here. Manasvi Pathak, our Co Founder and Talent Manager, is based in Agra and has led every influencer campaign in our selected work, from the Plum Jelly Serum launch to an O'Shea Herbals activation with more than 1,000 creators. We find and manage creators and on camera talent for Agra brands, and our wider team builds websites, runs local SEO and Google Business Profile work, and manages paid ads. We have no Agra office: campaigns are run in hybrid mode by Manasvi, who is based in the city.",
     about: {
       title: "Why Agra brands get a different conversation with us",
       paragraphs: [
         "Our Talent Manager, Manasvi Pathak, is based in Agra and began her career here as a model and creator, so she knows the local talent scene from the inside. Since joining Calibre Associates she has led influencer campaigns for brands such as Plum, Nykaa, The Singleton, Carlton London and Boldfit.",
         "That shows up in the brief. A jeweller planning a Diwali push, a hotel planning a Valentine's weekend or a boutique getting ready for wedding season needs talent that turns up prepared, a shoot plan that respects the date, and content that still works as an ad a month later. The same planning that carried our festive campaigns for Carlton London through Diwali and Bhai Dooj applies to an Agra brand's big date.",
-        "Calibre Associates has no office in Agra. Our head office is in Lucknow, where our founder Abhijeet Jain leads the website, SEO, ads and automation work, and Agra projects run remotely with Manasvi based in the city. You get someone who knows the local talent side and a full digital team, without hiring two agencies.",
+        "Calibre Associates has no office in Agra. Our head office is in Lucknow, where our founder Abhijeet Jain leads the website, SEO, ads and automation work, and Agra campaigns are run in hybrid mode by Manasvi, who is based in the city. You get someone who knows the local talent side and a full digital team, without hiring two agencies.",
       ],
       links: [
         { to: MANASVI_PATH, label: "Meet Manasvi Pathak, our Talent Manager in Agra" },
@@ -338,7 +342,7 @@ export const indiaLocations: LocationPage[] = [
       title: "Agra and nearby areas we serve",
       intro: "Our Agra work covers the city and the towns around it.",
       places: ["Agra", "Fatehpur Sikri", "Mathura", "Vrindavan", "Firozabad", "Uttar Pradesh"],
-      note: "Our Talent Manager is based in Agra. Everything else runs remotely from our Lucknow head office, and we also serve brands in Delhi NCR and across India.",
+      note: "Our Talent Manager is based in Agra and runs campaigns in hybrid mode. We also serve brands in Delhi NCR and across India.",
     },
     highlights: {
       eyebrow: "SELECTED WORK",
@@ -378,6 +382,10 @@ export const indiaLocations: LocationPage[] = [
         },
       ],
     },
+    cityLinks: {
+      title: "Influencer marketing in other Indian cities",
+      intro: "Selling beyond Agra? These are the other cities we run creator campaigns in, all in hybrid mode.",
+    },
     proof: {
       title: "Work for Agra and for Indian brands like yours",
       intro:
@@ -391,7 +399,8 @@ export const indiaLocations: LocationPage[] = [
     quickFacts: [
       { label: "Talent Manager in Agra", value: "Manasvi Pathak, Co Founder" },
       { label: "Selected work", value: "Plum, Nykaa, The Singleton, Carlton London and more" },
-      { label: "Office", value: "No Agra office, projects run from our Lucknow head office" },
+      { label: "How we work", value: "Hybrid, led by our Talent Manager in Agra" },
+      { label: "Office", value: "No Agra office, head office in Lucknow" },
       { label: "India phone", value: "+91 9792848868" },
       { label: "Email", value: "info@calibreassociates.com" },
     ],
@@ -406,7 +415,7 @@ export const indiaLocations: LocationPage[] = [
         { type: "AdministrativeArea", name: "Uttar Pradesh" },
       ],
       description:
-        "Influencer marketing, UGC talent and digital marketing for Agra brands, with our Co Founder and Talent Manager based in Agra and projects run remotely from the Lucknow head office.",
+        "Influencer marketing, UGC talent and digital marketing for Agra brands, with our Co Founder and Talent Manager based in Agra running campaigns in hybrid mode.",
     },
     processTitle: "How an Agra project works",
     processIntro: "Built around your next big date, whether that is Diwali, wedding season or a launch.",
@@ -431,7 +440,7 @@ export const indiaLocations: LocationPage[] = [
       {
         question: "Do you have an office in Agra?",
         answer:
-          "No. Our head office is in Lucknow, Uttar Pradesh. Our Co Founder and Talent Manager, Manasvi Pathak, is based in Agra, and Agra projects are managed remotely from Lucknow through calls, messages and shared updates.",
+          "No. Our head office is in Lucknow, Uttar Pradesh. Our Co Founder and Talent Manager, Manasvi Pathak, is based in Agra, and Agra campaigns are run in hybrid mode.",
       },
       {
         question: "Can you find models and actors in Agra for a shoot?",
@@ -491,19 +500,19 @@ export const indiaLocations: LocationPage[] = [
     title: "Influencer Marketing Agency in Delhi NCR | Calibre Associates",
     navLabel: "Delhi NCR, India",
     summary:
-      "Influencer marketing, UGC creators and talent management for brands in Delhi, Noida and Gurugram, managed remotely by our Talent Manager.",
+      "Influencer marketing, UGC creators and talent management for brands in Delhi, Noida and Gurugram, run in hybrid mode by our Talent Manager.",
     metaDescription:
       "Calibre Associates is an influencer marketing agency for Delhi, Noida and Gurugram brands: influencers, UGC creators and talent management. Book a free call.",
     h1: "Influencer Marketing Agency in Delhi NCR, Serving Delhi, Noida and Gurugram",
     eyebrow: "DELHI, NOIDA AND GURUGRAM",
     answer:
-      "An influencer marketing agency in Delhi finds creators whose followers match your customer, agrees fees and usage rights with them, and manages the content until it is live. Calibre Associates does that for brands across Delhi NCR, including Delhi, Noida and Gurugram (Gurgaon). We shortlist influencers, UGC creators, models and actors whose audience fits your customer, agree fees, deliverables and usage rights in writing, coordinate the shoots and approvals, and hand back content you can post or run as paid ads. Every campaign is led by Manasvi Pathak, our Co Founder and Talent Manager, whose Delhi work includes creator collaborations at HUGEL's Make The Girls Dance concert at Baansera Park, New Delhi, for Emberstone Irish Whiskey. We have no Delhi NCR office: campaigns are managed remotely from our Lucknow head office, with Manasvi based in Agra.",
+      "An influencer marketing agency in Delhi finds creators whose followers match your customer, agrees fees and usage rights with them, and manages the content until it is live. Calibre Associates does that for brands across Delhi NCR, including Delhi, Noida and Gurugram (Gurgaon). We shortlist influencers, UGC creators, models and actors whose audience fits your customer, agree fees, deliverables and usage rights in writing, coordinate the shoots and approvals, and hand back content you can post or run as paid ads. Every campaign is led by Manasvi Pathak, our Co Founder and Talent Manager, whose Delhi work includes creator collaborations at HUGEL's Make The Girls Dance concert at Baansera Park, New Delhi, for Emberstone Irish Whiskey. We have no Delhi NCR office: campaigns are run in hybrid mode by Manasvi.",
     about: {
       title: "Choosing creators in Delhi NCR by fit, not follower count",
       paragraphs: [
         "Brands in Delhi, Noida and Gurugram rarely struggle to find influencers. The hard part is choosing the few whose audience actually buys what you sell, getting usable content back on time, and knowing what you are allowed to do with it afterwards. That is the work we take off your desk.",
         "Every campaign is led by Manasvi Pathak, our Co Founder and Talent Manager. In Delhi she has run creator collaborations at a live concert, managed Delhi based creators such as Kartikay Gupta and Nick Levchenko for The Singleton's premium event, and brought actor Mahira Chaurasia in for Delhi Laser Clinic.",
-        "We do not have an office in Delhi NCR. Campaigns are managed remotely from our Lucknow head office through scheduled calls and shared updates, with Manasvi based in Agra. The same team can build the landing page and run the ads, so the campaign and the place it sends people are planned together.",
+        "We do not have an office in Delhi NCR. Campaigns are run in hybrid mode by Manasvi, with scheduled calls and shared updates throughout. The same team can build the landing page and run the ads, so the campaign and the place it sends people are planned together.",
       ],
       links: [
         { to: MANASVI_PATH, label: "Meet Manasvi Pathak, Co Founder and Talent Manager" },
@@ -584,7 +593,7 @@ export const indiaLocations: LocationPage[] = [
       title: "Delhi NCR areas we serve",
       intro: "We work with brands across the National Capital Region.",
       places: ["Delhi", "New Delhi", "Noida", "Greater Noida", "Gurugram (Gurgaon)", "Ghaziabad", "Faridabad"],
-      note: "There is no Calibre Associates office in Delhi NCR. Campaigns run remotely from our Lucknow head office, with our Talent Manager based in Agra.",
+      note: "There is no Calibre Associates office in Delhi NCR. Campaigns are run in hybrid mode by our Talent Manager.",
     },
     highlights: {
       eyebrow: "SELECTED WORK",
@@ -609,6 +618,10 @@ export const indiaLocations: LocationPage[] = [
         },
       ],
     },
+    cityLinks: {
+      title: "Influencer marketing in other Indian cities",
+      intro: "Many Delhi NCR brands sell nationally. These are the other cities we run creator campaigns in, all in hybrid mode.",
+    },
     proof: {
       title: "Ecommerce builds for Indian D2C brands",
       intro:
@@ -623,7 +636,8 @@ export const indiaLocations: LocationPage[] = [
       { label: "Covers", value: "Delhi, Noida, Gurugram (Gurgaon) and the wider NCR" },
       { label: "Campaigns led by", value: "Manasvi Pathak, Co Founder and Talent Manager" },
       { label: "Delhi campaigns", value: "HUGEL × Emberstone concert, The Singleton, Delhi Laser Clinic" },
-      { label: "Office", value: "No Delhi NCR office, run remotely from Lucknow" },
+      { label: "How we work", value: "Hybrid" },
+      { label: "Office", value: "No Delhi NCR office" },
       { label: "India phone", value: "+91 9792848868" },
       { label: "Email", value: "info@calibreassociates.com" },
     ],
@@ -640,10 +654,10 @@ export const indiaLocations: LocationPage[] = [
         { type: "City", name: "Faridabad" },
       ],
       description:
-        "Influencer marketing, UGC creators and talent management for brands in Delhi, Noida and Gurugram, managed remotely from the Lucknow head office by our Co Founder and Talent Manager.",
+        "Influencer marketing, UGC creators and talent management for brands in Delhi, Noida and Gurugram, run in hybrid mode by our Co Founder and Talent Manager.",
     },
     processTitle: "How a Delhi NCR influencer campaign runs",
-    processIntro: "Remote, written down and clear about who owns each step.",
+    processIntro: "Hybrid, written down and clear about who owns each step.",
     process: [
       { title: "Brief call", description: "Book a free strategy call and tell us the product, the customer, the budget and the date you need content by." },
       { title: "Audience fit check", description: "We compare creator audiences with your customer, including where in NCR they live, before anyone is shortlisted." },
@@ -655,7 +669,7 @@ export const indiaLocations: LocationPage[] = [
       {
         question: "Which is the best influencer marketing agency in Delhi NCR?",
         answer:
-          "Pick the agency that chooses creators by audience fit, puts terms in writing and can tell you exactly who manages your campaign. At Calibre Associates that is Manasvi Pathak, our Co Founder and Talent Manager, who has run creator campaigns in Delhi for Emberstone Irish Whiskey, The Singleton and Delhi Laser Clinic. We serve Delhi, Noida and Gurugram remotely from our Lucknow head office.",
+          "Pick the agency that chooses creators by audience fit, puts terms in writing and can tell you exactly who manages your campaign. At Calibre Associates that is Manasvi Pathak, our Co Founder and Talent Manager, who has run creator campaigns in Delhi for Emberstone Irish Whiskey, The Singleton and Delhi Laser Clinic. We serve Delhi, Noida and Gurugram in hybrid mode.",
       },
       {
         question: "What does an influencer marketing agency in Delhi do?",
@@ -675,7 +689,7 @@ export const indiaLocations: LocationPage[] = [
       {
         question: "Is there an influencer marketing agency near me in Delhi, Noida or Gurugram?",
         answer:
-          "Calibre Associates serves all three, but we do not have an office in Delhi NCR. Our head office is in Lucknow, Uttar Pradesh, and our Talent Manager is based in Agra. Campaigns are managed remotely over calls and shared updates, while the creators can film where your store, restaurant or product is.",
+          "Calibre Associates serves all three, but we do not have an office in Delhi NCR. Our head office is in Lucknow, Uttar Pradesh. Campaigns are run in hybrid mode by our Talent Manager, and the creators can film where your store, restaurant or product is.",
       },
       {
         question: "Is there a talent management agency in Delhi for models and actors?",
@@ -704,7 +718,7 @@ export const indiaLocations: LocationPage[] = [
       },
       {
         title: "Influencer and digital marketing in Agra",
-        text: "Where our Talent Manager is based and much of her campaign work was shot.",
+        text: "Where our Co Founder and Talent Manager, Manasvi Pathak, is based.",
         link: { to: AGRA_PATH, label: "Agra influencer marketing" },
       },
       {

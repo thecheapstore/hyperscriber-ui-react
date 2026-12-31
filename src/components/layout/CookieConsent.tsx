@@ -105,6 +105,12 @@ const CookieConsent = () => {
     }
   };
 
+  // While the banner is open, hide the third party chat launcher so it never covers the banner's buttons on small screens.
+  useEffect(() => {
+    document.documentElement.classList.toggle('consent-open', showBanner);
+    return () => document.documentElement.classList.remove('consent-open');
+  }, [showBanner]);
+
   if (!showBanner) return null;
 
   return (

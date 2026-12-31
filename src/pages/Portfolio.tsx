@@ -13,6 +13,8 @@ import { industryPages, locationPages } from '@/data/landingPages';
 import { buildFaqSchema } from '@/lib/faqSchema';
 import { pageTransition } from '@/lib/motion';
 import { SITE_URL, absUrl, breadcrumbSchema } from '@/lib/seo';
+import InfluencerProofSection from '@/components/services/talent/InfluencerProofSection';
+import { CAMPAIGNS } from '@/data/influencerCampaigns';
 
 const PAGE_PATH = '/portfolio/';
 const PAGE_TITLE = 'Website Design and SEO Case Studies | Calibre Associates';
@@ -70,7 +72,7 @@ const FAQS: FAQItem[] = [
   {
     question: 'What kinds of businesses has Calibre Associates built websites for?',
     answer:
-      'Mostly local service businesses around Buffalo, Rochester and Syracuse, including tree service, landscaping, lawn care and deck building companies. We have also built ecommerce stores and a personal brand site for businesses and creators in India, so the portfolio covers both service companies and online brands.',
+      'Mostly local service businesses around Buffalo, Rochester and Syracuse, including tree service, landscaping, lawn care and deck building companies. We have also built ecommerce stores and a personal brand site for businesses and creators in India, and run influencer campaigns for Indian brands such as Plum, Nykaa and The Singleton, so the portfolio covers service companies, online brands and creator campaigns.',
   },
   {
     question: 'Are these case studies real client projects?',
@@ -120,7 +122,8 @@ const Portfolio = () => {
   }, []);
 
   const total = allPortfolioProjects.length;
-  const hubTone = grouped.length % 2 === 0 ? 'canvas' : 'soft';
+  const influencerTone = grouped.length % 2 === 0 ? 'canvas' : 'soft';
+  const hubTone = influencerTone === 'canvas' ? 'soft' : 'canvas';
 
   const crumbs = [
     { name: 'Home', path: '/' },
@@ -179,7 +182,7 @@ const Portfolio = () => {
           crumbs={crumbs}
           eyebrow="OUR WORK"
           h1="Website Design and SEO Case Studies for Local Service Businesses"
-          answer={`Calibre Associates documents its work as ${total} case studies covering website design, local SEO and Google Business Profile programs, ecommerce stores and brand identity. Most of the proof comes from local service businesses around Buffalo, Rochester and Syracuse, such as tree service, landscaping, lawn care and deck building companies, alongside ecommerce brands and a personal brand in India. Every card opens a full case study with the challenge, what we built and what was verified.`}
+          answer={`Calibre Associates documents its work as ${total} case studies covering website design, local SEO and Google Business Profile programs, ecommerce stores and brand identity. Most of the proof comes from local service businesses around Buffalo, Rochester and Syracuse, such as tree service, landscaping, lawn care and deck building companies, alongside ecommerce brands and a personal brand in India. In India our talent management team has also run influencer campaigns for brands such as Plum, Nykaa, The Singleton and Carlton London. Every card opens a full case study with the challenge, what we built and what was verified.`}
           proofAnchor={grouped[0]?.group.id ?? 'case-studies'}
           secondaryLabel="Browse the Case Studies"
         />
@@ -197,6 +200,15 @@ const Portfolio = () => {
                 </a>
               </li>
             ))}
+            <li>
+              <a
+                href="#influencer-marketing"
+                className="inline-flex items-center gap-2 rounded-pill border border-hairline bg-surface-soft px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-hairline-soft"
+              >
+                Influencer campaigns
+                <span className="font-mono text-[11px] text-ink/50">{CAMPAIGNS.length}</span>
+              </a>
+            </li>
           </ul>
         </nav>
 
@@ -212,6 +224,14 @@ const Portfolio = () => {
             <ProjectGrid projects={projects} />
           </SectionShell>
         ))}
+
+        <InfluencerProofSection
+          id="influencer-marketing"
+          eyebrow="INFLUENCER MARKETING CAMPAIGNS"
+          title="Influencer Marketing Campaigns for Brands in India"
+          intro="Launches, festive pushes, live events and creator activations at scale, run by our talent management team for brands across India, some directly with the brand and some alongside agency partners."
+          tone={influencerTone}
+        />
 
         <SectionShell
           eyebrow="BY INDUSTRY AND LOCATION"

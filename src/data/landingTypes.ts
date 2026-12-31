@@ -91,6 +91,10 @@ export interface LocationPage extends LandingBase {
   highlights?: { eyebrow?: string; title: string; intro: string; items: LandingTextItem[] };
   /** Optional card section shown right after the services, for practical detail on how the work is done. */
   method?: { eyebrow: string; title: string; intro: string; items: LandingTextItem[] };
+  /** Optional block that renders the selected influencer campaigns (logos, creators, outcomes) from src/data/influencerCampaigns.ts, shown before the case study grid. */
+  influencerWork?: { eyebrow?: string; title: string; intro: string };
+  /** Optional chip list linking to the city pages for influencer marketing. */
+  cityLinks?: { title: string; intro: string };
   proof: { title: string; intro: string; refs: LandingProjectRef[] };
   quickFacts: { label: string; value: string }[];
   business: {

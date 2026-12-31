@@ -76,7 +76,7 @@ const BuiltBySection = ({ services }: BuiltBySectionProps) => {
               <div className="w-9 h-9 rounded-lg bg-block-mint flex items-center justify-center text-ink flex-shrink-0">
                 {getServiceIcon(service)}
               </div>
-              <span className="text-sm font-medium text-ink">{service}</span>
+              <span className="min-w-0 text-sm font-medium text-ink [overflow-wrap:anywhere]">{service}</span>
             </motion.div>
           ))}
         </motion.div>

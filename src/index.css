@@ -185,3 +185,15 @@
     }
   }
 }
+
+/* The LeadConnector chat launcher waits until the cookie banner is answered, so the two never overlap on phones. */
+html.consent-open chat-widget {
+  display: none !important;
+}
+
+/* Long words, URLs and schema names wrap instead of pushing a layout past the screen edge. */
+@layer base {
+  p, li, dd, dt, blockquote, h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+  }
+}
