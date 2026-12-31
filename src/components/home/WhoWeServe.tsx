@@ -21,8 +21,10 @@ const AUDIENCES: Audience[] = [
     body: 'Tree service, landscaping, lawn care and deck building companies around Buffalo, Rochester and Western New York hire us for websites built to rank in local search and bring in quote requests.',
     bg: 'bg-block-mint',
     links: [
+      { to: '/industries/home-services-marketing/', label: 'Home services marketing in Buffalo NY' },
       { to: '/industries/tree-service-marketing/', label: 'Tree service marketing' },
       { to: '/industries/landscaping-and-lawn-care-marketing/', label: 'Landscaping and lawn care marketing' },
+      { to: '/locations/google-ads-lead-generation-buffalo-ny/', label: 'Google Ads and lead generation in Buffalo NY' },
       { to: '/locations/buffalo-new-york/', label: 'Digital marketing agency in Buffalo, New York' },
       { to: '/locations/rochester-new-york/', label: 'Web design and local SEO in Rochester, New York' },
     ],

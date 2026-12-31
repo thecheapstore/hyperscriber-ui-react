@@ -451,7 +451,7 @@ const buffaloAdsPage: LocationPage = {
   h1: "Google Ads and Lead Generation in Buffalo NY for Home Service Companies",
   eyebrow: "BUFFALO PPC AND LEAD GENERATION",
   answer:
-    "Calibre Associates runs Google Ads, Local Services Ads and Meta Ads for home service companies in Buffalo and Western New York, and builds the landing pages, call and form tracking and CRM follow up that turn those clicks into booked jobs. Campaigns are targeted to the Erie and Niagara county towns your crews actually serve and budgeted around the WNY year: snow plowing contracts before winter, spring cleanups, patio and deck season, and storm work when high wind brings trees down. Our founder, Abhijeet Jain, is Managing Director of 716 Lawn Care in Buffalo, where his earlier consultant role covered paid campaigns, high converting pages and local SEO. Call +1 716 355 1231 or book a free strategy call.",
+    "Calibre Associates is a Google Ads and PPC agency for home service companies in Buffalo NY. We handle lead generation in Buffalo from the first click to the booked job: we run Google Ads, Local Services Ads and Meta Ads across Western New York, and build the landing pages, call and form tracking and CRM follow up that turn those clicks into booked jobs. Campaigns are targeted to the Erie and Niagara county towns your crews actually serve and budgeted around the WNY year: snow plowing contracts before winter, spring cleanups, patio and deck season, and storm work when high wind brings trees down. Our founder, Abhijeet Jain, is Managing Director of 716 Lawn Care in Buffalo, where his earlier consultant role covered paid campaigns, high converting pages and local SEO. Call +1 716 355 1231 or book a free strategy call.",
   about: {
     title: "Lead generation in WNY is a system, not an ad account",
     paragraphs: [
@@ -499,6 +499,34 @@ const buffaloAdsPage: LocationPage = {
         title: "CRM follow up and AI receptionist",
         text: "Every lead lands in one pipeline with instant text and email follow up, missed call text back, reminders and review requests. An AI receptionist answers around the clock, so a storm night call is booked, not lost.",
         link: { to: "/services/ai-automation-solutions/", label: "CRM and AI receptionist" },
+      },
+    ],
+  },
+  method: {
+    eyebrow: "PPC BY TRADE",
+    title: "PPC management in Buffalo, planned trade by trade",
+    intro:
+      "A tree company and a lawn care company should not run the same account. This is how we separate campaigns for each trade, so every search lands on a page about that exact job.",
+    items: [
+      {
+        title: "Tree service PPC",
+        text: "Emergency and storm removal go in their own campaign, built around phone calls. Planned work such as trimming, pruning and stump grinding gets a separate campaign that asks for an estimate request, because those customers compare quotes first.",
+        link: { to: TREE_PATH, label: "Tree service marketing in Buffalo NY" },
+      },
+      {
+        title: "Landscaping and hardscaping ads",
+        text: "Patios, retaining walls and full landscape projects are bigger decisions, so the ad leads to real project photos and an estimate form. We keep them apart from mowing searches, which would otherwise use up the same budget on much smaller jobs.",
+        link: { to: LANDSCAPING_PATH, label: "Landscape marketing in Buffalo NY" },
+      },
+      {
+        title: "Lawn care and snow plowing ads",
+        text: "These are recurring services, so the goal is a season of work and not a single visit. The two run as opposite halves of one calendar, each with its own landing page, and location targeting stays close to the routes your crews already drive.",
+        link: { to: LANDSCAPING_PATH, label: "Lawn care marketing agency" },
+      },
+      {
+        title: "Decks, fences and other contractors",
+        text: "Deck builders, fence companies, electricians and other trades start from the same base: one campaign per service, one landing page per campaign and tracked calls and forms. Our published case studies cover tree, landscaping, lawn care and deck companies.",
+        link: { to: HOME_SERVICES_PATH, label: "Home services marketing in Buffalo NY" },
       },
     ],
   },
@@ -606,6 +634,11 @@ const buffaloAdsPage: LocationPage = {
     { title: "Optimize by booked jobs", description: "We review cost per lead and cost per booked job with you and move budget toward the campaigns that fill the schedule." },
   ],
   faqs: [
+    {
+      question: "What should I ask a PPC agency in Buffalo before hiring one?",
+      answer:
+        "Ask who will manage the account day to day, which towns and services the first campaigns will target, which landing page each ad will open, how calls and forms will be tracked, and what happens to a lead that arrives at night. At Calibre Associates, campaigns are managed by Tej Pratap, our Performance Manager, tracking is set up before budget goes up, and leads go into a CRM with instant follow up. We work remotely, with a Buffalo phone line on +1 716 355 1231.",
+    },
     {
       question: "How much does Google Ads management cost in Buffalo NY?",
       answer:
