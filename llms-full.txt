@@ -1469,7 +1469,7 @@ URL: https://calibreassociates.com/privacy-policy/
 
 Privacy Policy
 
-Last updated: 12/31/2026
+Last updated: 1/1/2027
 
 1. Information We Collect
 
@@ -1515,7 +1515,7 @@ URL: https://calibreassociates.com/terms-conditions/
 
 Terms and Conditions
 
-Last updated: 12/31/2026
+Last updated: 1/1/2027
 
 1. Introduction
 
@@ -19734,7 +19734,7 @@ Digital Marketing Agency in Buffalo NY for Web Design and Local SEO
 
 THE SHORT ANSWER
 
-Calibre Associates helps Buffalo and Western New York businesses get found and called through web design, local SEO, Google Business Profile management, paid ads and automation. Our head office is in Lucknow, India, with a Buffalo phone line on +1 716 355 1231 for North American clients, and our founder Abhijeet Jain is Managing Director of 716 Lawn Care in Buffalo. Most of our case studies are local service businesses around Buffalo, Rochester and Syracuse, so we know how search works for tree service, landscaping, lawn care and home service companies in this region.
+Calibre Associates is an SEO company and digital marketing agency for businesses in Buffalo, Erie County and Western New York. We handle local SEO, web design, Google Business Profile management, paid ads and automation. Our head office is in Lucknow, India, with a Buffalo phone line on +1 716 355 1231 for North American clients, and our founder Abhijeet Jain is Managing Director of 716 Lawn Care in Buffalo. Most of our case studies are local service businesses around Buffalo, Rochester and Syracuse, so we know how search works for tree service, landscaping, lawn care and home service companies in this region.
 
 Book a Free Strategy Call
 See Our Work
@@ -19762,6 +19762,7 @@ The case studies below show the pattern. We have built websites and run local SE
 Buffalo sits across the Niagara River from Ontario, and the same remote process and Buffalo line serve home service companies on the Canadian side. Our page on home service marketing in Canada explains what we offer there and is open that our case studies so far are all in Western New York.
 
 Meet Abhijeet Jain, Founder and CEO
+Home services marketing in Buffalo NY
 Home service marketing in Canada and Ontario
 Contact Calibre Associates
 SERVICES
@@ -19792,7 +19793,7 @@ Lead generation and paid ads
 
 Google Ads and Meta Ads aimed at the services you most want to sell, with call tracking and landing pages that make it easy to request a quote on a phone.
 
-Google Ads and lead generation in Buffalo
+Lead generation in Buffalo NY
 05
 CRM, AI receptionist and follow up
 
@@ -19804,7 +19805,30 @@ Industry specific marketing
 
 If you run a landscaping business or lawn care service, start with our page on SEO for landscapers in Buffalo, which covers the full approach and the matching case studies. Tree companies and other home service trades have their own pages too.
 
-SEO for landscapers in Buffalo
+SEO for landscapers in Buffalo NY
+SEO WORK YOU CAN CHECK
+What an SEO company does for Buffalo and Erie County businesses
+
+Most SEO proposals read the same, so here is the work itself: three Western New York projects, what we found and what we changed. We do not publish ranking claims until a site has at least six months of Search Console history.
+
+01
+Fix what is holding the site back
+
+On 716 Lawn Care in Buffalo, a blank Site Title field was overriding the titles on 24 pages, and 30 location pages repeated one paragraph with only the town name changed. We fixed the bug at its source and rewrote all 30 pages with detail for each town.
+
+716 Lawn Care SEO case study
+02
+Build a page for each town you serve
+
+Meta Tree Services NY works from Buffalo and Erie County to the Finger Lakes. We gave it 63 town pages grouped by region, service pages and 21 project pages, so a search in one town lands on a page about that town.
+
+Meta Tree Services NY SEO case study
+03
+Look after the Google Business Profile
+
+For KP Landscaping we set up the profile across 7 categories and more than 30 services, then scheduled a 10 week calendar of posts written by a person. The profile and the website now describe the same services.
+
+KP Landscaping SEO case study
 AREAS WE SERVE
 Areas we serve in New York
 
@@ -19965,6 +19989,7 @@ Buffalo, New York: Your Questions Answered
 
 Direct answers to what people ask before they get in touch.
 
+How do I choose an SEO company in Buffalo or Erie County?
 Do you have an office in Buffalo, New York?
 What does local SEO for a Buffalo business include?
 Can you help a business in Rochester or Syracuse, not only Buffalo?
@@ -19975,7 +20000,7 @@ Home services marketing
 
 Websites, local SEO and lead generation for contractors and home service companies.
 
-Home services marketing
+Home services marketing agency in Buffalo NY
 Google Ads and lead generation in Buffalo
 
 Paid search, Meta Ads and follow up for Western New York service businesses.
@@ -19990,7 +20015,7 @@ Landscaping and lawn care marketing
 
 Website design, SEO and lead generation for landscapers and lawn care companies.
 
-Landscaping and lawn care marketing
+Landscape marketing in Buffalo NY
 Tree service marketing
 
 Website design, SEO and lead generation for tree companies.
