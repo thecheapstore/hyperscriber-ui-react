@@ -769,11 +769,11 @@ const coreLocationPages: LocationPage[] = [
     summary:
       "Web design, local SEO and lead generation for Buffalo, Rochester and Syracuse businesses, with a North America phone line in Buffalo.",
     metaDescription:
-      "Home services marketing in Buffalo NY: web design, local SEO and lead generation for contractors in Buffalo, Rochester and Syracuse. Book a free strategy call.",
+      "SEO company and digital marketing agency for Buffalo and Erie County NY: local SEO, web design and lead generation. See real case studies and book a free call.",
     h1: "Digital Marketing Agency in Buffalo NY for Web Design and Local SEO",
     eyebrow: "BUFFALO AND WESTERN NEW YORK",
     answer:
-      "Calibre Associates helps Buffalo and Western New York businesses get found and called through web design, local SEO, Google Business Profile management, paid ads and automation. Our head office is in Lucknow, India, with a Buffalo phone line on +1 716 355 1231 for North American clients, and our founder Abhijeet Jain is Managing Director of 716 Lawn Care in Buffalo. Most of our case studies are local service businesses around Buffalo, Rochester and Syracuse, so we know how search works for tree service, landscaping, lawn care and home service companies in this region.",
+      "Calibre Associates is an SEO company and digital marketing agency for businesses in Buffalo, Erie County and Western New York. We handle local SEO, web design, Google Business Profile management, paid ads and automation. Our head office is in Lucknow, India, with a Buffalo phone line on +1 716 355 1231 for North American clients, and our founder Abhijeet Jain is Managing Director of 716 Lawn Care in Buffalo. Most of our case studies are local service businesses around Buffalo, Rochester and Syracuse, so we know how search works for tree service, landscaping, lawn care and home service companies in this region.",
     about: {
       title: "Why Buffalo and Western New York businesses work with us",
       paragraphs: [
@@ -784,6 +784,7 @@ const coreLocationPages: LocationPage[] = [
       ],
       links: [
         { to: "/our-team/abhijeet-jain/", label: "Meet Abhijeet Jain, Founder and CEO" },
+        { to: HOME_SERVICES_PATH, label: "Home services marketing in Buffalo NY" },
         { to: CANADA_PATH, label: "Home service marketing in Canada and Ontario" },
         { to: "/contact/", label: "Contact Calibre Associates" },
       ],
@@ -811,7 +812,7 @@ const coreLocationPages: LocationPage[] = [
         {
           title: "Lead generation and paid ads",
           text: "Google Ads and Meta Ads aimed at the services you most want to sell, with call tracking and landing pages that make it easy to request a quote on a phone.",
-          link: { to: BUFFALO_ADS_PATH, label: "Google Ads and lead generation in Buffalo" },
+          link: { to: BUFFALO_ADS_PATH, label: "Lead generation in Buffalo NY" },
         },
         {
           title: "CRM, AI receptionist and follow up",
@@ -821,7 +822,30 @@ const coreLocationPages: LocationPage[] = [
         {
           title: "Industry specific marketing",
           text: "If you run a landscaping business or lawn care service, start with our page on SEO for landscapers in Buffalo, which covers the full approach and the matching case studies. Tree companies and other home service trades have their own pages too.",
-          link: { to: LANDSCAPING_PATH, label: "SEO for landscapers in Buffalo" },
+          link: { to: LANDSCAPING_PATH, label: "SEO for landscapers in Buffalo NY" },
+        },
+      ],
+    },
+    method: {
+      eyebrow: "SEO WORK YOU CAN CHECK",
+      title: "What an SEO company does for Buffalo and Erie County businesses",
+      intro:
+        "Most SEO proposals read the same, so here is the work itself: three Western New York projects, what we found and what we changed. We do not publish ranking claims until a site has at least six months of Search Console history.",
+      items: [
+        {
+          title: "Fix what is holding the site back",
+          text: "On 716 Lawn Care in Buffalo, a blank Site Title field was overriding the titles on 24 pages, and 30 location pages repeated one paragraph with only the town name changed. We fixed the bug at its source and rewrote all 30 pages with detail for each town.",
+          link: { to: "/services/seo/projects/716-lawn-care/", label: "716 Lawn Care SEO case study" },
+        },
+        {
+          title: "Build a page for each town you serve",
+          text: "Meta Tree Services NY works from Buffalo and Erie County to the Finger Lakes. We gave it 63 town pages grouped by region, service pages and 21 project pages, so a search in one town lands on a page about that town.",
+          link: { to: "/services/seo/projects/meta-tree-services-ny/", label: "Meta Tree Services NY SEO case study" },
+        },
+        {
+          title: "Look after the Google Business Profile",
+          text: "For KP Landscaping we set up the profile across 7 categories and more than 30 services, then scheduled a 10 week calendar of posts written by a person. The profile and the website now describe the same services.",
+          link: { to: "/services/seo/projects/kp-landscaping/", label: "KP Landscaping SEO case study" },
         },
       ],
     },
@@ -891,6 +915,11 @@ const coreLocationPages: LocationPage[] = [
     ],
     faqs: [
       {
+        question: "How do I choose an SEO company in Buffalo or Erie County?",
+        answer:
+          "Ask to see live local sites the company has worked on, ask what it will change in the first month, and check that you keep ownership of your website, Google Business Profile and Search Console. Be careful with anyone who guarantees a ranking, because no SEO company controls Google. Our Buffalo and Erie County case studies list the exact work we did, so you can compare it with any other quote.",
+      },
+      {
         question: "Do you have an office in Buffalo, New York?",
         answer:
           "Our head office is in Lucknow, Uttar Pradesh, India. For North American clients we run a Buffalo phone line on +1 716 355 1231, and our founder is Managing Director of 716 Lawn Care in Buffalo. We do not list a street address, and projects are managed remotely through scheduled calls and shared updates.",
@@ -923,7 +952,7 @@ const coreLocationPages: LocationPage[] = [
       {
         title: "Home services marketing",
         text: "Websites, local SEO and lead generation for contractors and home service companies.",
-        link: { to: HOME_SERVICES_PATH, label: "Home services marketing" },
+        link: { to: HOME_SERVICES_PATH, label: "Home services marketing agency in Buffalo NY" },
       },
       {
         title: "Google Ads and lead generation in Buffalo",
@@ -938,7 +967,7 @@ const coreLocationPages: LocationPage[] = [
       {
         title: "Landscaping and lawn care marketing",
         text: "Website design, SEO and lead generation for landscapers and lawn care companies.",
-        link: { to: LANDSCAPING_PATH, label: "Landscaping and lawn care marketing" },
+        link: { to: LANDSCAPING_PATH, label: "Landscape marketing in Buffalo NY" },
       },
       {
         title: "Tree service marketing",
