@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { Instagram } from 'lucide-react';
 import { fadeUp, staggerContainer, viewportOnce } from '@/lib/motion';
-import { CAMPAIGNS, CREATORS, creatorInstagram } from '@/data/influencerCampaigns';
+import { CAMPAIGNS, ROSTER_CREATORS, creatorInstagram } from '@/data/influencerCampaigns';
 
 /** Creators Calibre Associates has managed on campaigns, with links to their public profiles. */
 const CreatorRoster = () => (
@@ -33,7 +33,7 @@ const CreatorRoster = () => (
         variants={staggerContainer}
         className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-5"
       >
-        {CREATORS.map((c) => {
+        {ROSTER_CREATORS.map((c) => {
           const campaign = CAMPAIGNS.find((x) => x.id === c.campaignId);
           return (
             <motion.li key={c.id} variants={fadeUp}>

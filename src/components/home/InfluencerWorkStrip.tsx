@@ -5,7 +5,7 @@ import { staggerContainer, fadeUp, viewportOnce } from '@/lib/motion';
 import BrandMark from '@/components/services/talent/BrandMark';
 import {
   CAMPAIGNS,
-  CREATORS,
+  ROSTER_CREATORS,
   TALENT_HEADLINE_STATS,
   TALENT_SERVICE_PATH,
   brandById,
@@ -94,7 +94,7 @@ const InfluencerWorkStrip = () => {
             </div>
             <div className="flex items-center gap-5">
               <div className="flex -space-x-3" aria-hidden="true">
-                {CREATORS.slice(0, 5).map((c) => (
+                {ROSTER_CREATORS.slice(0, 5).map((c) => (
                   <img
                     key={c.id}
                     src={c.image}

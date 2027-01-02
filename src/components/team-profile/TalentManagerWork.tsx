@@ -5,7 +5,7 @@ import { fadeUp, staggerContainer, viewportOnce } from "@/lib/motion";
 import BrandMark from "@/components/services/talent/BrandMark";
 import {
   CAMPAIGNS,
-  CREATORS,
+  ROSTER_CREATORS,
   TALENT_HEADLINE_STATS,
   TALENT_SERVICE_PATH,
   brandById,
@@ -63,7 +63,7 @@ const TalentManagerWork = () => (
       <div>
         <span className="block font-mono text-[11px] uppercase tracking-[0.5px] text-ink/50 mb-3">Creators managed</span>
         <ul className="flex flex-wrap gap-2">
-          {CREATORS.map((c) => (
+          {ROSTER_CREATORS.map((c) => (
             <li key={c.id}>
               <a
                 href={creatorInstagram(c)}

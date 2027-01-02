@@ -70,6 +70,7 @@ const CampaignCard = ({ campaign }: { campaign: Campaign }) => {
                 >
                   <img src={c.image} alt={c.name} width={28} height={28} loading="lazy" className="h-7 w-7 rounded-full object-cover" />
                   @{c.handle}
+                  {c.platform === 'youtube' && <span className="font-normal text-ink/45">YouTube</span>}
                 </a>
               </li>
             ))}
