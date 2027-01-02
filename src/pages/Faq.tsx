@@ -350,6 +350,29 @@ const Faq = () => {
               </Link>
               .
             </p>
+            <p className="mt-3">
+              Want to check your own site first? Use the{' '}
+              <Link to="/free-website-checklist" className="text-ink underline underline-offset-4 hover:opacity-70">
+                free website checklist for service businesses
+              </Link>
+              , a 10 point list with a quick test for every item. Comparing agencies? Read{' '}
+              <Link to="/why-us" className="text-ink underline underline-offset-4 hover:opacity-70">
+                why businesses choose Calibre Associates
+              </Link>{' '}
+              or meet some of the people who do the work:{' '}
+              <Link to="/our-team/pawan-sharma" className="text-ink underline underline-offset-4 hover:opacity-70">
+                Pawan Sharma on digital marketing and AI automation
+              </Link>
+              ,{' '}
+              <Link to="/our-team/nirosh" className="text-ink underline underline-offset-4 hover:opacity-70">
+                Nirosh on WordPress and software engineering
+              </Link>{' '}
+              and{' '}
+              <Link to="/our-team/jitpaul" className="text-ink underline underline-offset-4 hover:opacity-70">
+                Jitpaul on UI/UX and graphic design
+              </Link>
+              .
+            </p>
           </div>
         </section>
 

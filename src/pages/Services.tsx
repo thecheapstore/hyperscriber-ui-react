@@ -8,6 +8,7 @@ import FAQSection, { type FAQItem } from '@/components/services/sections/FAQSect
 import CTASection from '@/components/CTASection';
 import Seo from '@/components/seo/Seo';
 import { Button } from '@/components/ui/button';
+import { Link } from '@/lib/routerLink';
 import { SERVICE_LINKS } from '@/components/home/serviceLinks';
 import { buildFaqSchema } from '@/lib/faqSchema';
 import { SITE_URL, absUrl, breadcrumbSchema } from '@/lib/seo';
@@ -163,6 +164,50 @@ const Services = () => {
         </section>
 
         <ServicesList />
+
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-6 max-w-3xl text-center text-ink/70">
+            <h2 className="mb-4">Who Does the Work, and Where to Start</h2>
+            <p className="mb-3">
+              The people who plan your project also build it. Co founder{' '}
+              <Link to="/our-team/pawan-sharma" className="text-ink underline underline-offset-4 hover:opacity-70">
+                Pawan Sharma works on digital marketing and AI automation
+              </Link>{' '}
+              and planned and built the{' '}
+              <Link to="/services/website-development/projects/tmp-landscaping" className="text-ink underline underline-offset-4 hover:opacity-70">
+                TMP Landscaping website
+              </Link>
+              .{' '}
+              <Link to="/our-team/nirosh" className="text-ink underline underline-offset-4 hover:opacity-70">
+                Nirosh is our software engineer and UI/UX designer
+              </Link>
+              , with the{' '}
+              <Link to="/services/website-development/projects/buffalo-tree-specialists" className="text-ink underline underline-offset-4 hover:opacity-70">
+                Buffalo Tree Specialists website
+              </Link>{' '}
+              among the projects, and{' '}
+              <Link to="/our-team/jitpaul" className="text-ink underline underline-offset-4 hover:opacity-70">
+                Jitpaul works on UI/UX, graphic design and branding
+              </Link>
+              .
+            </p>
+            <p>
+              Not sure which service you need? Test your site with the{' '}
+              <Link to="/free-website-checklist" className="text-ink underline underline-offset-4 hover:opacity-70">
+                free 10 point website checklist
+              </Link>
+              , see how we approach{' '}
+              <Link to="/industries/home-services-marketing" className="text-ink underline underline-offset-4 hover:opacity-70">
+                home services marketing
+              </Link>
+              , or read{' '}
+              <Link to="/why-us" className="text-ink underline underline-offset-4 hover:opacity-70">
+                why businesses choose Calibre Associates
+              </Link>
+              .
+            </p>
+          </div>
+        </section>
 
         <div id="FAQ">
           <FAQSection
